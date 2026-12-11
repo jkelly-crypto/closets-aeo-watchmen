@@ -12,3 +12,5 @@ Updated 2026-12-11. Phase: Stop 2b (BigQuery source, CBD investigation) waiting 
 - Impressions leave out queries over 30 words.
 - Report: `reports/setup/2026-12-11-stop2b.md`. First investigation: `reports/investigations/2026-12-11-cbd-clicks-sleuth.md`.
 - Tier 1 product keywords (20, both brands) take precedence. Waiting on James: where to track the untracked ones. Also confirm rebuilt CW money keywords, CW clicks rule (25 or 35 percent), Search Console property history, franchise consolidation date.
+- Hold (James, 2026-12-11): do not reuse AEO Watchmen's CBD branded filter in SEO Watchmen until AEO Watchmen confirms its fix. Until then, CBD non-brand numbers use no branded filter and say so. Do not set a CBD non-brand clicks baseline from it.
+- Pending event: Google December 2026 core update. Dates not logged yet. See events.md.

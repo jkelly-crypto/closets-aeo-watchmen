@@ -66,3 +66,8 @@ This block replaces any older plan above where they differ.
 - Rank Tracker near me terms stay out of the national projects. CW near me terms live in the Semrush campaigns. CBD near me waits for market tracking when /our-locations/ is live.
 - Unstable keywords (kept in the data): CW "custom walk in closets". See `memory/rankings/events.md`.
 - Commit prefix: `seo:`.
+
+## Holds
+
+- CBD branded filter: do not reuse AEO Watchmen's filter until AEO Watchmen confirms the fix. James lifts this hold. Report CBD clicks without a brand split until then.
+- Google core update: each week, check the Search Status Dashboard. Log the start and end dates in `memory/rankings/events.md` once Google posts them. Never fill a date from memory.
