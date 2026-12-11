@@ -61,3 +61,19 @@ Verdict words: disproved, not disproved, couldn't test. Not disproved is not con
 7. Permission to open the Google update pages, or James's own dates for the updates.
 
 No fix is proposed. Any fix goes to James, who sends it to the CBD content engine.
+
+## Skeptic review (run 2026-12-11, read only)
+
+Verdict: weaken. No cause stands. Confidence in the mid Nov 2025 start is low.
+
+1. The start rests on Ahrefs alone. BigQuery clicks per day: Oct 603, Nov (to about 11-22) 578. That is about 4 percent lower, not a drop. Ahrefs weekly clicks (about 9,200 a month) are far below BigQuery (18,706 for Oct). Not reconciled.
+2. Average position is impression weighted. New long tail impressions can lower it with no rank loss. Test on a fixed set of stable queries and pages.
+3. Google update: not excluded for the click step. The step sits in the Dec to Feb gap, and the Dec 2025 update window (12-11 to 12-29) is inside it. Update dates are snippets, not opened.
+4. Property or tracking test could not fail on scope. The totals property is not stated, and www plus franchise hosts (15,968) does not equal total clicks (20,580) in Jul 2025.
+5. Franchise: Search Console franchise clicks fell 27 percent while GA4 franchise sessions stayed at 4,000 to 4,900. That points to a measurement difference. Compare the same hosts in both sources.
+6. The ranking loss explanation should not lead. No CBD release is logged, and "fits timing best" has no evidence.
+7. GA4 falls from Jun 2026 (15,013) to Aug 2026 (10,184). No GA4 for Jul to Oct 2025. Seasonality is not excluded.
+8. The 30 percent figure is a level change across a 3 month gap. It says nothing about timing or cause.
+
+Open: when clicks really fell, which property the totals cover, and whether the position change is real.
+Note: the Lead could not dispatch Investigators, so no new Ahrefs or Semrush tests ran. All results use the evidence file.

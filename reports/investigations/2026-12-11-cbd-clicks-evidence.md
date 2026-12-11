@@ -52,7 +52,7 @@ Ahrefs weekly clicks (US, www) show where it started:
 - Weekly clicks about 1,500 to 1,750 in Dec. 2,576 in the week of 12-29. About 2,000 to 2,500 in Jan.
 - 1,903 (week of 02-02) and 1,469 (week of 02-09).
 
-So the drop began in mid Nov 2025. Feb 2026 is a second leg, not the start.
+Caution from the Skeptic: BigQuery clicks per day in Nov 2025 (578) were close to Oct (603), and Ahrefs weekly clicks (about 9,200 a month) do not reconcile with BigQuery (18,706 in Oct). Average position is weighted by impressions. So the mid Nov start is a low confidence reading. The click step down sits in the Dec to Feb gap.
 
 ## Finding 2: the non-brand fall is much bigger than the traffic fall
 
