@@ -1,37 +1,45 @@
 # Current state
 
-Last updated: 2026-12-11 (Phase 1, written by hand. The Keeper rewrites this file each week once Phase 2 starts.)
+Last updated: 2026-12-11 (written by hand. The Keeper rewrites this file each week once Phase 2 runs.)
 
 ## Phase
 
-Phase 1 is complete, rebuilt from BigQuery. Waiting on James to approve the brief, the watchlist and the thresholds. Phase 2 has not started.
+Phase 2 is set up and ready. James approved Phase 1 on 2026-12-11. The first weekly run has NOT happened. Start it only when James asks.
 
-## Sources (decided by James, 2026-12-11)
+## Sources
 
-- Search Console: BigQuery `closet-world-marketing-data`, `api_exports.gsc_data_export` (CW) and `gsc_cbd_data_export` (CBD).
-- GA4: same project, `api_exports.ga4_cw_data_export` (CW, 255110623) and `ga4_cbd_data_export` (CBD, 267420842).
-- Profound for AI visibility and citations. Ahrefs Brand Radar, Ahrefs GSC and Semrush as cross-checks.
-- Query length is measured by clicks. Tracking-tool prompts, our own Profound panel included, appear in Search Console with 0 clicks.
+- Search Console and GA4: BigQuery `closet-world-marketing-data` (see CLAUDE.md). Every query filters on the `date` partition. Bytes logged in `memory/bigquery_bytes.md`.
+- Profound for AI visibility and citations, Ahrefs Brand Radar as a cross-check.
+- Events: SEO Watchmen, `memory/rankings/events.md` on branch `claude/tender-ramanujan-bdgwv0`. Read only.
+- Platform pages: 8 hosts allowed by James on 2026-12-11 (`platform_sources` in the watchlist). Microsoft Copilot has none.
+
+## Decided by James on 2026-12-11
+
+- Platform change documented on a dated page counts as a signal.
+- A competitor page counts only when it enters or leaves the top cited pages for our topics. Top N not set (the Sentinel uses 20 until set).
+- Numeric thresholds stay null until after 4 weekly runs. Long-query clicks and AI-referral sessions are judged on 4-week rolling totals.
+- AI-referral conversions are consultation requests only. CW uses the `schedule` event. CBD has no clean event.
+- 5 prompts added to Profound, tag `from-search-console`. All 497 prompts tagged `branded` (175) or `non-branded` (322).
 
 ## Waiting on James
 
-- Approve or change `research/brief.md` (also in the doc https://claude.ai/artifact/T58LQKt3ZZb4q3ZwLHPQJF).
-- Confirm `config/watchlist.json`: topics, prompts, competitor watch set.
-- Approve or drop the 12 proposed prompt additions (`prompts.proposed_additions_waiting_for_james`).
-- Decide on thresholds. All values in `config/thresholds.json` are null. `research/proposed_thresholds.json` holds observed ranges only.
-- Approve the two no-number rules: platform change and competitor page change count as signals.
-- Branded and non-branded tagging in Profound.
-- More network hosts for outside research.
+- The 7 other proposed prompts (`config/watchlist.json`).
+- A CBD consultation event, or a request to the GA4 owner to add one.
+- Top N for the competitor rule.
+- Whether to allow a host for Microsoft Copilot.
+- The `parliament_trigger` rule (still null).
+- The SEO Watchmen finding on the CBD click break (Jan to Feb 2026). Until then the long-query share rise is unexplained.
 
 ## Picture per brand
 
-CBD: non-branded click-weighted mean words 2.55 to 2.68 (late 2025), 2.75 to 3.27 (2026). Long-query clicks 7 to 35 a month. Organic AI sessions 283 to 848 a month from May 2026, 41 to 77 conversions a month Aug to Nov 2026. Profound visibility 25.6% (Nov 2026).
-CW: query data from 2026-04-08. Mean words 3.07 to 3.79 (May to Nov 2026), counts falling. Organic AI sessions 86 to 181 a month, flat. Profound visibility 8.9% (Nov 2026).
+CBD: Profound visibility 25.6% all prompts, 25.8% non-branded (rank 3, Nov 2026). Organic AI sessions 283 to 848 a month from May 2026. Consultation requests from AI: not measurable yet.
+CW: Profound visibility 8.9% all prompts, 8.8% non-branded (rank 11, Nov 2026). Organic AI sessions 86 to 181 a month. AI consultation requests (schedule): 4 (Oct 19 to 31), 9 (Nov), 1 (Dec 1 to 10).
 
-## Tools
+## Watch out
 
-See `research/connector_check.md`. Not working: Supermetrics (expired), Profound referrals and bots, outside web pages. closets-seo-watchmen is not attached to this session.
+- Someone else edits the Profound panel: 5 California prompts were replaced on 2026-12-11 between the snapshot and the tagging. New prompts arrive untagged.
+- Profound returns the prompt's own id inside `tag_ids` for 55 prompts. It is not a real tag. Ignore it.
 
 ## Open questions
 
-See `research/open_questions.md` (14 items).
+See `research/open_questions.md` (15 items).

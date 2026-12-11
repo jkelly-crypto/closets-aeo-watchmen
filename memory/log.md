@@ -35,3 +35,12 @@ Dated entries. Append only. Never edit or delete an entry.
 - Brief, evidence, open questions and proposed thresholds rewritten. Query-shape and Trickster agents and the weekly run moved to BigQuery. Query-shape now also reports organic AI sessions from GA4.
 - Critic reviewed the rebuild: 16 fixes, all applied (research/notes/critic.md).
 - Brief doc refreshed. Phase 1 complete, waiting on James.
+
+## 2026-12-11 (Phase 1 approved, Phase 2 set up)
+
+- James approved Phase 1 with fixes. SEO Watchmen is branch claude/tender-ramanujan-bdgwv0 of this repo, not a separate repo. Events log read (read only).
+- CBD click break Jan to Feb 2026 handed to SEO Watchmen. Long-query share rise labelled unexplained.
+- GA4 conversions checked: CBD conversions equal GA4ThankYouPage, which also fires on /schedulerequests. CW conversions match no single event. AI conversions reported as consultation requests only (CW schedule). CBD 41 to 77 marked unverified.
+- With James's OK: 5 prompts added to Profound (tag from-search-console); 497 prompts tagged branded or non-branded. The CW gap holds on non-branded prompts (8.8% vs CBD 25.8%, Nov 2026).
+- James set the platform and competitor rules, kept thresholds null, chose 4-week rolling totals, and allowed 8 platform hosts (added to the Closets Watchmen environment).
+- Sentinels, weekly run and CLAUDE.md updated. Phase 2 ready. First run not started.

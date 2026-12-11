@@ -17,14 +17,13 @@ What the evidence could not settle. Status as of 2026-12-11, after the BigQuery 
 
 ## Not blocked, but not yet answered
 
-15. Which GA4 event is a CBD consultation request? `GA4ThankYouPage` fires on the scheduling page too. James to name one, or ask the GA4 owner to add one.
-
 6. Why do CBD clicks break between Jan and Feb 2026 (Ahrefs: 11,270 to 7,177 total clicks, per James)? SEO Watchmen owns this. Until it reports, the long-query share rise is unexplained.
 7. Is the long-query share rise real behavior, or only fewer short-query clicks? Counts of long-query clicks are 7 to 57 a month. Needs a longer run of weekly data.
 8. How much of the anonymized query share (30% to 68% of clicks) is long queries? Search Console does not say. No fix known.
 9. How many Search Console queries come from tracking tools in total? The 60-prompt check is a sample. A full match of all 492 Profound prompts and of other tools' prompts was not run.
-10. How much of the CW versus CBD visibility gap in Profound comes from the prompt mix? Split the prompts into branded and non-branded before reading the gap.
+10. Answered 2026-12-11: the CW gap holds on non-branded prompts (CW 8.8%, CBD 25.8%, Nov 2026). Still open: why branded prompts return so little visibility data.
 11. How do the California and Las Vegas markets differ in AI answers? Profound has a California region but Las Vegas prompts are not confirmed. James to say.
 12. Does Claude cite CW or CBD at all? Profound does not track Claude and Brand Radar has it off. GA4 shows 0 to 19 Claude sessions a month.
 13. Do CW and CBD have pages that answer the real long questions (closet depth, closet sizes, walk-in designs for a master bedroom) and a cost page? Not checked. Pages cannot be opened here.
 14. Why is CBD GA4 missing 2025-08, 2025-09 and 2026-03 and partial in 2025-10, 2026-02 and 2026-04? Ask the BigQuery owner (Timur Rakhmatullin's data map lists the tables).
+15. Which GA4 event is a CBD consultation request? `GA4ThankYouPage` fires on the scheduling page too. James to name one, or ask the GA4 owner to add one.
