@@ -822,7 +822,7 @@
     "wall beds"
    ]
   },
-  "semrush_status": "Rechecked 2026-12-11 after James added keywords. All 20 tier 1 keywords are now in the CBD US project and the CW California campaign. Newly added ones have no data yet (volume 0 until the first update). CW Las Vegas not checked. See memory/rankings/baseline/tier1_semrush_tracking_2026-12-11.csv.",
+  "semrush_status": "All 20 tier 1 keywords are in the CBD US project, the CW California campaign and the CW Las Vegas campaign as of 2026-12-11. Las Vegas had 10 missing, added by this repo with James's approval. Newly added ones have no data yet. See memory/rankings/baseline/tier1_semrush_tracking_2026-12-11.csv.",
   "near_me_terms": [
    "garage storage near me",
    "closet systems near me"
