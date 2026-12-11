@@ -16,15 +16,37 @@
    "serp_top10": "Ahrefs serp-overview, country us, type organic. National only. No city SERPs. Semrush tracking_competitors_organic for local markets (1000 units per competitor)."
   },
   "layer_2_location_tail": {
-   "CBD": "Search Console through Ahrefs project 8553153 (gsc-pages, gsc-keywords). Works.",
-   "CW": "Search Console is NOT available at page or query level for project 9886515 (error 'No GSC data available'). Monthly totals work. Needs James: reconnect Search Console in Ahrefs, or restart Supermetrics (trial expired)."
+   "CBD": "BigQuery primary. Ahrefs gsc-pages and gsc-keywords as fallback.",
+   "CW": "BigQuery api_exports.gsc_data_export primary. Ahrefs GSC for CW stays blocked. Layer 2 for CW now works from BigQuery, with 2026-04-08 as the earliest date and /near/ rows only from 2026-11-06."
   },
   "layer_3_infinite_tail": {
-   "long_queries": "Search Console query data, 7 or more words (house cut-off, same as Task 2). CBD works. CW blocked as above.",
-   "prompt_panel": "Profound (org Closet World, category Custom closets, 100+ active prompts, US and California). CBD domain not tracked in Profound.",
-   "reuse": "Task 2 query-shape and citations Sentinels. See reports/setup/2026-12-11-stop1.md"
+   "note": "Moved to AEO Watchmen (long queries, prompt panel). Not part of SEO Watchmen."
   },
-  "technical": "Ahrefs Site Audit projects 9886515 (CW) and 8553153 (CBD). Semrush Site Audit on projects 30442265, 26834172 (CW) and 5393247278207249 (CBD). Both Ahrefs crawls were In_progress on 2026-12-11."
+  "technical": "Ahrefs Site Audit projects 9886515 (CW) and 8553153 (CBD). Semrush Site Audit on projects 30442265, 26834172 (CW) and 5393247278207249 (CBD). Both Ahrefs crawls were In_progress on 2026-12-11.",
+  "search_console_primary": {
+   "source": "BigQuery project closet-world-marketing-data, read-only (execute_sql_readonly). Primary Search Console source for CW and CBD.",
+   "set_by": "James, 2026-12-11",
+   "fallback": "Ahrefs Search Console tools (gsc-*). Use only when BigQuery fails. Label the source.",
+   "tables": {
+    "CW": "api_exports.gsc_data_export (2026-04-08 to 2026-12-09), api_exports.gsc_daily_totals site=CW (from 2026-04-23)",
+    "CBD_www": "api_exports.gsc_cbd_data_export (2025-06-10 onward)",
+    "CBD_domain": "api_exports.gsc_cbd_domain_data_export (www plus franchise subdomains, 2025-06-21 onward)",
+    "CBD_totals": "api_exports.gsc_daily_totals site=CBD (true click totals, from 2025-07-02)",
+    "native_bulk_exports": "searchconsole_cbd, searchconsole_cbd_domain, searchconsole_cw. Start 2026-10-21 (domain 2026-11-01). Too short for baselines. Has the anonymized flag.",
+    "GA4": "api_exports.ga4_cbd_data_export (www), api_exports.ga4_cbd_franchise_data_export"
+   },
+   "rules": [
+    "Always filter on the date partition column (date in api_exports, data_date in native exports). Never scan a whole table.",
+    "Log bytes billed for every query in memory/rankings/baseline/bigquery_log.csv.",
+    "Query exports leave out anonymized queries. Use gsc_daily_totals for true click totals.",
+    "Country filter on query exports is lowercase ISO-3, for example usa.",
+    "Read-only. No writes to BigQuery."
+   ],
+   "known_gaps": [
+    "CBD api_exports have no rows for Dec 2025 to Feb 2026, and Sep to Oct 20 2026 are missing or partial.",
+    "CW query data starts 2026-04-08. CW /near/ page rows start 2026-11-06."
+   ]
+  }
  },
  "brands": {
   "CW": {
@@ -675,7 +697,7 @@
     "/locations (store locator)"
    ],
    "add_when_live": "/our-locations/ (decided, not live). Log the launch date in memory/rankings/events.md.",
-   "franchise_subdomains": "None found in Search Console, US, 2026-10-01 to 2026-12-05 (0 rows outside www.closetsbydesign.com).",
+   "franchise_subdomains": "Corrected 2026-12-11. The earlier 'none found' was true only for the Ahrefs www property. The BigQuery domain property (api_exports.gsc_cbd_domain_data_export) holds about 71 to 80 franchise subdomains with about 3,000 to 6,400 clicks a month. Not in scope for the location tail. Not added until James says.",
    "excluded": "/schedulerequests?m_code= pages stay out of the location tail.",
    "flag_every_report": "/schedulerequests?m_code= pages are the top pages for CBD near-me queries. Reported, not tracked.",
    "weekly_series_note": "Ahrefs history endpoints for CBD stop after 2026-02-13. Page and keyword endpoints work, so the weekly series is built with one gsc-pages call per week."
@@ -684,7 +706,7 @@
  },
  "money_keywords_status": {
   "CBD": "25 approved by James 2026-12-11",
-  "CW": "21 provisional until Search Console is back, then rebuild from Search Console"
+  "CW": "Rebuilt from BigQuery 2026-12-11 as a proposal. See memory/rankings/baseline/cw_money_candidates_bigquery.csv and reports/setup/2026-12-11-stop2b.md. James confirms. The old 21 provisional keywords stay in place until he does."
  },
  "weekly_plan_2026-12-11": {
   "national_positions": "Ahrefs Rank Tracker projects (free): CBD 8553153, CW 9886515",
@@ -714,5 +736,12 @@
    "reason": "Position 2, 22, 36, 2, 28 on a single URL (/products/walk-in-closets). Not a page swap. Data kept."
   }
  ],
- "semrush_near_me": "CW near me terms ARE tracked in both Semrush campaigns (3 'near me' keywords in each; 'custom closets near me' read on 2026-12-11)."
+ "semrush_near_me": "CW near me terms ARE tracked in both Semrush campaigns (3 'near me' keywords in each; 'custom closets near me' read on 2026-12-11).",
+ "impressions_rule": {
+  "rule": "Leave queries over 30 words out of impression metrics. Applies to both brands, every source.",
+  "set_by": "James, 2026-12-11",
+  "why": "Tracking tools inflate CBD impressions. CBD www export: 4,517 distinct queries of 100 or more words since 2026-10-15, 50,971 impressions, 0 clicks. They start the week of 2026-11-15.",
+  "how": "Filter ARRAY_LENGTH(SPLIT(query,' ')) <= 30 in every impressions query. Keep the over-30 count as a separate line in reports.",
+  "clicks": "Clicks are not filtered. Over-30-word queries had 0 clicks in the check."
+ }
 }

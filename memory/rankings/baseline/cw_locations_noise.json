@@ -1,0 +1,30 @@
+{
+  "outliers_left_out": [],
+  "overall": {
+    "changes": 30,
+    "mean_abs_change": 185.3333,
+    "p90_abs_change": 434.0
+  },
+  "per_key": {
+    "cw_showroom_clicks": {
+      "weeks": 13,
+      "mean_abs_change": 7.0833,
+      "p90_abs_change": 11.0
+    },
+    "cw_near_clicks": {
+      "weeks": 4,
+      "mean_abs_change": 9.0,
+      "p90_abs_change": 18.0
+    },
+    "cw_showroom_impr_le30": {
+      "weeks": 13,
+      "mean_abs_change": 286.0833,
+      "p90_abs_change": 524.0
+    },
+    "cw_near_impr_le30": {
+      "weeks": 4,
+      "mean_abs_change": 671.6667,
+      "p90_abs_change": 1491.0
+    }
+  }
+}

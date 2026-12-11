@@ -1,6 +1,6 @@
 # SEO Watchmen state
 
-Updated 2026-12-11. Phase: Stop 2 answers applied, waiting for James.
+Updated 2026-12-11. Phase: Stop 2b (BigQuery source, CBD investigation) waiting for James.
 
 - Two layers: money keywords and location pages. Long queries and Profound are AEO Watchmen.
 - Baseline cap 20,000 units across Ahrefs and Semrush. About 2,900 used.
@@ -8,3 +8,7 @@ Updated 2026-12-11. Phase: Stop 2 answers applied, waiting for James.
 - Rules proposed and backtested, all values null.
 - Waiting on James: tracked-keyword limit (6 keywords not added yet), approve rules, reconnect CW Search Console.
 - Commit prefix: `seo:`. Do not run `ops/weekly_rankings.md` until this file says Phase 2.
+- Search Console source is now BigQuery for both brands (Ahrefs GSC is the fallback). Log bytes in `memory/rankings/baseline/bigquery_log.csv`.
+- Impressions leave out queries over 30 words.
+- Report: `reports/setup/2026-12-11-stop2b.md`. First investigation: `reports/investigations/2026-12-11-cbd-clicks-sleuth.md`.
+- Waiting on James: confirm rebuilt CW money keywords, CW clicks rule (25 or 35 percent), Search Console property history, franchise consolidation date.

@@ -1,0 +1,17 @@
+date,purpose,tables,partition_filter,bytes_billed
+2026-12-11,coverage min/max dates (3 url_impression exports),searchconsole_cbd/cbd_domain/cw url_impression,data_date >= 2025-01-01,87031808
+2026-12-11,schema lookup,api_exports INFORMATION_SCHEMA.COLUMNS,none (metadata),10485760
+2026-12-11,schema lookup,api_exports INFORMATION_SCHEMA.TABLES,none (metadata),10485760
+2026-12-11,coverage of api_exports gsc tables,gsc_data_export/gsc_cbd_data_export/gsc_cbd_domain_data_export/gsc_daily_totals,date >= 2025-01-01,331350016
+2026-12-11,CBD monthly totals vs exports and non-brand,gsc_daily_totals/gsc_cbd_data_export/gsc_cbd_domain_data_export,date >= 2025-07-01,869269504
+2026-12-11,CBD domain property clicks by host and month,gsc_cbd_domain_data_export,date >= 2025-06-01,828375040
+2026-12-11,CBD weekly Sep-Nov 2025,daily_totals/domain/www exports,date >= 2025-09-01 and < 2025-12-01,268435456
+2026-12-11,GA4 columns lookup,api_exports INFORMATION_SCHEMA.COLUMNS,none (metadata),10485760
+2026-12-11,GA4 organic sessions by month (CBD www and franchise),ga4_cbd_data_export/ga4_cbd_franchise_data_export,date >= 2025-07-01,197132288
+2026-12-11,CW weekly clicks and impressions by page group,api_exports.gsc_data_export,date >= 2026-04-01,139460608
+2026-12-11,CW near and locations path coverage,api_exports.gsc_data_export,date >= 2026-04-01,105906176
+2026-12-11,CW daily totals by month,api_exports.gsc_daily_totals,date >= 2026-04-01,10485760
+2026-12-11,CW top non-brand US queries Oct-Nov (30 words or fewer),api_exports.gsc_data_export,date between 2026-10-01 and 2026-11-30,23068672
+2026-12-11,CBD long query counts by word bucket since 2026-10-15,api_exports.gsc_cbd_data_export,date >= 2026-10-15,51380224
+2026-12-11,CBD weekly impressions from queries over 30 words,api_exports.gsc_cbd_data_export,date >= 2026-10-25,49283072
+2026-12-11,CW money keyword candidates by clicks since 2026-04-08,api_exports.gsc_data_export,date between 2026-04-08 and 2026-12-09,81788928

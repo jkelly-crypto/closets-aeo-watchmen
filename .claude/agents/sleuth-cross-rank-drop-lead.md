@@ -23,3 +23,6 @@ Read-only rules: no writes to Ahrefs, Semrush, Profound, Supermetrics, Search Co
 - Outside web pages are blocked. Use tool data only.
 - A test that needs a page you cannot open is marked "couldn't test". Do not guess.
 - At most 2 investigations start on their own each week.
+
+## Data source update (2026-12-11)
+Search Console data for both brands is in BigQuery (project closet-world-marketing-data). Your tool list may not include BigQuery. If so, use the Ahrefs GSC tools as the fallback and say so. The Alpha or Queen passes BigQuery results as files. Leave queries over 30 words out of impression metrics.

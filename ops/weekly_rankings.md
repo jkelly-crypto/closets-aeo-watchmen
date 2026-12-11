@@ -38,7 +38,9 @@ Task 1. Written so a fresh session can follow it cold. Runs once a week after th
 
 ## Known gaps on 2026-12-11
 
-- CW Search Console page and query data is blocked in Ahrefs (project 9886515). Layer 2 for CW is blank until James fixes access.
+- Search Console source (set by James 2026-12-11): BigQuery project `closet-world-marketing-data` is primary for both brands. Ahrefs GSC is the fallback. Read-only. Filter on the date partition in every query. Log bytes billed in `memory/rankings/baseline/bigquery_log.csv`. Tables are in `config/rankings_watchlist.json` under `data_sources.search_console_primary`.
+- Impressions: leave out queries over 30 words (tracking tools inflate CBD impressions). Report the over-30 count on its own line.
+- CW Search Console in Ahrefs is blocked (project 9886515). CW now comes from BigQuery, from 2026-04-08. CW /near/ rows start 2026-11-06.
 - CBD location page pattern is unconfirmed.
 - Supermetrics trial expired. GA4 is not connected.
 
@@ -51,7 +53,8 @@ This block replaces any older plan above where they differ.
 - Full SERP: weekly for the top 10 money keywords per brand (Ahrefs serp-overview, type organic, top 10, about 50 units each). Monthly for the rest.
 - Competitor pages and referring domains: monthly. Read the Ahrefs doc price first.
 - CBD Search Console weekly series: one gsc-pages call per week. The history endpoints stop at 2026-02-13.
-- CW Search Console: blocked since 2026-11-02. Layers 2 and 3 for CW stay blank. Say so in the digest.
+- CW Search Console: Ahrefs is blocked since 2026-11-02. Use BigQuery. If BigQuery fails twice, stop and show James.
+- CBD BigQuery has no rows for Dec 2025 to Feb 2026 and is partial for Sep to Oct 20 2026. Say so when a report reaches back that far.
 - Location tail: CBD /locations only until /our-locations/ is live. Flag every week that /schedulerequests?m_code= pages are the top pages for CBD near-me queries.
 - Outliers listed in `memory/rankings/baseline/outliers.csv` stay out of the noise figures.
 
