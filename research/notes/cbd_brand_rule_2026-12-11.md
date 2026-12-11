@@ -100,7 +100,7 @@ Nothing in the direction. The rise in CBD long-query and question share in 2026 
 
 ## Not checked
 
-- The CW rule (closet world or closetworld) was not tested for misspellings. The same method can be used on it.
+- The CW rule was tested and corrected the same day. See `cw_brand_rule_2026-12-11.md`.
 - Search Console's own `brandedClassification` filter exists in the API from 2026-02-21. Google's API reference (https://developers.google.com/webmaster-tools/v1/searchanalytics/query, opened 2026-12-11) says it is "only for top-level properties with sufficient query and impression volume". No connected tool can call the API here, so it could not be used as a cross-check.
 
 ## Bytes

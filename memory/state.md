@@ -20,7 +20,7 @@ Last updated: 2026-12-11 by the Keeper (weekly run 1). Details and sources in `m
 
 1. CBD consultation filter. GA4ThankYouPage Nov 2026 by path: /thank-you 19,468; /schedulerequests 15,314; /tm 710; /thank-you-flow 575; / 473; /ahcc 345; others under 10. Strict /thank-you 19,468; with /thank-you-flow 20,043. CBD figure blank until he confirms.
 2. Profound category at 497 of 500 prompts. Approved prompts 1, 5, 6, 7, 8 not added. James picks 3 or frees slots. Tag from-draft does not exist yet.
-3. CBD brand rule: fixed 2026-12-11 at James's request (corrected rule in `research/baseline.json`, before and after in `research/notes/cbd_brand_rule_2026-12-11.md`). Nov 2026 non-branded clicks: 614 (stored 681, written rule 1,137). Open: is "clothes by design" (104 clicks) our brand? CW rule not yet tested for misspellings.
+3. CBD brand rule: fixed 2026-12-11 at James's request (corrected rule in `research/baseline.json`, before and after in `research/notes/cbd_brand_rule_2026-12-11.md`). Nov 2026 non-branded clicks: 614 (stored 681, written rule 1,137). Open: is "clothes by design" (104 clicks) our brand? CW rule also corrected 2026-12-11 (`research/notes/cw_brand_rule_2026-12-11.md`).
 4. Competitor tie rule at the top-20 cutoff, and the watchlist-to-Profound topic mapping (closet-cost, closet-vs-diy, local-near-me have no Profound topic).
 5. Hosts: www.perplexity.ai; Gemini and Claude release-note hosts.
 6. Trickster: should own-brand queries be dropped. 3 candidates in `memory/proposals/2026-12-11-prompts.md`.
@@ -30,7 +30,7 @@ Last updated: 2026-12-11 by the Keeper (weekly run 1). Details and sources in `m
 
 ## Picture per brand (run week 2026-11-29 to 2026-12-05 unless noted)
 
-- CW: Profound visibility 8.9% all prompts (prev week 9.1%). Biggest move Perplexity API +3.1 pp to 21.5%; AI Mode -2.5 pp to 4.1%. closetworld.com/products/walk-in-closets left the walk-in top 20 (3 vs 5 citations). 4-week rolling (11-08 to 12-05 vs 10-11 to 11-07): organic AI sessions 163 (prev 92); AI consultation requests (schedule) 7 (prev 7, previous window 20 of 28 days); non-branded clicks 351 (prev 398); 7+ word clicks 12 (prev 33); question clicks 19 (prev 57).
+- CW: Profound visibility 8.9% all prompts (prev week 9.1%). Biggest move Perplexity API +3.1 pp to 21.5%; AI Mode -2.5 pp to 4.1%. closetworld.com/products/walk-in-closets left the walk-in top 20 (3 vs 5 citations). 4-week rolling (11-08 to 12-05 vs 10-11 to 11-07): organic AI sessions 163 (prev 92); AI consultation requests (schedule) 7 (prev 7, previous window 20 of 28 days); non-branded clicks 325 (prev 346, corrected brand rule 2026-12-11); 7+ word clicks 12 (prev 33); question clicks 19 (prev 57).
 - CBD: Profound visibility 26.8% all prompts (prev week 32.1%). AI Mode -13.4 pp to 20.7%; Gemini -8.3 pp to 44.1%; Perplexity API -7.8 pp to 21.3%; AI Overviews +3.1 pp to 28.9%. firstcoast.closetsbydesign.com/home-offices entered the home-office top 20 (tied at cutoff). 4-week rolling: organic AI sessions 415 (prev 268); AI consultation requests blank; non-branded clicks 584 (prev 391), 7+ word clicks 10 (prev 21), question clicks 9 (prev 11), corrected brand rule 2026-12-11.
 - Nov 2026 baseline for reference: CW 8.9% all prompts, rank 11; CBD 25.6%, rank 3 (Profound, Phase 1).
 
