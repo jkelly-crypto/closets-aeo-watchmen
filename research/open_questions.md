@@ -19,7 +19,7 @@ What the evidence could not settle. Status as of 2026-12-11, after the BigQuery 
 
 6. Why did CBD non-branded clicks in the export fall from about 2,000 to 2,700 a month in 2025 to about 475 to 820 in 2026? Possible causes: AI Overviews, ranking changes, the export change at the turn of the year. Ranking is out of scope here, so this goes to closets-seo-watchmen.
 7. Is the long-query share rise real behavior, or only fewer short-query clicks? Counts of long-query clicks are 7 to 57 a month. Needs a longer run of weekly data.
-8. How much of the anonymized query share (36% to 68% of clicks) is long queries? Search Console does not say. No fix known.
+8. How much of the anonymized query share (30% to 68% of clicks) is long queries? Search Console does not say. No fix known.
 9. How many Search Console queries come from tracking tools in total? The 60-prompt check is a sample. A full match of all 492 Profound prompts and of other tools' prompts was not run.
 10. How much of the CW versus CBD visibility gap in Profound comes from the prompt mix? Split the prompts into branded and non-branded before reading the gap.
 11. How do the California and Las Vegas markets differ in AI answers? Profound has a California region but Las Vegas prompts are not confirmed. James to say.

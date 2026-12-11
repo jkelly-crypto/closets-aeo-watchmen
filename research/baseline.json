@@ -22,7 +22,7 @@
   "synthetic_filter": "Used only for the impression-weighted series. A query is flagged synthetic if it starts with 'evaluate the ', starts with 'i am a' plus a digit, has more than 30 words, or has 8 or more words with 0 clicks on 20 or more days in the month. This does not catch every tool prompt (see findings), so impression series after June 2026 are still contaminated.",
   "ga4_ai_sources": "chatgpt = chatgpt.com, chatgpt, openai, chat.openai.com. perplexity = perplexity.ai, perplexity. gemini = gemini.google.com, gemini. copilot = copilot.com, copilot.microsoft.com. claude = claude.ai. Excluded: yahoogemini, *.chatgpt.site. Organic = medium does not match cpc, ppc, paid, display or cpm.",
   "known_limits": [
-   "Search Console query rows hold 32% to 70% of the site's clicks per month (anonymized queries are missing). The share drops from 43% to 49% in late 2025 to 32% to 41% in 2026, and the impression ratio drops from about 130% to about 70%. So the export behaved differently before and after the turn of the year. Compare shares, not raw volumes, across that line.",
+   "Search Console query rows hold 32% to 70% of the site's clicks per month (anonymized queries are missing). CBD: 43% to 49% from Aug to Nov 2025, 32% to 70% in 2026, no figures for Dec 2025 to Feb 2026. When the export changed is not known. Compare shares, not raw volumes, across the turn of the year.",
    "CW Search Console query rows start 2026-04-08. CW has no query data for 2025-08 to 2026-03.",
    "CBD GA4 has no rows for 2025-08, 2025-09 and 2026-03, and only 9, 19 and 5 days in 2025-10, 2026-02 and 2026-04.",
    "Google AI Overviews and AI Mode clicks arrive as google organic in GA4. They cannot be split out.",

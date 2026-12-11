@@ -5,7 +5,7 @@
   "mean_words_per_query_change_pct": {
    "proposed": null,
    "unit": "percent change week on week",
-   "observed_context": "CBD monthly click-weighted mean words 2.55 to 3.27 (Aug 2025 to Nov 2026). CW 3.01 to 3.86 (Apr to Nov 2026). Largest CBD month-to-month move about 8%."
+   "observed_context": "CBD monthly click-weighted mean words 2.55 to 3.27 (Aug 2025 to Nov 2026). CW 3.01 to 3.86 (Apr to Nov 2026). Largest CBD month-to-month move about 10% (Jun to Jul 2026)."
   },
   "share_7plus_words_change_pp": {
    "proposed": null,
@@ -50,12 +50,12 @@
   "ai_referral_sessions_change_pct": {
    "proposed": null,
    "unit": "percent change week on week, organic only",
-   "basis": "GA4 via BigQuery. CBD 262 to 848 organic AI sessions a month from May 2026, CW 86 to 181. Paid ChatGPT traffic excluded."
+   "basis": "GA4 via BigQuery. CBD 283 to 848 organic AI sessions a month from May 2026, CW 86 to 181. Paid ChatGPT traffic excluded."
   },
   "ai_referral_conversions_change": {
    "proposed": null,
    "unit": "conversions week on week",
-   "basis": "CBD 13 to 77 a month from May 2026, CW 1 to 8."
+   "basis": "CBD 13 to 77 a month from May 2026 (definition of conversion not checked), CW 1 to 8."
   }
  },
  "platform": {

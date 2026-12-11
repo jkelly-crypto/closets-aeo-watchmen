@@ -322,7 +322,7 @@
       "set_by": "James, 2026-12-11",
       "source_rule": "Real queries of 8 or more words with at least 1 click in the last 7 days, from BigQuery Search Console tables. Never invented. If fewer than 5 are found, the Trickster proposes fewer.",
       "approval_rule": "Proposals go in memory/proposals/<date>-prompts.md. Nothing is added to Profound or Brand Radar without James's OK. No agent in this repo has a write tool for either.",
-      "known_limit": "BigQuery has no row cap, so 5 a week looks possible: 10 clicked long queries were found in 18 months with little effort. Query rows hold only 32% to 64% of site clicks, so some real queries are hidden by Google's anonymization."
+      "known_limit": "BigQuery has no row cap. 10 clicked long queries were found across 18 months, so 5 new ones a week is not yet shown to be possible. Query rows hold only 32% to 70% of site clicks, so some real queries are hidden by Google's anonymization."
     }
   },
   "competitors": {
