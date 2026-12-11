@@ -37,7 +37,7 @@ CW: Profound visibility 8.9% all prompts, 8.8% non-branded (rank 11, Nov 2026). 
 
 ## Watch out
 
-- Someone else edits the Profound panel: 5 California prompts were replaced on 2026-12-11 between the snapshot and the tagging. New prompts arrive untagged.
+- James changes the Profound panel directly at times (for example with Profound on a call). On 2026-12-11 he swapped 5 California prompts on purpose (see `research/panel/changes.md`). Prompts he adds arrive untagged: tag them branded or non-branded on the next run's check and log it.
 - Profound returns the prompt's own id inside `tag_ids` for 55 prompts. It is not a real tag. Ignore it.
 
 ## Open questions

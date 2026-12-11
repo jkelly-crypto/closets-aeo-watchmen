@@ -44,3 +44,4 @@ Dated entries. Append only. Never edit or delete an entry.
 - With James's OK: 5 prompts added to Profound (tag from-search-console); 497 prompts tagged branded or non-branded. The CW gap holds on non-branded prompts (8.8% vs CBD 25.8%, Nov 2026).
 - James set the platform and competitor rules, kept thresholds null, chose 4-week rolling totals, and allowed 8 platform hosts (added to the Closets Watchmen environment).
 - Sentinels, weekly run and CLAUDE.md updated. Phase 2 ready. First run not started.
+- Panel swap noted: James swapped 5 California prompts on purpose during a call with Profound on 2026-12-11 (5 removed: financing, kids closet, master closet budget, master closet renovation cost, custom closet cost; 5 added: long-term reviews, built-in wardrobes, Orange County installers, what to check before signing, Sacramento own systems). The 5 added were tagged non-branded. Details in research/panel/changes.md.
