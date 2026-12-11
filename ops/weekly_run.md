@@ -29,7 +29,7 @@ Because each run starts fresh, everything the next run needs must be in the repo
    Each writes `memory/signals/<date>-<name>.json` as `{_meta, signals: [{signal, value, previous, change, source, threshold_crossed}, ...]}`. Sentinels have no shell: they do not commit.
 3. Check that all five files exist and parse as JSON. If a Sentinel failed, retry it once. If it fails twice, stop that Sentinel, note it as missing and carry on. Then the main session commits the signal and proposal files as `weekly: <date> sentinel signals` and pushes.
 4. Start `conspiracy-cross-ai-search-watch-messenger`. It writes `memory/signals/<date>-merged.json` with only the signals that crossed a threshold or are new.
-5. Check the `parliament_trigger` rule in `config/thresholds.json`. If it is met (a documented platform change to how sources are picked or answers shown; a threshold crossing on 2 or more models for 2 weeks, once thresholds are set; the first run of the month; or James asks) and no Parliament memo exists in `reports/decisions/` for this month, run `parliament-cross-aeo-strategy-evidence`, `-risk` and `-homeowner` once, in parallel, on the merged signals. The main session writes the memo to `reports/decisions/<date>-parliament.md`. It recommends only. James decides.
+5. Check the `parliament_trigger` rule in `config/thresholds.json`. If it is met (a documented platform change to how sources are picked or answers shown; a threshold crossing on 2 or more models for 2 weeks, once thresholds are set; the first run of the month; or James asks) and no Parliament memo exists in `reports/decisions/` for this month, run `parliament-cross-aeo-strategy-evidence`, `-risk` and `-homeowner` once, in parallel, on the merged signals. The main session writes the memo to `reports/decisions/<date>-parliament.md`. It recommends only. James decides. A vote to change the strategy counts only if that member opened every deciding source itself (James, 2026-12-11). If it did not, the main session records the vote as `wait` and says why in the memo. Keep votes may rely on summaries.
 6. Start `pod-cross-seo-memory-keeper`. It appends to `memory/log.md` and rewrites `memory/state.md`.
 7. Start `pod-cross-seo-memory-caller`. It links the Parliament memo if one was written. It writes `reports/weekly/<date>.md`, one page at most.
 8. Append one line to `memory/bigquery_bytes.md`: date, bytes scanned per Sentinel (from each file's `_meta.bytes_scanned`), run total.
@@ -48,6 +48,8 @@ Because each run starts fresh, everything the next run needs must be in the repo
 - Prompts are proposed, never added. Only James adds a prompt to Profound or Brand Radar, or tells a session to.
 - Do not create Jira tickets or send messages. The report is a draft for James.
 - Every claim has a source URL, the date opened, and a type: measured, vendor claim or opinion.
+- Google ranking updates (core, spam) and other site or Google events go to SEO Watchmen's `memory/rankings/events.md`. SEO Watchmen owns it. Never write them there or anywhere on this branch as an events log. The platform Sentinel may report them as platform items only.
+- CBD branded queries use the corrected rule in `research/baseline.json` (`method.branded`), set 2026-12-11.
 
 ## Quarterly
 

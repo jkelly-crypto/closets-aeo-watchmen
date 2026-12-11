@@ -81,7 +81,8 @@
       "value": "set",
       "set_by": "James, 2026-12-11",
       "rule": "Call the Parliament when any of these happens, at most once a month unless James calls it: (1) a platform documents a change to how it picks sources or shows answers; (2) after thresholds are set, CW's or CBD's citation share moves past its threshold on 2 or more models for 2 weeks in a row; (3) the first weekly run of each month, as a short standing review; (4) James asks for it.",
-      "once_a_month_log": "reports/decisions/"
+      "once_a_month_log": "reports/decisions/",
+      "vote_rule": "Set by James, 2026-12-11: a member may vote to change the strategy only if it opened every deciding source itself. A vote to keep the strategy may rely on the Messenger's summaries."
     }
   },
   "_basis": "Long-query clicks and AI-referral sessions are judged on 4-week rolling totals, never on one week, because weekly counts are too small to alert on (James, 2026-12-11)."

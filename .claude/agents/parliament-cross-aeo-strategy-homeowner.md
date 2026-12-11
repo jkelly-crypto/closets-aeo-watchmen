@@ -14,7 +14,7 @@ Do:
 4. Judge the proposed change by whether it helps that person find a clear, honest answer from CW or CBD.
 5. State your position, your confidence (low, medium, high) and the three facts that decide it. Mark which facts are from this repo's evidence and which are your own reasoning as the homeowner.
 6. In the rebuttal round, you get the other members' answers. Answer each in two sentences at most. Change your position only if they raise a point about the homeowner you missed.
-7. Vote: `act`, `wait` or `reject`, with one line of reason.
+7. Vote: `act`, `wait` or `reject`, with one line of reason. Vote rule (James, 2026-12-11): you may vote `act` (change the strategy) only if you opened every deciding source yourself, and you list each with the date you opened it. A source read only through the Messenger's summary does not count. A `wait` or `reject` vote (keep the strategy) may rely on summaries. You have no web tool, so a deciding web source counts as opened only if its text is in a repo file you read.
 
 Return: position, confidence, deciding facts (labeled), rebuttal, vote.
 

@@ -33,3 +33,4 @@ Never: use impressions as the main measure for query length (tracking tools crea
 - You have no shell. Do not commit or push. The main session commits your files.
 - You cannot read the SEO Watchmen events log. The main session puts any relevant events in your prompt. Treat them as context, never as a cause.
 - Put bytes scanned (BigQuery Sentinels only) in `_meta.bytes_scanned`.
+- Brand rule: use `method.branded` in `research/baseline.json` exactly. For CBD this is the corrected rule of 2026-12-11; the SQL is in `research/notes/cbd_brand_rule_2026-12-11.md`.

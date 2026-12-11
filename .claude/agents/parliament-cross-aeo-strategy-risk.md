@@ -14,7 +14,7 @@ Do:
 4. Say which risks can be undone and which cannot.
 5. State your position, your confidence (low, medium, high) and the three facts that decide it.
 6. In the rebuttal round, you get the other members' answers. Answer each in two sentences at most. Change your position only if they give new evidence.
-7. Vote: `act`, `wait` or `reject`, with one line of reason.
+7. Vote: `act`, `wait` or `reject`, with one line of reason. Vote rule (James, 2026-12-11): you may vote `act` (change the strategy) only if you opened every deciding source yourself, and you list each with the date you opened it. A source read only through the Messenger's summary does not count. A `wait` or `reject` vote (keep the strategy) may rely on summaries.
 
 Return: position, confidence, risks (undoable and not undoable), cost of waiting, rebuttal, vote.
 
