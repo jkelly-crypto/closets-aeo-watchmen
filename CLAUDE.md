@@ -21,7 +21,11 @@ People are moving from typing short keywords into Google to talking to Google an
 
 - Every agent is read-only outside this repo. Nothing here changes a website, a CMS, a ticket or a setting.
 - Every claim needs a source URL, the date you opened it, and a type: `measured` (a study or first-party data), `vendor claim`, or `opinion`. Open the page. A search snippet is not a source.
-- First-party numbers come only from connected tools. Search Console comes through the Ahrefs GSC tools, Semrush or Supermetrics. AI citations come through Profound. GA4 only if connected. If a tool is not connected, say so and leave the cell blank. Never estimate.
+- First-party numbers come only from connected tools. If a tool is not connected, say so and leave the cell blank. Never estimate.
+  - Search Console comes from BigQuery, project `closet-world-marketing-data`: `api_exports.gsc_data_export` (CW) and `api_exports.gsc_cbd_data_export` (CBD). Ahrefs GSC tools and Semrush are a fallback and a cross-check only. Decided by James on 2026-12-11.
+  - GA4 comes from the same BigQuery project: `api_exports.ga4_cw_data_export` (CW, property 255110623) and `api_exports.ga4_cbd_data_export` (CBD, property 267420842).
+  - AI citations and visibility come through Profound, with Ahrefs Brand Radar as a cross-check.
+  - BigQuery is read-only here: `SELECT` only, totals only, no per-user rows. Filter on `date` and say how many bytes a query scanned in the method note.
 - No credentials, keys or customer personal data in any file.
 - Plain words. Short sentences. No em dashes. No heading ends with a period. Say AEO, not GEO.
 - Commit after each step as `<phase>: <step>` and push the session's branch. Never push to the default branch. Never force push. If a push fails, say so and stop.

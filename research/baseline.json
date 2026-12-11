@@ -1,682 +1,869 @@
 {
- "_status": "PARTIAL AND PROVISIONAL. Not the 16-month baseline as specified. Read the method and the spike note before using any number.",
- "date_range": {
-  "from": "2025-08-01",
-  "to": "2026-11-30"
+ "_status": "PHASE 1 BASELINE, rebuilt 2026-12-11 from BigQuery. Supersedes the Ahrefs-based file (kept at research/notes/baseline_ahrefs_superseded_2026-12-11.json). All values measured. Nothing estimated. Missing months are absent, not zero.",
+ "window": "2025-08-01 to 2026-11-30",
+ "source": {
+  "project": "closet-world-marketing-data",
+  "search_console": {
+   "CW": "api_exports.gsc_data_export",
+   "CBD": "api_exports.gsc_cbd_data_export"
+  },
+  "ga4": {
+   "CW": "api_exports.ga4_cw_data_export (property 255110623)",
+   "CBD": "api_exports.ga4_cbd_data_export (property 267420842)"
+  },
+  "opened_on": "2026-12-11",
+  "bytes_scanned_total": "about 5 GB across all Phase 1 queries"
  },
- "generated": "2026-12-11",
  "method": {
-  "tool": "Ahrefs gsc-keywords, project 8553153, web search, country US, one pull per calendar month, limit 10000 requested.",
-  "cap": "Every pull returned exactly 500 rows (an unseen cap). Rows appear ordered by clicks, so each month is the top 500 queries by clicks. Long queries with few clicks are under-represented, so 7-plus-word shares are likely LOW. Do not read them as shares of all queries.",
-  "words": "Split on whitespace.",
-  "question_form": "First word is one of: who, what, when, where, why, how, can, does, do, is, are, should, which, will",
-  "branded_excluded": "Queries matching closets by design, closet by design, closetsbydesign, closet world, closetworld are dropped for the non_branded figures.",
-  "coverage": "impressions in the 500 rows divided by the month total from gsc-performance-history (US). Known only 2025-08 to 2026-02. The history endpoint returns no CBD months after 2026-02 (a 11-day daily series for 2026-10 appeared once), so coverage is null from 2026-03.",
-  "attempts_failed": "Server-side filters to isolate 7-plus-word queries (regex) returned Bad Gateway twice. Stopped per rule. Not retried.",
-  "spike_note": "In 2026-10 and 2026-11 one query, \"how to organize media room\" (0 clicks), accounts for 88% and 94% of question-form impressions in the set. \"walk in closet renovation ideas\" has 24,682 impressions in 2026-11. The top500_non_branded_excluding_two_spike_queries view removes both. With them removed, there is no clear rise in question share or mean words. Use that view, not top500_all.",
-  "spike_queries_impressions_by_month": {
+  "search_console_scope": "country = usa, all devices. Query rows summed over date, page and device into one row per brand, month and query. Query text lowercased and spaces collapsed.",
+  "words": "Words = space-separated tokens. Question = starts with how, what, which, who, where, when, why, is, are, can, do, does, did, should, will, would, could, was or were.",
+  "branded": "CW: closet world or closetworld. CBD: closets by design, closetsbydesign or cbd.",
+  "primary_measure": "Click-weighted. AI tracking tools run prompts through Google and create impressions but never click. Clicks are the best proxy for real people.",
+  "synthetic_filter": "Used only for the impression-weighted series. A query is flagged synthetic if it starts with 'evaluate the ', starts with 'i am a' plus a digit, has more than 30 words, or has 8 or more words with 0 clicks on 20 or more days in the month. This does not catch every tool prompt (see findings), so impression series after June 2026 are still contaminated.",
+  "ga4_ai_sources": "chatgpt = chatgpt.com, chatgpt, openai, chat.openai.com. perplexity = perplexity.ai, perplexity. gemini = gemini.google.com, gemini. copilot = copilot.com, copilot.microsoft.com. claude = claude.ai. Excluded: yahoogemini, *.chatgpt.site. Organic = medium does not match cpc, ppc, paid, display or cpm.",
+  "known_limits": [
+   "Search Console query rows hold 32% to 70% of the site's clicks per month (anonymized queries are missing). The share drops from 43% to 49% in late 2025 to 32% to 41% in 2026, and the impression ratio drops from about 130% to about 70%. So the export behaved differently before and after the turn of the year. Compare shares, not raw volumes, across that line.",
+   "CW Search Console query rows start 2026-04-08. CW has no query data for 2025-08 to 2026-03.",
+   "CBD GA4 has no rows for 2025-08, 2025-09 and 2026-03, and only 9, 19 and 5 days in 2025-10, 2026-02 and 2026-04.",
+   "Google AI Overviews and AI Mode clicks arrive as google organic in GA4. They cannot be split out.",
+   "Monthly click counts behind the long-query shares are small (non-branded clicks per month: CBD 475 to 2,741, CW 204 to 2,111)."
+  ]
+ },
+ "search_console": {
+  "CBD": {
    "2025-08": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 10190,
+    "clicks_non_branded": 2741,
+    "click_weighted_mean_words_all": 2.944,
+    "pct_clicks_7plus_words_all": 0.22,
+    "pct_clicks_question_all": 0.58,
+    "click_weighted_mean_words_non_branded": 2.593,
+    "pct_clicks_7plus_words_non_branded": 0.58,
+    "pct_clicks_question_non_branded": 1.53,
+    "queries_8plus_words_with_a_click": 2,
+    "pct_impressions_flagged_synthetic": 0.7,
+    "imp_weighted_mean_words_non_branded_filtered": 3.212,
+    "pct_impressions_7plus_words_non_branded_filtered": 0.73,
+    "pct_impressions_question_non_branded_filtered": 1.0,
+    "pct_impressions_branded_filtered": 14.84
    },
    "2025-09": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 8317,
+    "clicks_non_branded": 2376,
+    "click_weighted_mean_words_all": 2.933,
+    "pct_clicks_7plus_words_all": 0.26,
+    "pct_clicks_question_all": 0.48,
+    "click_weighted_mean_words_non_branded": 2.547,
+    "pct_clicks_7plus_words_non_branded": 0.51,
+    "pct_clicks_question_non_branded": 1.14,
+    "queries_8plus_words_with_a_click": 0,
+    "pct_impressions_flagged_synthetic": 0.98,
+    "imp_weighted_mean_words_non_branded_filtered": 3.048,
+    "pct_impressions_7plus_words_non_branded_filtered": 0.99,
+    "pct_impressions_question_non_branded_filtered": 1.07,
+    "pct_impressions_branded_filtered": 18.02
    },
    "2025-10": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 7536,
+    "clicks_non_branded": 2330,
+    "click_weighted_mean_words_all": 2.951,
+    "pct_clicks_7plus_words_all": 0.16,
+    "pct_clicks_question_all": 0.4,
+    "click_weighted_mean_words_non_branded": 2.657,
+    "pct_clicks_7plus_words_non_branded": 0.43,
+    "pct_clicks_question_non_branded": 0.86,
+    "queries_8plus_words_with_a_click": 1,
+    "pct_impressions_flagged_synthetic": 1.45,
+    "imp_weighted_mean_words_non_branded_filtered": 2.858,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.0,
+    "pct_impressions_question_non_branded_filtered": 1.01,
+    "pct_impressions_branded_filtered": 21.78
    },
    "2025-11": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 6065,
+    "clicks_non_branded": 2123,
+    "click_weighted_mean_words_all": 2.963,
+    "pct_clicks_7plus_words_all": 0.26,
+    "pct_clicks_question_all": 0.49,
+    "click_weighted_mean_words_non_branded": 2.677,
+    "pct_clicks_7plus_words_non_branded": 0.42,
+    "pct_clicks_question_non_branded": 0.8,
+    "queries_8plus_words_with_a_click": 4,
+    "pct_impressions_flagged_synthetic": 0.93,
+    "imp_weighted_mean_words_non_branded_filtered": 2.838,
+    "pct_impressions_7plus_words_non_branded_filtered": 0.92,
+    "pct_impressions_question_non_branded_filtered": 1.17,
+    "pct_impressions_branded_filtered": 20.31
    },
    "2025-12": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 5703,
+    "clicks_non_branded": 2040,
+    "click_weighted_mean_words_all": 2.952,
+    "pct_clicks_7plus_words_all": 0.21,
+    "pct_clicks_question_all": 0.4,
+    "click_weighted_mean_words_non_branded": 2.676,
+    "pct_clicks_7plus_words_non_branded": 0.34,
+    "pct_clicks_question_non_branded": 0.69,
+    "queries_8plus_words_with_a_click": 2,
+    "pct_impressions_flagged_synthetic": 0.33,
+    "imp_weighted_mean_words_non_branded_filtered": 2.915,
+    "pct_impressions_7plus_words_non_branded_filtered": 0.89,
+    "pct_impressions_question_non_branded_filtered": 1.09,
+    "pct_impressions_branded_filtered": 18.2
    },
    "2026-01": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 7489,
+    "clicks_non_branded": 2507,
+    "click_weighted_mean_words_all": 2.998,
+    "pct_clicks_7plus_words_all": 0.44,
+    "pct_clicks_question_all": 0.55,
+    "click_weighted_mean_words_non_branded": 2.747,
+    "pct_clicks_7plus_words_non_branded": 0.84,
+    "pct_clicks_question_non_branded": 1.0,
+    "queries_8plus_words_with_a_click": 3,
+    "pct_impressions_flagged_synthetic": 0.23,
+    "imp_weighted_mean_words_non_branded_filtered": 2.959,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.17,
+    "pct_impressions_question_non_branded_filtered": 2.89,
+    "pct_impressions_branded_filtered": 27.14
    },
    "2026-02": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 4557,
+    "clicks_non_branded": 1111,
+    "click_weighted_mean_words_all": 3.061,
+    "pct_clicks_7plus_words_all": 0.5,
+    "pct_clicks_question_all": 0.99,
+    "click_weighted_mean_words_non_branded": 2.822,
+    "pct_clicks_7plus_words_non_branded": 0.9,
+    "pct_clicks_question_non_branded": 2.34,
+    "queries_8plus_words_with_a_click": 3,
+    "pct_impressions_flagged_synthetic": 0.11,
+    "imp_weighted_mean_words_non_branded_filtered": 2.955,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.18,
+    "pct_impressions_question_non_branded_filtered": 1.83,
+    "pct_impressions_branded_filtered": 34.98
    },
    "2026-03": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 3976,
+    "clicks_non_branded": 748,
+    "click_weighted_mean_words_all": 3.124,
+    "pct_clicks_7plus_words_all": 0.58,
+    "pct_clicks_question_all": 1.08,
+    "click_weighted_mean_words_non_branded": 2.981,
+    "pct_clicks_7plus_words_non_branded": 1.87,
+    "pct_clicks_question_non_branded": 3.74,
+    "queries_8plus_words_with_a_click": 5,
+    "pct_impressions_flagged_synthetic": 0.14,
+    "imp_weighted_mean_words_non_branded_filtered": 2.908,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.38,
+    "pct_impressions_question_non_branded_filtered": 2.34,
+    "pct_impressions_branded_filtered": 38.92
    },
    "2026-04": {
-    "how to organize media room": 1162,
-    "walk in closet renovation ideas": null
+    "clicks_all": 4266,
+    "clicks_non_branded": 796,
+    "click_weighted_mean_words_all": 3.127,
+    "pct_clicks_7plus_words_all": 0.54,
+    "pct_clicks_question_all": 1.41,
+    "click_weighted_mean_words_non_branded": 3.031,
+    "pct_clicks_7plus_words_non_branded": 2.14,
+    "pct_clicks_question_non_branded": 6.16,
+    "queries_8plus_words_with_a_click": 6,
+    "pct_impressions_flagged_synthetic": 0.23,
+    "imp_weighted_mean_words_non_branded_filtered": 2.933,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.34,
+    "pct_impressions_question_non_branded_filtered": 2.52,
+    "pct_impressions_branded_filtered": 39.43
    },
    "2026-05": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 4161,
+    "clicks_non_branded": 820,
+    "click_weighted_mean_words_all": 3.169,
+    "pct_clicks_7plus_words_all": 0.94,
+    "pct_clicks_question_all": 1.63,
+    "click_weighted_mean_words_non_branded": 3.082,
+    "pct_clicks_7plus_words_non_branded": 2.8,
+    "pct_clicks_question_non_branded": 6.1,
+    "queries_8plus_words_with_a_click": 6,
+    "pct_impressions_flagged_synthetic": 0.7,
+    "imp_weighted_mean_words_non_branded_filtered": 3.005,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.5,
+    "pct_impressions_question_non_branded_filtered": 4.06,
+    "pct_impressions_branded_filtered": 37.92
    },
    "2026-06": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 5845,
+    "clicks_non_branded": 2642,
+    "click_weighted_mean_words_all": 3.038,
+    "pct_clicks_7plus_words_all": 0.89,
+    "pct_clicks_question_all": 1.49,
+    "click_weighted_mean_words_non_branded": 2.844,
+    "pct_clicks_7plus_words_non_branded": 1.32,
+    "pct_clicks_question_non_branded": 2.08,
+    "queries_8plus_words_with_a_click": 8,
+    "pct_impressions_flagged_synthetic": 0.74,
+    "imp_weighted_mean_words_non_branded_filtered": 3.038,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.65,
+    "pct_impressions_question_non_branded_filtered": 3.12,
+    "pct_impressions_branded_filtered": 41.39
    },
    "2026-07": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 4047,
+    "clicks_non_branded": 670,
+    "click_weighted_mean_words_all": 3.192,
+    "pct_clicks_7plus_words_all": 0.99,
+    "pct_clicks_question_all": 1.73,
+    "click_weighted_mean_words_non_branded": 3.133,
+    "pct_clicks_7plus_words_non_branded": 3.58,
+    "pct_clicks_question_non_branded": 5.67,
+    "queries_8plus_words_with_a_click": 7,
+    "pct_impressions_flagged_synthetic": 1.13,
+    "imp_weighted_mean_words_non_branded_filtered": 3.083,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.84,
+    "pct_impressions_question_non_branded_filtered": 3.03,
+    "pct_impressions_branded_filtered": 45.12
    },
    "2026-08": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 3963,
+    "clicks_non_branded": 657,
+    "click_weighted_mean_words_all": 3.226,
+    "pct_clicks_7plus_words_all": 1.19,
+    "pct_clicks_question_all": 1.94,
+    "click_weighted_mean_words_non_branded": 3.269,
+    "pct_clicks_7plus_words_non_branded": 4.57,
+    "pct_clicks_question_non_branded": 7.46,
+    "queries_8plus_words_with_a_click": 10,
+    "pct_impressions_flagged_synthetic": 1.51,
+    "imp_weighted_mean_words_non_branded_filtered": 3.114,
+    "pct_impressions_7plus_words_non_branded_filtered": 2.22,
+    "pct_impressions_question_non_branded_filtered": 3.21,
+    "pct_impressions_branded_filtered": 46.88
    },
    "2026-09": {
-    "how to organize media room": null,
-    "walk in closet renovation ideas": null
+    "clicks_all": 3512,
+    "clicks_non_branded": 554,
+    "click_weighted_mean_words_all": 3.223,
+    "pct_clicks_7plus_words_all": 0.74,
+    "pct_clicks_question_all": 1.62,
+    "click_weighted_mean_words_non_branded": 3.042,
+    "pct_clicks_7plus_words_non_branded": 3.07,
+    "pct_clicks_question_non_branded": 5.23,
+    "queries_8plus_words_with_a_click": 4,
+    "pct_impressions_flagged_synthetic": 1.13,
+    "imp_weighted_mean_words_non_branded_filtered": 2.906,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.66,
+    "pct_impressions_question_non_branded_filtered": 2.43,
+    "pct_impressions_branded_filtered": 42.2
    },
    "2026-10": {
-    "how to organize media room": 13375,
-    "walk in closet renovation ideas": 2930
+    "clicks_all": 3202,
+    "clicks_non_branded": 475,
+    "click_weighted_mean_words_all": 3.243,
+    "pct_clicks_7plus_words_all": 0.78,
+    "pct_clicks_question_all": 0.97,
+    "click_weighted_mean_words_non_branded": 3.067,
+    "pct_clicks_7plus_words_non_branded": 3.16,
+    "pct_clicks_question_non_branded": 2.74,
+    "queries_8plus_words_with_a_click": 4,
+    "pct_impressions_flagged_synthetic": 1.13,
+    "imp_weighted_mean_words_non_branded_filtered": 3.087,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.86,
+    "pct_impressions_question_non_branded_filtered": 7.11,
+    "pct_impressions_branded_filtered": 44.93
    },
    "2026-11": {
-    "how to organize media room": 28969,
-    "walk in closet renovation ideas": 24682
+    "clicks_all": 3210,
+    "clicks_non_branded": 681,
+    "click_weighted_mean_words_all": 3.199,
+    "pct_clicks_7plus_words_all": 0.81,
+    "pct_clicks_question_all": 0.84,
+    "click_weighted_mean_words_non_branded": 3.007,
+    "pct_clicks_7plus_words_non_branded": 2.64,
+    "pct_clicks_question_non_branded": 2.06,
+    "queries_8plus_words_with_a_click": 6,
+    "pct_impressions_flagged_synthetic": 5.8,
+    "imp_weighted_mean_words_non_branded_filtered": 3.404,
+    "pct_impressions_7plus_words_non_branded_filtered": 1.63,
+    "pct_impressions_question_non_branded_filtered": 8.66,
+    "pct_impressions_branded_filtered": 33.52
    }
   },
-  "row_cap": "Hard cap confirmed: a request with limit 800 returned 500 rows. gsc-keywords has no offset or cursor parameter, so more rows cannot be paged.",
-  "month_mapping_check": "Raw files were mapped to months by call order. Independently checked against unfiltered single-row probes of the top query for 2025-08, 2026-02, 2026-03, 2026-07, 2026-10 and 2026-11: file value is 91% to 95% of the probe in every case (US filter explains the gap). The other 10 months are not independently checked."
- },
- "CBD": {
-  "2025-08": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 248095,
-    "mean_words_impression_weighted": 2.714,
-    "share_impr_7plus_words": 0.00383,
-    "share_impr_question_form": 0.00814,
-    "share_queries_7plus_words": 0.012,
-    "queries_7plus_words": 6
+  "CW": {
+   "2026-04": {
+    "clicks_all": 637,
+    "clicks_non_branded": 204,
+    "click_weighted_mean_words_all": 2.708,
+    "pct_clicks_7plus_words_all": 2.98,
+    "pct_clicks_question_all": 3.77,
+    "click_weighted_mean_words_non_branded": 3.863,
+    "pct_clicks_7plus_words_non_branded": 9.31,
+    "pct_clicks_question_non_branded": 11.27,
+    "queries_8plus_words_with_a_click": 11,
+    "pct_impressions_flagged_synthetic": 0.0,
+    "imp_weighted_mean_words_non_branded_filtered": 3.428,
+    "pct_impressions_7plus_words_non_branded_filtered": 3.94,
+    "pct_impressions_question_non_branded_filtered": 5.5,
+    "pct_impressions_branded_filtered": 19.86
    },
-   "top500_non_branded": {
-    "queries": 396,
-    "impressions": 196636,
-    "mean_words_impression_weighted": 2.579,
-    "share_impr_7plus_words": 0.00369,
-    "share_impr_question_form": 0.00768,
-    "share_queries_7plus_words": 0.0101,
-    "queries_7plus_words": 4
+   "2026-05": {
+    "clicks_all": 3573,
+    "clicks_non_branded": 2020,
+    "click_weighted_mean_words_all": 2.71,
+    "pct_clicks_7plus_words_all": 1.6,
+    "pct_clicks_question_all": 2.94,
+    "click_weighted_mean_words_non_branded": 3.073,
+    "pct_clicks_7plus_words_non_branded": 2.82,
+    "pct_clicks_question_non_branded": 4.85,
+    "queries_8plus_words_with_a_click": 23,
+    "pct_impressions_flagged_synthetic": 0.53,
+    "imp_weighted_mean_words_non_branded_filtered": 3.383,
+    "pct_impressions_7plus_words_non_branded_filtered": 3.28,
+    "pct_impressions_question_non_branded_filtered": 4.77,
+    "pct_impressions_branded_filtered": 19.48
    },
-   "month_total_impressions": 1213634,
-   "month_total_clicks": 12680,
-   "coverage": 0.204,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 396,
-    "impressions": 196636,
-    "mean_words_impression_weighted": 2.579,
-    "share_impr_7plus_words": 0.00369,
-    "share_impr_question_form": 0.00768
+   "2026-06": {
+    "clicks_all": 3660,
+    "clicks_non_branded": 2111,
+    "click_weighted_mean_words_all": 2.668,
+    "pct_clicks_7plus_words_all": 1.15,
+    "pct_clicks_question_all": 1.75,
+    "click_weighted_mean_words_non_branded": 3.013,
+    "pct_clicks_7plus_words_non_branded": 1.99,
+    "pct_clicks_question_non_branded": 2.61,
+    "queries_8plus_words_with_a_click": 18,
+    "pct_impressions_flagged_synthetic": 0.46,
+    "imp_weighted_mean_words_non_branded_filtered": 3.252,
+    "pct_impressions_7plus_words_non_branded_filtered": 2.58,
+    "pct_impressions_question_non_branded_filtered": 4.05,
+    "pct_impressions_branded_filtered": 22.14
+   },
+   "2026-07": {
+    "clicks_all": 1995,
+    "clicks_non_branded": 472,
+    "click_weighted_mean_words_all": 2.474,
+    "pct_clicks_7plus_words_all": 1.0,
+    "pct_clicks_question_all": 2.21,
+    "click_weighted_mean_words_non_branded": 3.367,
+    "pct_clicks_7plus_words_non_branded": 4.24,
+    "pct_clicks_question_non_branded": 8.05,
+    "queries_8plus_words_with_a_click": 10,
+    "pct_impressions_flagged_synthetic": 0.8,
+    "imp_weighted_mean_words_non_branded_filtered": 3.22,
+    "pct_impressions_7plus_words_non_branded_filtered": 2.29,
+    "pct_impressions_question_non_branded_filtered": 3.62,
+    "pct_impressions_branded_filtered": 24.55
+   },
+   "2026-08": {
+    "clicks_all": 1778,
+    "clicks_non_branded": 328,
+    "click_weighted_mean_words_all": 2.413,
+    "pct_clicks_7plus_words_all": 1.01,
+    "pct_clicks_question_all": 2.25,
+    "click_weighted_mean_words_non_branded": 3.415,
+    "pct_clicks_7plus_words_non_branded": 5.49,
+    "pct_clicks_question_non_branded": 8.84,
+    "queries_8plus_words_with_a_click": 13,
+    "pct_impressions_flagged_synthetic": 3.08,
+    "imp_weighted_mean_words_non_branded_filtered": 3.295,
+    "pct_impressions_7plus_words_non_branded_filtered": 2.44,
+    "pct_impressions_question_non_branded_filtered": 3.7,
+    "pct_impressions_branded_filtered": 29.2
+   },
+   "2026-09": {
+    "clicks_all": 1760,
+    "clicks_non_branded": 391,
+    "click_weighted_mean_words_all": 2.494,
+    "pct_clicks_7plus_words_all": 1.82,
+    "pct_clicks_question_all": 3.3,
+    "click_weighted_mean_words_non_branded": 3.56,
+    "pct_clicks_7plus_words_non_branded": 8.18,
+    "pct_clicks_question_non_branded": 12.53,
+    "queries_8plus_words_with_a_click": 18,
+    "pct_impressions_flagged_synthetic": 2.83,
+    "imp_weighted_mean_words_non_branded_filtered": 3.431,
+    "pct_impressions_7plus_words_non_branded_filtered": 2.69,
+    "pct_impressions_question_non_branded_filtered": 5.23,
+    "pct_impressions_branded_filtered": 30.71
+   },
+   "2026-10": {
+    "clicks_all": 1499,
+    "clicks_non_branded": 450,
+    "click_weighted_mean_words_all": 2.649,
+    "pct_clicks_7plus_words_all": 2.33,
+    "pct_clicks_question_all": 4.8,
+    "click_weighted_mean_words_non_branded": 3.744,
+    "pct_clicks_7plus_words_non_branded": 7.78,
+    "pct_clicks_question_non_branded": 14.22,
+    "queries_8plus_words_with_a_click": 16,
+    "pct_impressions_flagged_synthetic": 2.89,
+    "imp_weighted_mean_words_non_branded_filtered": 3.476,
+    "pct_impressions_7plus_words_non_branded_filtered": 3.24,
+    "pct_impressions_question_non_branded_filtered": 6.96,
+    "pct_impressions_branded_filtered": 28.48
+   },
+   "2026-11": {
+    "clicks_all": 1542,
+    "clicks_non_branded": 387,
+    "click_weighted_mean_words_all": 2.57,
+    "pct_clicks_7plus_words_all": 1.36,
+    "pct_clicks_question_all": 2.85,
+    "click_weighted_mean_words_non_branded": 3.786,
+    "pct_clicks_7plus_words_non_branded": 5.43,
+    "pct_clicks_question_non_branded": 7.75,
+    "queries_8plus_words_with_a_click": 11,
+    "pct_impressions_flagged_synthetic": 2.86,
+    "imp_weighted_mean_words_non_branded_filtered": 3.611,
+    "pct_impressions_7plus_words_non_branded_filtered": 2.38,
+    "pct_impressions_question_non_branded_filtered": 13.93,
+    "pct_impressions_branded_filtered": 22.18
    }
   },
-  "2025-09": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 207361,
-    "mean_words_impression_weighted": 2.688,
-    "share_impr_7plus_words": 0.00371,
-    "share_impr_question_form": 0.00456,
-    "share_queries_7plus_words": 0.016,
-    "queries_7plus_words": 8
+  "click_coverage_pct_of_site_total": {
+   "CBD": {
+    "2025-08": 48.5,
+    "2025-09": 46.6,
+    "2025-10": 44.0,
+    "2025-11": 43.1,
+    "2026-03": 32.0,
+    "2026-04": 35.8,
+    "2026-05": 34.3,
+    "2026-06": 41.4,
+    "2026-07": 33.3,
+    "2026-08": 33.7,
+    "2026-09": 69.7,
+    "2026-10": 47.9,
+    "2026-11": 34.2
    },
-   "top500_non_branded": {
-    "queries": 382,
-    "impressions": 163076,
-    "mean_words_impression_weighted": 2.537,
-    "share_impr_7plus_words": 0.00368,
-    "share_impr_question_form": 0.00368,
-    "share_queries_7plus_words": 0.01047,
-    "queries_7plus_words": 4
-   },
-   "month_total_impressions": 789984,
-   "month_total_clicks": 10640,
-   "coverage": 0.262,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 382,
-    "impressions": 163076,
-    "mean_words_impression_weighted": 2.537,
-    "share_impr_7plus_words": 0.00368,
-    "share_impr_question_form": 0.00368
-   }
-  },
-  "2025-10": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 180591,
-    "mean_words_impression_weighted": 2.656,
-    "share_impr_7plus_words": 0.00302,
-    "share_impr_question_form": 0.00287,
-    "share_queries_7plus_words": 0.006,
-    "queries_7plus_words": 3
-   },
-   "top500_non_branded": {
-    "queries": 401,
-    "impressions": 142080,
-    "mean_words_impression_weighted": 2.51,
-    "share_impr_7plus_words": 0.00384,
-    "share_impr_question_form": 0.00201,
-    "share_queries_7plus_words": 0.00748,
-    "queries_7plus_words": 3
-   },
-   "month_total_impressions": 617980,
-   "month_total_clicks": 9942,
-   "coverage": 0.292,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 401,
-    "impressions": 142080,
-    "mean_words_impression_weighted": 2.51,
-    "share_impr_7plus_words": 0.00384,
-    "share_impr_question_form": 0.00201
-   }
-  },
-  "2025-11": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 250743,
-    "mean_words_impression_weighted": 2.652,
-    "share_impr_7plus_words": 0.00359,
-    "share_impr_question_form": 0.00258,
-    "share_queries_7plus_words": 0.012,
-    "queries_7plus_words": 6
-   },
-   "top500_non_branded": {
-    "queries": 408,
-    "impressions": 204641,
-    "mean_words_impression_weighted": 2.523,
-    "share_impr_7plus_words": 0.00343,
-    "share_impr_question_form": 0.00119,
-    "share_queries_7plus_words": 0.00735,
-    "queries_7plus_words": 3
-   },
-   "month_total_impressions": 681299,
-   "month_total_clicks": 8276,
-   "coverage": 0.368,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 408,
-    "impressions": 204641,
-    "mean_words_impression_weighted": 2.523,
-    "share_impr_7plus_words": 0.00343,
-    "share_impr_question_form": 0.00119
-   }
-  },
-  "2025-12": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 267796,
-    "mean_words_impression_weighted": 2.532,
-    "share_impr_7plus_words": 0.00364,
-    "share_impr_question_form": 0.00204,
-    "share_queries_7plus_words": 0.012,
-    "queries_7plus_words": 6
-   },
-   "top500_non_branded": {
-    "queries": 415,
-    "impressions": 225162,
-    "mean_words_impression_weighted": 2.404,
-    "share_impr_7plus_words": 0.00349,
-    "share_impr_question_form": 0.00127,
-    "share_queries_7plus_words": 0.00964,
-    "queries_7plus_words": 4
-   },
-   "month_total_impressions": 806762,
-   "month_total_clicks": 7698,
-   "coverage": 0.332,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 415,
-    "impressions": 225162,
-    "mean_words_impression_weighted": 2.404,
-    "share_impr_7plus_words": 0.00349,
-    "share_impr_question_form": 0.00127
-   }
-  },
-  "2026-01": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 337761,
-    "mean_words_impression_weighted": 2.477,
-    "share_impr_7plus_words": 0.00335,
-    "share_impr_question_form": 0.00143,
-    "share_queries_7plus_words": 0.008,
-    "queries_7plus_words": 4
-   },
-   "top500_non_branded": {
-    "queries": 409,
-    "impressions": 283236,
-    "mean_words_impression_weighted": 2.335,
-    "share_impr_7plus_words": 0.00338,
-    "share_impr_question_form": 0.00023,
-    "share_queries_7plus_words": 0.00489,
-    "queries_7plus_words": 2
-   },
-   "month_total_impressions": 921210,
-   "month_total_clicks": 10162,
-   "coverage": 0.367,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 409,
-    "impressions": 283236,
-    "mean_words_impression_weighted": 2.335,
-    "share_impr_7plus_words": 0.00338,
-    "share_impr_question_form": 0.00023
-   }
-  },
-  "2026-02": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 150014,
-    "mean_words_impression_weighted": 2.622,
-    "share_impr_7plus_words": 0.00471,
-    "share_impr_question_form": 0.01159,
-    "share_queries_7plus_words": 0.026,
-    "queries_7plus_words": 13
-   },
-   "top500_non_branded": {
-    "queries": 370,
-    "impressions": 117564,
-    "mean_words_impression_weighted": 2.441,
-    "share_impr_7plus_words": 0.00468,
-    "share_impr_question_form": 0.01281,
-    "share_queries_7plus_words": 0.02432,
-    "queries_7plus_words": 9
-   },
-   "month_total_impressions": 584994,
-   "month_total_clicks": 6529,
-   "coverage": 0.256,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 370,
-    "impressions": 117564,
-    "mean_words_impression_weighted": 2.441,
-    "share_impr_7plus_words": 0.00468,
-    "share_impr_question_form": 0.01281
-   }
-  },
-  "2026-03": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 205439,
-    "mean_words_impression_weighted": 2.617,
-    "share_impr_7plus_words": 0.00386,
-    "share_impr_question_form": 0.01326,
-    "share_queries_7plus_words": 0.032,
-    "queries_7plus_words": 16
-   },
-   "top500_non_branded": {
-    "queries": 361,
-    "impressions": 157209,
-    "mean_words_impression_weighted": 2.41,
-    "share_impr_7plus_words": 0.00337,
-    "share_impr_question_form": 0.01428,
-    "share_queries_7plus_words": 0.03047,
-    "queries_7plus_words": 11
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 361,
-    "impressions": 157209,
-    "mean_words_impression_weighted": 2.41,
-    "share_impr_7plus_words": 0.00337,
-    "share_impr_question_form": 0.01428
-   }
-  },
-  "2026-04": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 205851,
-    "mean_words_impression_weighted": 2.687,
-    "share_impr_7plus_words": 0.00525,
-    "share_impr_question_form": 0.02286,
-    "share_queries_7plus_words": 0.03,
-    "queries_7plus_words": 15
-   },
-   "top500_non_branded": {
-    "queries": 380,
-    "impressions": 158565,
-    "mean_words_impression_weighted": 2.498,
-    "share_impr_7plus_words": 0.00573,
-    "share_impr_question_form": 0.02732,
-    "share_queries_7plus_words": 0.03421,
-    "queries_7plus_words": 13
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 379,
-    "impressions": 157403,
-    "mean_words_impression_weighted": 2.48,
-    "share_impr_7plus_words": 0.00577,
-    "share_impr_question_form": 0.02014
-   }
-  },
-  "2026-05": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 207682,
-    "mean_words_impression_weighted": 2.559,
-    "share_impr_7plus_words": 0.00972,
-    "share_impr_question_form": 0.01946,
-    "share_queries_7plus_words": 0.04,
-    "queries_7plus_words": 20
-   },
-   "top500_non_branded": {
-    "queries": 347,
-    "impressions": 160459,
-    "mean_words_impression_weighted": 2.325,
-    "share_impr_7plus_words": 0.01123,
-    "share_impr_question_form": 0.02297,
-    "share_queries_7plus_words": 0.04323,
-    "queries_7plus_words": 15
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 347,
-    "impressions": 160459,
-    "mean_words_impression_weighted": 2.325,
-    "share_impr_7plus_words": 0.01123,
-    "share_impr_question_form": 0.02297
-   }
-  },
-  "2026-06": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 168305,
-    "mean_words_impression_weighted": 2.76,
-    "share_impr_7plus_words": 0.01194,
-    "share_impr_question_form": 0.02002,
-    "share_queries_7plus_words": 0.052,
-    "queries_7plus_words": 26
-   },
-   "top500_non_branded": {
-    "queries": 371,
-    "impressions": 123855,
-    "mean_words_impression_weighted": 2.553,
-    "share_impr_7plus_words": 0.01443,
-    "share_impr_question_form": 0.02119,
-    "share_queries_7plus_words": 0.06199,
-    "queries_7plus_words": 23
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 371,
-    "impressions": 123855,
-    "mean_words_impression_weighted": 2.553,
-    "share_impr_7plus_words": 0.01443,
-    "share_impr_question_form": 0.02119
-   }
-  },
-  "2026-07": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 184638,
-    "mean_words_impression_weighted": 2.827,
-    "share_impr_7plus_words": 0.0115,
-    "share_impr_question_form": 0.01724,
-    "share_queries_7plus_words": 0.04,
-    "queries_7plus_words": 20
-   },
-   "top500_non_branded": {
-    "queries": 364,
-    "impressions": 135634,
-    "mean_words_impression_weighted": 2.648,
-    "share_impr_7plus_words": 0.01294,
-    "share_impr_question_form": 0.0164,
-    "share_queries_7plus_words": 0.03846,
-    "queries_7plus_words": 14
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 364,
-    "impressions": 135634,
-    "mean_words_impression_weighted": 2.648,
-    "share_impr_7plus_words": 0.01294,
-    "share_impr_question_form": 0.0164
-   }
-  },
-  "2026-08": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 165860,
-    "mean_words_impression_weighted": 2.834,
-    "share_impr_7plus_words": 0.01173,
-    "share_impr_question_form": 0.02108,
-    "share_queries_7plus_words": 0.046,
-    "queries_7plus_words": 23
-   },
-   "top500_non_branded": {
-    "queries": 372,
-    "impressions": 117070,
-    "mean_words_impression_weighted": 2.64,
-    "share_impr_7plus_words": 0.01439,
-    "share_impr_question_form": 0.025,
-    "share_queries_7plus_words": 0.04839,
-    "queries_7plus_words": 18
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 372,
-    "impressions": 117070,
-    "mean_words_impression_weighted": 2.64,
-    "share_impr_7plus_words": 0.01439,
-    "share_impr_question_form": 0.025
-   }
-  },
-  "2026-09": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 220658,
-    "mean_words_impression_weighted": 2.745,
-    "share_impr_7plus_words": 0.00649,
-    "share_impr_question_form": 0.01426,
-    "share_queries_7plus_words": 0.028,
-    "queries_7plus_words": 14
-   },
-   "top500_non_branded": {
-    "queries": 370,
-    "impressions": 177834,
-    "mean_words_impression_weighted": 2.6,
-    "share_impr_7plus_words": 0.00636,
-    "share_impr_question_form": 0.01463,
-    "share_queries_7plus_words": 0.02432,
-    "queries_7plus_words": 9
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 370,
-    "impressions": 177834,
-    "mean_words_impression_weighted": 2.6,
-    "share_impr_7plus_words": 0.00636,
-    "share_impr_question_form": 0.01463
-   }
-  },
-  "2026-10": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 201034,
-    "mean_words_impression_weighted": 2.928,
-    "share_impr_7plus_words": 0.0054,
-    "share_impr_question_form": 0.0752,
-    "share_queries_7plus_words": 0.026,
-    "queries_7plus_words": 13
-   },
-   "top500_non_branded": {
-    "queries": 364,
-    "impressions": 160242,
-    "mean_words_impression_weighted": 2.815,
-    "share_impr_7plus_words": 0.0053,
-    "share_impr_question_form": 0.09163,
-    "share_queries_7plus_words": 0.02198,
-    "queries_7plus_words": 8
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 362,
-    "impressions": 143937,
-    "mean_words_impression_weighted": 2.567,
-    "share_impr_7plus_words": 0.00591,
-    "share_impr_question_form": 0.00909
-   }
-  },
-  "2026-11": {
-   "top500_all": {
-    "queries": 500,
-    "impressions": 312909,
-    "mean_words_impression_weighted": 3.375,
-    "share_impr_7plus_words": 0.00278,
-    "share_impr_question_form": 0.09866,
-    "share_queries_7plus_words": 0.028,
-    "queries_7plus_words": 14
-   },
-   "top500_non_branded": {
-    "queries": 378,
-    "impressions": 273223,
-    "mean_words_impression_weighted": 3.378,
-    "share_impr_7plus_words": 0.00261,
-    "share_impr_question_form": 0.11185,
-    "share_queries_7plus_words": 0.02381,
-    "queries_7plus_words": 9
-   },
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "coverage": null,
-   "top500_non_branded_excluding_two_spike_queries": {
-    "queries": 376,
-    "impressions": 219572,
-    "mean_words_impression_weighted": 2.982,
-    "share_impr_7plus_words": 0.00325,
-    "share_impr_question_form": 0.00725
+   "CW": {
+    "2026-04": 43.8,
+    "2026-05": 56.0,
+    "2026-06": 63.6,
+    "2026-07": 54.5,
+    "2026-08": 57.5,
+    "2026-09": 52.5,
+    "2026-10": 44.5,
+    "2026-11": 51.2
    }
   }
  },
- "CW": {
-  "2025-08": {
-   "query_level_metrics": null,
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "note": "null: no rows returned by history endpoint"
-  },
-  "2025-09": {
-   "query_level_metrics": null,
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "note": "null: no rows returned by history endpoint"
-  },
-  "2025-10": {
-   "query_level_metrics": null,
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "note": "null: no rows returned by history endpoint"
-  },
-  "2025-11": {
-   "query_level_metrics": null,
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "note": "null: no rows returned by history endpoint"
-  },
-  "2025-12": {
-   "query_level_metrics": null,
-   "month_total_impressions": null,
-   "month_total_clicks": null,
-   "note": "null: no rows returned by history endpoint"
-  },
-  "2026-01": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 117804,
-   "month_total_clicks": 871,
-   "note": "partial"
-  },
-  "2026-02": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 605258,
-   "month_total_clicks": 4895,
-   "note": null
-  },
-  "2026-03": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 625906,
-   "month_total_clicks": 4499,
-   "note": null
-  },
-  "2026-04": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 528906,
-   "month_total_clicks": 4840,
-   "note": null
-  },
-  "2026-05": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 530556,
-   "month_total_clicks": 5876,
-   "note": null
-  },
-  "2026-06": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 433468,
-   "month_total_clicks": 5350,
-   "note": null
-  },
-  "2026-07": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 354962,
-   "month_total_clicks": 3463,
-   "note": null
-  },
-  "2026-08": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 280160,
-   "month_total_clicks": 2881,
-   "note": null
-  },
-  "2026-09": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 267258,
-   "month_total_clicks": 3133,
-   "note": null
-  },
-  "2026-10": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 296803,
-   "month_total_clicks": 3110,
-   "note": null
-  },
-  "2026-11": {
-   "query_level_metrics": null,
-   "query_level_status": "null: Ahrefs gsc-keywords returned \"No GSC data available\" (3 failures); Supermetrics not authenticated",
-   "month_total_impressions": 11894,
-   "month_total_clicks": 106,
-   "note": "partial"
-  }
+ "synthetic_query_evidence": {
+  "profound_panel_match": "Of 60 randomly sampled non-template Profound panel prompts, 26 appear word for word in CW Search Console and 33 in CBD, 0 clicks, first seen 2026-07-15 (CW) and 2026-07-04 (CBD). The Profound panel was created in July and August 2026.",
+  "evaluate_template": "Queries starting 'evaluate the ... company closets by design on ...' run daily from 2026-07 on, 0 clicks. Same template as the Profound sentiment prompts.",
+  "persona_prompts": "From 2026-11-17, 3,822 CBD queries of 101 to 165 words starting 'i am a 45-54 year old female. my main motivations ...', 31,410 impressions, 0 clicks. These alone are 3.3M of CBD's 5.9M word-impressions in Nov 2026.",
+  "flagged_share_of_impressions": "CBD 0.1% to 1.5% each month to Oct 2026, 5.8% in Nov 2026. CW 0.5% to 3.1%."
  },
- "ai_referral_traffic": {
-  "CBD": null,
-  "CW": null,
-  "status": "null: GA4 not connected; Profound referrals 403 (CBD) and 0 rows (CW, Nov 2026)"
+ "ga4_ai_referrals": {
+  "CBD": {
+   "2025-10": {
+    "days_in_export": 9,
+    "all_sessions": 199369,
+    "ai_organic_sessions": 34,
+    "ai_organic_share_pct": 0.017,
+    "chatgpt": 29,
+    "perplexity": 2,
+    "gemini": 1,
+    "copilot": 2,
+    "claude": 0,
+    "ai_organic_engaged_pct": 55.9,
+    "ai_organic_conversions": 0,
+    "ai_paid_sessions": 0
+   },
+   "2025-11": {
+    "days_in_export": 30,
+    "all_sessions": 590939,
+    "ai_organic_sessions": 98,
+    "ai_organic_share_pct": 0.017,
+    "chatgpt": 87,
+    "perplexity": 4,
+    "gemini": 3,
+    "copilot": 4,
+    "claude": 0,
+    "ai_organic_engaged_pct": 64.3,
+    "ai_organic_conversions": 1,
+    "ai_paid_sessions": 0
+   },
+   "2025-12": {
+    "days_in_export": 31,
+    "all_sessions": 544316,
+    "ai_organic_sessions": 112,
+    "ai_organic_share_pct": 0.021,
+    "chatgpt": 96,
+    "perplexity": 8,
+    "gemini": 5,
+    "copilot": 2,
+    "claude": 1,
+    "ai_organic_engaged_pct": 64.3,
+    "ai_organic_conversions": 5,
+    "ai_paid_sessions": 0
+   },
+   "2026-01": {
+    "days_in_export": 31,
+    "all_sessions": 665855,
+    "ai_organic_sessions": 155,
+    "ai_organic_share_pct": 0.023,
+    "chatgpt": 130,
+    "perplexity": 6,
+    "gemini": 17,
+    "copilot": 2,
+    "claude": 0,
+    "ai_organic_engaged_pct": 57.4,
+    "ai_organic_conversions": 10,
+    "ai_paid_sessions": 0
+   },
+   "2026-02": {
+    "days_in_export": 19,
+    "all_sessions": 420909,
+    "ai_organic_sessions": 90,
+    "ai_organic_share_pct": 0.021,
+    "chatgpt": 69,
+    "perplexity": 8,
+    "gemini": 8,
+    "copilot": 5,
+    "claude": 0,
+    "ai_organic_engaged_pct": 62.2,
+    "ai_organic_conversions": 5,
+    "ai_paid_sessions": 0
+   },
+   "2026-04": {
+    "days_in_export": 5,
+    "all_sessions": 105744,
+    "ai_organic_sessions": 33,
+    "ai_organic_share_pct": 0.031,
+    "chatgpt": 25,
+    "perplexity": 3,
+    "gemini": 5,
+    "copilot": 0,
+    "claude": 0,
+    "ai_organic_engaged_pct": 60.6,
+    "ai_organic_conversions": 4,
+    "ai_paid_sessions": 0
+   },
+   "2026-05": {
+    "days_in_export": 31,
+    "all_sessions": 671695,
+    "ai_organic_sessions": 625,
+    "ai_organic_share_pct": 0.093,
+    "chatgpt": 603,
+    "perplexity": 11,
+    "gemini": 7,
+    "copilot": 4,
+    "claude": 0,
+    "ai_organic_engaged_pct": 68.8,
+    "ai_organic_conversions": 31,
+    "ai_paid_sessions": 0
+   },
+   "2026-06": {
+    "days_in_export": 30,
+    "all_sessions": 657651,
+    "ai_organic_sessions": 848,
+    "ai_organic_share_pct": 0.129,
+    "chatgpt": 827,
+    "perplexity": 6,
+    "gemini": 14,
+    "copilot": 0,
+    "claude": 1,
+    "ai_organic_engaged_pct": 63.0,
+    "ai_organic_conversions": 47,
+    "ai_paid_sessions": 713
+   },
+   "2026-07": {
+    "days_in_export": 31,
+    "all_sessions": 734257,
+    "ai_organic_sessions": 355,
+    "ai_organic_share_pct": 0.048,
+    "chatgpt": 337,
+    "perplexity": 5,
+    "gemini": 9,
+    "copilot": 2,
+    "claude": 2,
+    "ai_organic_engaged_pct": 68.5,
+    "ai_organic_conversions": 13,
+    "ai_paid_sessions": 1826
+   },
+   "2026-08": {
+    "days_in_export": 31,
+    "all_sessions": 735417,
+    "ai_organic_sessions": 360,
+    "ai_organic_share_pct": 0.049,
+    "chatgpt": 343,
+    "perplexity": 5,
+    "gemini": 9,
+    "copilot": 2,
+    "claude": 1,
+    "ai_organic_engaged_pct": 70.3,
+    "ai_organic_conversions": 41,
+    "ai_paid_sessions": 1
+   },
+   "2026-09": {
+    "days_in_export": 30,
+    "all_sessions": 735564,
+    "ai_organic_sessions": 372,
+    "ai_organic_share_pct": 0.051,
+    "chatgpt": 343,
+    "perplexity": 5,
+    "gemini": 15,
+    "copilot": 6,
+    "claude": 3,
+    "ai_organic_engaged_pct": 66.1,
+    "ai_organic_conversions": 62,
+    "ai_paid_sessions": 0
+   },
+   "2026-10": {
+    "days_in_export": 31,
+    "all_sessions": 746772,
+    "ai_organic_sessions": 283,
+    "ai_organic_share_pct": 0.038,
+    "chatgpt": 262,
+    "perplexity": 4,
+    "gemini": 5,
+    "copilot": 3,
+    "claude": 9,
+    "ai_organic_engaged_pct": 72.1,
+    "ai_organic_conversions": 47,
+    "ai_paid_sessions": 4
+   },
+   "2026-11": {
+    "days_in_export": 30,
+    "all_sessions": 731471,
+    "ai_organic_sessions": 433,
+    "ai_organic_share_pct": 0.059,
+    "chatgpt": 410,
+    "perplexity": 12,
+    "gemini": 11,
+    "copilot": 0,
+    "claude": 0,
+    "ai_organic_engaged_pct": 68.4,
+    "ai_organic_conversions": 77,
+    "ai_paid_sessions": 10
+   }
+  },
+  "CW": {
+   "2025-08": {
+    "days_in_export": 31,
+    "all_sessions": 255624,
+    "ai_organic_sessions": 104,
+    "ai_organic_share_pct": 0.041,
+    "chatgpt": 84,
+    "perplexity": 13,
+    "gemini": 5,
+    "copilot": 2,
+    "claude": 0,
+    "ai_organic_engaged_pct": 51.9,
+    "ai_organic_conversions": 2,
+    "ai_paid_sessions": 0
+   },
+   "2025-09": {
+    "days_in_export": 30,
+    "all_sessions": 241575,
+    "ai_organic_sessions": 123,
+    "ai_organic_share_pct": 0.051,
+    "chatgpt": 87,
+    "perplexity": 21,
+    "gemini": 13,
+    "copilot": 2,
+    "claude": 0,
+    "ai_organic_engaged_pct": 48.8,
+    "ai_organic_conversions": 3,
+    "ai_paid_sessions": 0
+   },
+   "2025-10": {
+    "days_in_export": 31,
+    "all_sessions": 283623,
+    "ai_organic_sessions": 105,
+    "ai_organic_share_pct": 0.037,
+    "chatgpt": 82,
+    "perplexity": 9,
+    "gemini": 13,
+    "copilot": 1,
+    "claude": 0,
+    "ai_organic_engaged_pct": 53.3,
+    "ai_organic_conversions": 1,
+    "ai_paid_sessions": 0
+   },
+   "2025-11": {
+    "days_in_export": 30,
+    "all_sessions": 252226,
+    "ai_organic_sessions": 141,
+    "ai_organic_share_pct": 0.056,
+    "chatgpt": 101,
+    "perplexity": 30,
+    "gemini": 9,
+    "copilot": 1,
+    "claude": 0,
+    "ai_organic_engaged_pct": 60.3,
+    "ai_organic_conversions": 1,
+    "ai_paid_sessions": 0
+   },
+   "2025-12": {
+    "days_in_export": 31,
+    "all_sessions": 288071,
+    "ai_organic_sessions": 129,
+    "ai_organic_share_pct": 0.045,
+    "chatgpt": 72,
+    "perplexity": 36,
+    "gemini": 21,
+    "copilot": 0,
+    "claude": 0,
+    "ai_organic_engaged_pct": 55.8,
+    "ai_organic_conversions": 4,
+    "ai_paid_sessions": 0
+   },
+   "2026-01": {
+    "days_in_export": 31,
+    "all_sessions": 360152,
+    "ai_organic_sessions": 136,
+    "ai_organic_share_pct": 0.038,
+    "chatgpt": 91,
+    "perplexity": 24,
+    "gemini": 20,
+    "copilot": 0,
+    "claude": 1,
+    "ai_organic_engaged_pct": 63.2,
+    "ai_organic_conversions": 7,
+    "ai_paid_sessions": 0
+   },
+   "2026-02": {
+    "days_in_export": 28,
+    "all_sessions": 346387,
+    "ai_organic_sessions": 146,
+    "ai_organic_share_pct": 0.042,
+    "chatgpt": 83,
+    "perplexity": 18,
+    "gemini": 43,
+    "copilot": 2,
+    "claude": 0,
+    "ai_organic_engaged_pct": 57.5,
+    "ai_organic_conversions": 3,
+    "ai_paid_sessions": 0
+   },
+   "2026-03": {
+    "days_in_export": 31,
+    "all_sessions": 252296,
+    "ai_organic_sessions": 170,
+    "ai_organic_share_pct": 0.067,
+    "chatgpt": 127,
+    "perplexity": 13,
+    "gemini": 29,
+    "copilot": 0,
+    "claude": 1,
+    "ai_organic_engaged_pct": 58.8,
+    "ai_organic_conversions": 3,
+    "ai_paid_sessions": 0
+   },
+   "2026-04": {
+    "days_in_export": 30,
+    "all_sessions": 217740,
+    "ai_organic_sessions": 181,
+    "ai_organic_share_pct": 0.083,
+    "chatgpt": 120,
+    "perplexity": 15,
+    "gemini": 45,
+    "copilot": 0,
+    "claude": 1,
+    "ai_organic_engaged_pct": 53.0,
+    "ai_organic_conversions": 5,
+    "ai_paid_sessions": 0
+   },
+   "2026-05": {
+    "days_in_export": 31,
+    "all_sessions": 241376,
+    "ai_organic_sessions": 143,
+    "ai_organic_share_pct": 0.059,
+    "chatgpt": 88,
+    "perplexity": 23,
+    "gemini": 31,
+    "copilot": 1,
+    "claude": 0,
+    "ai_organic_engaged_pct": 62.2,
+    "ai_organic_conversions": 7,
+    "ai_paid_sessions": 0
+   },
+   "2026-06": {
+    "days_in_export": 30,
+    "all_sessions": 261448,
+    "ai_organic_sessions": 94,
+    "ai_organic_share_pct": 0.036,
+    "chatgpt": 75,
+    "perplexity": 8,
+    "gemini": 3,
+    "copilot": 1,
+    "claude": 7,
+    "ai_organic_engaged_pct": 76.6,
+    "ai_organic_conversions": 6,
+    "ai_paid_sessions": 2
+   },
+   "2026-07": {
+    "days_in_export": 31,
+    "all_sessions": 255598,
+    "ai_organic_sessions": 86,
+    "ai_organic_share_pct": 0.034,
+    "chatgpt": 52,
+    "perplexity": 6,
+    "gemini": 9,
+    "copilot": 0,
+    "claude": 19,
+    "ai_organic_engaged_pct": 64.0,
+    "ai_organic_conversions": 2,
+    "ai_paid_sessions": 1
+   },
+   "2026-08": {
+    "days_in_export": 31,
+    "all_sessions": 259673,
+    "ai_organic_sessions": 121,
+    "ai_organic_share_pct": 0.047,
+    "chatgpt": 104,
+    "perplexity": 8,
+    "gemini": 8,
+    "copilot": 1,
+    "claude": 0,
+    "ai_organic_engaged_pct": 66.9,
+    "ai_organic_conversions": 2,
+    "ai_paid_sessions": 0
+   },
+   "2026-09": {
+    "days_in_export": 30,
+    "all_sessions": 253248,
+    "ai_organic_sessions": 94,
+    "ai_organic_share_pct": 0.037,
+    "chatgpt": 89,
+    "perplexity": 2,
+    "gemini": 2,
+    "copilot": 1,
+    "claude": 0,
+    "ai_organic_engaged_pct": 70.2,
+    "ai_organic_conversions": 6,
+    "ai_paid_sessions": 0
+   },
+   "2026-10": {
+    "days_in_export": 31,
+    "all_sessions": 265350,
+    "ai_organic_sessions": 93,
+    "ai_organic_share_pct": 0.035,
+    "chatgpt": 86,
+    "perplexity": 2,
+    "gemini": 2,
+    "copilot": 3,
+    "claude": 0,
+    "ai_organic_engaged_pct": 72.0,
+    "ai_organic_conversions": 8,
+    "ai_paid_sessions": 0
+   },
+   "2026-11": {
+    "days_in_export": 30,
+    "all_sessions": 270698,
+    "ai_organic_sessions": 148,
+    "ai_organic_share_pct": 0.055,
+    "chatgpt": 139,
+    "perplexity": 6,
+    "gemini": 1,
+    "copilot": 0,
+    "claude": 2,
+    "ai_organic_engaged_pct": 77.0,
+    "ai_organic_conversions": 8,
+    "ai_paid_sessions": 0
+   }
+  },
+  "paid_note": "CBD ChatGPT sessions with medium cpc (ChatGPT ads): 713 in 2026-06 and 1,826 in 2026-07. Excluded from organic.",
+  "site_engaged_pct_range": "Site-wide engaged session rate 27.6% to 41.2% across both brands."
  }
 }

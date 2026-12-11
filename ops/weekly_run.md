@@ -21,7 +21,7 @@ Because each run starts fresh, everything the next run needs must be in the repo
 1. Confirm you are on the session's own branch and the working tree is clean.
 2. Start the five Sentinels in parallel, each with a fresh context and none told what the others will write:
    - `conspiracy-cross-ai-search-watch-platform`
-   - `conspiracy-cross-ai-search-watch-query-shape`
+   - `conspiracy-cross-ai-search-watch-query-shape` (BigQuery Search Console and GA4: click-weighted query shape and organic AI referral sessions)
    - `conspiracy-cross-ai-search-watch-citations`
    - `conspiracy-cross-ai-search-watch-competitors`
    - `conspiracy-cross-ai-search-watch-trickster` (writes `memory/proposals/<date>-prompts.md` as well as its signal file)
@@ -38,7 +38,8 @@ Because each run starts fresh, everything the next run needs must be in the repo
 
 - Read-only outside this repo. No website, CMS, ticket or setting changes.
 - A Sentinel never reads another Sentinel's file.
-- First-party numbers only from connected tools. If a tool is missing, leave the cell null and say so.
+- First-party numbers only from connected tools. Search Console and GA4 come from BigQuery, project `closet-world-marketing-data`, `SELECT` only, totals only, filtered on `date`, bytes scanned noted. Ahrefs GSC is a cross-check. If a tool is missing, leave the cell null and say so.
+- Query length is measured by clicks, not impressions. Tracking tools, including our own Profound panel, put long 0-click queries into Search Console.
 - Prompts are proposed, never added. Only James adds a prompt to Profound or Brand Radar, or tells a session to.
 - Do not create Jira tickets or send messages. The report is a draft for James.
 - Every claim has a source URL, the date opened, and a type: measured, vendor claim or opinion.

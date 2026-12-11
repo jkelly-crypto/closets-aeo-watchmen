@@ -128,90 +128,101 @@
         "nearest_tracked": "How long does a Closets by Design installation take? (names a brand; no generic version)"
       }
     ],
-    "B_from_search_console": [
-      {
-        "text": "walk in closet designs for a master bedroom",
-        "impressions": 5625,
-        "clicks": 57,
-        "brand": "CBD",
-        "in_profound_panel": "partly",
-        "nearest_tracked": "What are the best custom closet designs for a walk in closet?"
-      },
-      {
-        "text": "small walk in closet designs for a master bedroom",
-        "impressions": 653,
-        "clicks": 13,
-        "brand": "CBD",
-        "in_profound_panel": "partly",
-        "nearest_tracked": "same nearest prompt"
-      },
-      {
-        "text": "modern walk in closet designs for a master bedroom",
-        "impressions": 454,
-        "clicks": 12,
-        "brand": "CBD",
-        "in_profound_panel": "partly",
-        "nearest_tracked": "same nearest prompt"
-      },
-      {
-        "text": "how to organize clothes in closet by category",
-        "impressions": 225,
-        "clicks": 6,
-        "brand": "CBD",
-        "in_profound_panel": "not tracked",
-        "nearest_tracked": null
-      },
-      {
-        "text": "simple walk in closet designs for a master bedroom",
-        "impressions": 206,
-        "clicks": 4,
-        "brand": "CBD",
-        "in_profound_panel": "partly",
-        "nearest_tracked": "same nearest prompt"
-      },
-      {
-        "text": "is it better to organize closet by color or style",
-        "impressions": 20,
-        "clicks": 1,
-        "brand": "CBD",
-        "in_profound_panel": "not tracked",
-        "nearest_tracked": null
-      },
-      {
-        "text": "best way to store out of season clothes",
-        "impressions": 4,
-        "clicks": 1,
-        "brand": "CBD",
-        "in_profound_panel": "covered",
-        "nearest_tracked": "How should I store out-of-season clothes?"
-      },
-      {
-        "text": "is it better to keep shoes in their boxes",
-        "impressions": 2,
-        "clicks": 1,
-        "brand": "CBD",
-        "in_profound_panel": "not tracked",
-        "nearest_tracked": null
-      }
-    ],
-    "B_left_out": [
-      {
-        "text": "what is the best flooring for a garage",
-        "reason": "off topic for closet products"
-      },
-      {
-        "text": "how much is a murphy bed from california closets",
-        "reason": "names a competitor"
-      },
-      {
-        "text": "how to put outfits together from your own closet",
-        "reason": "styling, not storage"
-      },
-      {
-        "text": "should you organize your closet by color or style",
-        "reason": "near copy of an included query"
-      }
-    ],
+    "B_from_search_console": {
+      "_source": "BigQuery closet-world-marketing-data, api_exports.gsc_cbd_data_export and gsc_data_export, 2025-06-10 to 2026-12-09, opened 2026-12-11, 496 MB scanned",
+      "_rule": "Real queries of 8 or more words with at least 1 click, not naming a brand or competitor. Clicks are used to keep out tracking-tool prompts, which show impressions but never clicks. Panel match is a word-overlap check against research/panel/profound_prompts_2026-12-11.csv plus judgement.",
+      "items": [
+        {
+          "text": "walk in closet designs for a master bedroom",
+          "brand": "CBD",
+          "impressions": 11991,
+          "clicks": 100,
+          "in_profound_panel": "partly",
+          "nearest_tracked": "What are the best custom closet designs for a walk in closet?"
+        },
+        {
+          "text": "how deep does a closet need to be to hang clothes",
+          "brand": "CW",
+          "impressions": 1127,
+          "clicks": 10,
+          "in_profound_panel": "not tracked",
+          "nearest_tracked": "How much space do you need for a custom closet? (loose match)"
+        },
+        {
+          "text": "how to organize clothes in closet by category",
+          "brand": "CBD",
+          "impressions": 706,
+          "clicks": 10,
+          "in_profound_panel": "not tracked",
+          "nearest_tracked": null
+        },
+        {
+          "text": "what is the standard size of a closet",
+          "brand": "CW",
+          "impressions": 242,
+          "clicks": 6,
+          "in_profound_panel": "not tracked",
+          "nearest_tracked": "Can I get custom closets for standard size closets? (different question)"
+        },
+        {
+          "text": "how to organize a closet with sliding doors",
+          "brand": "CW",
+          "impressions": 201,
+          "clicks": 5,
+          "in_profound_panel": "not tracked",
+          "nearest_tracked": "Which companies install custom closet doors such as sliding, bifold, or barn doors? (different question)"
+        },
+        {
+          "text": "laundry room ideas with stackable washer and dryer",
+          "brand": "CW",
+          "impressions": 197,
+          "clicks": 4,
+          "in_profound_panel": "partly",
+          "nearest_tracked": "Where can I buy laundry room cabinets that fit a stacked washer and dryer?"
+        },
+        {
+          "text": "small laundry room ideas with top loading washer and dryer",
+          "brand": "CW",
+          "impressions": 56,
+          "clicks": 2,
+          "in_profound_panel": "partly",
+          "nearest_tracked": "Which companies design built-in cabinets for a small laundry room around a side-by-side washer and dryer?"
+        },
+        {
+          "text": "how to turn sliding closet doors into french doors",
+          "brand": "CW",
+          "impressions": 162,
+          "clicks": 2,
+          "in_profound_panel": "not tracked",
+          "nearest_tracked": null
+        },
+        {
+          "text": "how deep does a coat closet need to be",
+          "brand": "CW",
+          "impressions": 425,
+          "clicks": 1,
+          "in_profound_panel": "not tracked",
+          "nearest_tracked": null
+        },
+        {
+          "text": "is it better to organize closet by color or style",
+          "brand": "CBD and CW",
+          "impressions": 145,
+          "clicks": 2,
+          "in_profound_panel": "not tracked",
+          "nearest_tracked": null
+        }
+      ]
+    },
+    "B_left_out": {
+      "reason": "Off topic, likely synthetic, or near copies of a kept query.",
+      "examples": [
+        "yard sale and garage sale queries (off topic)",
+        "create an overview of various closet system types and their benefits (reads like a tool prompt)",
+        "small, modern and simple walk in closet designs for a master bedroom (near copies of item 1)",
+        "other closet depth variants (near copies of item 2)"
+      ]
+    },
     "proposed_additions_waiting_for_james": {
       "_status": "PROPOSED. Not added. Adding a prompt to Profound or Brand Radar is a write, so James decides. Nothing here has been sent.",
       "_where": "Profound org Closet World, category Custom closets, region United States, same six models as the panel, analysis type visibility. Topics are existing Profound topics.",
@@ -219,28 +230,28 @@
         {
           "n": 1,
           "prompt": "How do I organize clothes in a closet by category?",
-          "real_query_source": "how to organize clothes in closet by category (CBD Search Console, 225 impressions, 6 clicks)",
+          "real_query_source": "how to organize clothes in closet by category (CBD, BigQuery, 706 impressions, 10 clicks)",
           "profound_topic": "Closet Design",
           "why": "Not tracked. Real query, question form added."
         },
         {
           "n": 2,
           "prompt": "Is it better to organize a closet by color or by style?",
-          "real_query_source": "is it better to organize closet by color or style (CBD Search Console, 20 impressions, 1 click)",
+          "real_query_source": "is it better to organize closet by color or style (CBD and CW, BigQuery, 145 impressions, 2 clicks)",
           "profound_topic": "Closet Design",
           "why": "Not tracked."
         },
         {
           "n": 3,
           "prompt": "Is it better to keep shoes in their boxes?",
-          "real_query_source": "is it better to keep shoes in their boxes (CBD Search Console, 2 impressions, 1 click)",
+          "real_query_source": "is it better to keep shoes in their boxes (CBD, Ahrefs GSC sample, 2 impressions, 1 click). Not rechecked in BigQuery",
           "profound_topic": "Closet Design",
           "why": "Not tracked. Very low volume. Cheap to add, easy to drop."
         },
         {
           "n": 4,
           "prompt": "What are good walk-in closet design ideas for a master bedroom?",
-          "real_query_source": "walk in closet designs for a master bedroom and 3 near copies (CBD Search Console, 5,625 impressions, 57 clicks for the main one)",
+          "real_query_source": "walk in closet designs for a master bedroom (CBD, BigQuery, 11,991 impressions, 100 clicks)",
           "profound_topic": "Walk In Closets",
           "why": "Partly tracked. The panel has a general walk-in design prompt but not the master bedroom angle that drives real impressions."
         },
@@ -271,18 +282,47 @@
           "real_query_source": "draft prompt A",
           "profound_topic": "Closet Installation Services",
           "why": "Partly tracked. The panel has the timeline question only with a brand name in it."
+        },
+        {
+          "n": 9,
+          "prompt": "How deep does a closet need to be to hang clothes?",
+          "real_query_source": "how deep does a closet need to be to hang clothes (CW, BigQuery, 1,127 impressions, 10 clicks) and coat closet variant (425 impressions, 1 click)",
+          "profound_topic": "Reach In Closets",
+          "why": "Not tracked. Top clicked long query for CW."
+        },
+        {
+          "n": 10,
+          "prompt": "What is the standard size of a closet?",
+          "real_query_source": "what is the standard size of a closet (CW, BigQuery, 242 impressions, 6 clicks)",
+          "profound_topic": "Closet Design",
+          "why": "Not tracked."
+        },
+        {
+          "n": 11,
+          "prompt": "How do I organize a closet that has sliding doors?",
+          "real_query_source": "how to organize a closet with sliding doors (CW, BigQuery, 201 impressions, 5 clicks)",
+          "profound_topic": "Reach In Closets",
+          "why": "Not tracked. The panel asks who installs doors, not how to organize behind them."
+        },
+        {
+          "n": 12,
+          "prompt": "What are good laundry room ideas for a stackable washer and dryer?",
+          "real_query_source": "laundry room ideas with stackable washer and dryer (CW, BigQuery, 197 impressions, 4 clicks)",
+          "profound_topic": "Laundry Room Storage",
+          "why": "Partly tracked. The panel asks where to buy cabinets, not for ideas."
         }
       ],
       "brand_radar": "Not proposed. Brand Radar holds 7 short prompts as a cross-check sample. Adding prompts there may use plan units. Say so if you want the same 8 there.",
-      "plan_limits": "Not checked. I do not know the prompt limit on the Profound plan."
+      "plan_limits": "Not checked. I do not know the prompt limit on the Profound plan.",
+      "_rechecked": "2026-12-11 against BigQuery. Items 9 to 12 added from BigQuery. Topic names checked against the 20 Profound topics."
     },
     "weekly_new_prompts": {
       "agent": "conspiracy-cross-ai-search-watch-trickster",
       "target_per_week": 5,
       "set_by": "James, 2026-12-11",
-      "source_rule": "Real queries of 8 or more words from first-party Search Console data. Never invented. If fewer than 5 real ones are found, the Trickster proposes fewer.",
+      "source_rule": "Real queries of 8 or more words with at least 1 click in the last 7 days, from BigQuery Search Console tables. Never invented. If fewer than 5 are found, the Trickster proposes fewer.",
       "approval_rule": "Proposals go in memory/proposals/<date>-prompts.md. Nothing is added to Profound or Brand Radar without James's OK. No agent in this repo has a write tool for either.",
-      "known_limit": "The only query-level source that works now is Ahrefs Search Console for CBD, capped at 500 rows. In 16 months only 8 usable queries of 8 or more words were found. Five a week may not be possible until a fuller Search Console source is connected."
+      "known_limit": "BigQuery has no row cap, so 5 a week looks possible: 10 clicked long queries were found in 18 months with little effort. Query rows hold only 32% to 64% of site clicks, so some real queries are hidden by Google's anonymization."
     }
   },
   "competitors": {
@@ -1556,5 +1596,15 @@
     "project": "closet-world-marketing-data",
     "source": "Timur Rakhmatullin's BigQuery Data Map, verified 2026-11-06; confirmed by read-only queries 2026-12-11",
     "note": "See research/connector_check.md. James confirms before it becomes a source."
+  },
+  "sources": {
+    "search_console": {
+      "primary": "BigQuery closet-world-marketing-data api_exports.gsc_data_export (CW), gsc_cbd_data_export (CBD)",
+      "fallback": "Ahrefs GSC tools, Semrush",
+      "decided": "James, 2026-12-11"
+    },
+    "ga4": {
+      "primary": "BigQuery api_exports.ga4_cw_data_export (CW, 255110623), ga4_cbd_data_export (CBD, 267420842)"
+    }
   }
 }

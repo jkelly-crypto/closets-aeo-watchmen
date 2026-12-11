@@ -57,3 +57,12 @@ What this changes:
 - Search Console query data in BigQuery covers both brands with no 500-row cap, from 2025-06-10. That would fix the two biggest gaps: no CW query data and the capped CBD data. It is aggregated through the Search Console API, so anonymized queries are still missing.
 - CLAUDE.md names Ahrefs, Semrush or Supermetrics as the Search Console sources. Using BigQuery for Search Console needs James's OK. GA4 "only if connected" is now met.
 - Cost so far: four small queries, about 0.4 GB scanned in total.
+
+## BigQuery made the source (2026-12-11)
+
+James decided on 2026-12-11 that BigQuery is the Search Console source, and GA4 comes from the same project. CLAUDE.md now says so. The Phase 1 baseline was rebuilt from BigQuery. Ahrefs GSC, Semrush and Supermetrics are now fallback and cross-check only. Supermetrics is still expired.
+
+- Total scanned for the rebuild: about 5 GB, read-only, totals only.
+- The GA4 tables lack 2025-08, 2025-09 and 2026-03 for CBD, and are partial in 2025-10, 2026-02 and 2026-04.
+- CW Search Console query rows start 2026-04-08, although the table's first date is 2025-06-10 for CBD.
+- The rows above in the first table that say "Not connected" or "blank" for GA4 and CW query data are out of date.
