@@ -9,6 +9,7 @@ Written so a fresh session can follow it cold. Runs once a week from a scheduled
 3. Read `config/watchlist.json` and `config/thresholds.json`. If a threshold is null, signals for it carry `threshold_crossed: null`. Do not set it.
 4. Read SEO Watchmen's events log for site and Google events in the last 7 days: `git fetch origin claude/tender-ramanujan-bdgwv0` then `git show FETCH_HEAD:memory/rankings/events.md`. Read only. Never edit, merge or check out that branch. If the fetch fails, say so in the summary. Do not keep an events log here.
 5. Today's date is the run date. Use `YYYY-MM-DD` in every file name.
+6. The run week is the last complete Sunday to Saturday week (James, 2026-12-11). Write its start and end dates into every Sentinel's prompt. The 4-week rolling window is that week and the 3 before it.
 
 ## Branch
 
@@ -30,7 +31,7 @@ Because each run starts fresh, everything the next run needs must be in the repo
 4. Start `conspiracy-cross-ai-search-watch-messenger`. It writes `memory/signals/<date>-merged.json` with only the signals that crossed a threshold or are new.
 5. Start `pod-cross-seo-memory-keeper`. It appends to `memory/log.md` and rewrites `memory/state.md`.
 6. Start `pod-cross-seo-memory-caller`. It writes `reports/weekly/<date>.md`, one page at most.
-7. If a kept signal matches the `parliament_trigger` rule that James wrote in `config/thresholds.json`, do not decide anything. Tell James and offer to run `parliament-cross-aeo-strategy-*` once.
+7. Check the `parliament_trigger` rule in `config/thresholds.json`. If it is met (a documented platform change to how sources are picked or answers shown; a threshold crossing on 2 or more models for 2 weeks, once thresholds are set; the first run of the month; or James asks) and no Parliament memo exists in `reports/decisions/` for this month, run `parliament-cross-aeo-strategy-evidence`, `-risk` and `-homeowner` once, in parallel, on the merged signals. The main session writes the memo to `reports/decisions/<date>-parliament.md`. It recommends only. James decides.
 8. Append one line to `memory/bigquery_bytes.md`: date, bytes scanned per Sentinel, run total.
 9. Commit with `weekly: <date>` and push the branch.
 10. End with a 5-line summary for James: what ran, what was missing, what changed, the one action to consider, and what needs his decision.

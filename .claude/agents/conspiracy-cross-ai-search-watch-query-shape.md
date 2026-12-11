@@ -12,7 +12,7 @@ Source: BigQuery project `closet-world-marketing-data`. Search Console: `api_exp
 BigQuery rules: `SELECT` only. Totals only, never per-user rows. Every query filters on the `date` partition column, or `_TABLE_SUFFIX` for raw `analytics_*` tables. Dry-run a new query first. Put bytes scanned per query and the run total in the signal file as a `bytes_scanned` object.
 
 Do:
-1. Use the last full Monday to Sunday week. Search Console data lags 2 to 3 days. If the week is not complete in the table, use the latest complete week and say so.
+1. Use the week the main session gives you (Sunday to Saturday). If none is given, use the last complete Sunday to Saturday week. Search Console data lags 2 to 3 days. If the week is not complete in the table, use the latest complete week and say so.
 2. Search Console, per brand, country `usa`, all devices, non-branded (brand rule in the baseline method):
    - click-weighted mean words per query
    - share of clicks from queries of 7 or more words, and the count of those clicks

@@ -224,7 +224,7 @@
       ]
     },
     "proposed_additions_waiting_for_james": {
-      "_status": "Items 4 and 9 to 12 were added on 2026-12-11 with James's OK. The other 7 wait for James. No agent adds prompts.",
+      "_status": "Items 4 and 9 to 12 added 2026-12-11. Items 1, 5, 6, 7, 8 approved 2026-12-11 but blocked by the 500-prompt category limit. Items 2 and 3 dropped.",
       "_where": "Profound org Closet World, category Custom closets, region United States, same six models as the panel, analysis type visibility. Topics are existing Profound topics.",
       "items": [
         {
@@ -233,7 +233,8 @@
           "real_query_source": "how to organize clothes in closet by category (CBD, BigQuery, 706 impressions, 10 clicks)",
           "profound_topic": "Closet Design",
           "why": "Not tracked. Real query, question form added.",
-          "status": "Waiting for James"
+          "status": "APPROVED by James 2026-12-11, NOT ADDED: Profound category limit is 500 prompts and 497 are live, so only 3 fit. Waiting for James to choose.",
+          "approved_tag": "from-search-console"
         },
         {
           "n": 2,
@@ -241,7 +242,7 @@
           "real_query_source": "is it better to organize closet by color or style (CBD and CW, BigQuery, 145 impressions, 2 clicks)",
           "profound_topic": "Closet Design",
           "why": "Not tracked.",
-          "status": "Waiting for James"
+          "status": "DROPPED by James 2026-12-11"
         },
         {
           "n": 3,
@@ -249,7 +250,7 @@
           "real_query_source": "is it better to keep shoes in their boxes (CBD, Ahrefs GSC sample, 2 impressions, 1 click). Not rechecked in BigQuery",
           "profound_topic": "Closet Design",
           "why": "Not tracked. Very low volume. Cheap to add, easy to drop.",
-          "status": "Waiting for James"
+          "status": "DROPPED by James 2026-12-11"
         },
         {
           "n": 4,
@@ -266,7 +267,8 @@
           "real_query_source": "draft prompt A (James kept it), not from Search Console",
           "profound_topic": "Reach In Closets",
           "why": "Partly tracked. The panel has the generic small reach-in question.",
-          "status": "Waiting for James"
+          "status": "APPROVED by James 2026-12-11, NOT ADDED: Profound category limit is 500 prompts and 497 are live, so only 3 fit. Waiting for James to choose.",
+          "approved_tag": "from-draft"
         },
         {
           "n": 6,
@@ -274,7 +276,8 @@
           "real_query_source": "draft prompt A",
           "profound_topic": "Garage Storage",
           "why": "Partly tracked. The panel has 'find a contractor' and 'free consultation' garage prompts, not a buyer checklist.",
-          "status": "Waiting for James"
+          "status": "APPROVED by James 2026-12-11, NOT ADDED: Profound category limit is 500 prompts and 497 are live, so only 3 fit. Waiting for James to choose.",
+          "approved_tag": "from-draft"
         },
         {
           "n": 7,
@@ -282,7 +285,8 @@
           "real_query_source": "draft prompt A",
           "profound_topic": "Pantry Storage",
           "why": "Partly tracked. The panel has walk-in and narrow pantry prompts.",
-          "status": "Waiting for James"
+          "status": "APPROVED by James 2026-12-11, NOT ADDED: Profound category limit is 500 prompts and 497 are live, so only 3 fit. Waiting for James to choose.",
+          "approved_tag": "from-draft"
         },
         {
           "n": 8,
@@ -290,7 +294,8 @@
           "real_query_source": "draft prompt A",
           "profound_topic": "Closet Installation Services",
           "why": "Partly tracked. The panel has the timeline question only with a brand name in it.",
-          "status": "Waiting for James"
+          "status": "APPROVED by James 2026-12-11, NOT ADDED: Profound category limit is 500 prompts and 497 are live, so only 3 fit. Waiting for James to choose.",
+          "approved_tag": "from-draft"
         },
         {
           "n": 9,
@@ -1639,7 +1644,8 @@
       "openai.com",
       "help.openai.com",
       "perplexity.ai",
-      "anthropic.com"
+      "anthropic.com",
+      "blogs.bing.com"
     ],
     "map": {
       "Google AI Overviews and AI Mode": [
@@ -1661,8 +1667,11 @@
       ],
       "Claude": [
         "anthropic.com"
+      ],
+      "Bing and Microsoft Copilot": [
+        "blogs.bing.com"
       ]
     },
-    "note": "Microsoft Copilot is tracked in Profound but has no allowed host. Ask James if it is needed."
+    "note": "blogs.bing.com added by James on 2026-12-11 for Bing and Copilot search changes."
   }
 }

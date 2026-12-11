@@ -72,14 +72,16 @@
       "unit": "true or false",
       "set_by": "James, 2026-12-11",
       "rule": "A competitor page counts only when Profound data shows it enter or leave the top cited pages for our topics, week on week.",
-      "top_n": null,
-      "top_n_note": "How many top cited pages to compare is not set. Until James sets it, the Sentinel reports the top 20 it reads and marks threshold_crossed null."
+      "top_n": 20,
+      "top_n_note": "Set to 20 by James, 2026-12-11."
     }
   },
   "strategy_review": {
     "parliament_trigger": {
-      "value": null,
-      "unit": "rule, written by James, for when a signal could change the strategy"
+      "value": "set",
+      "set_by": "James, 2026-12-11",
+      "rule": "Call the Parliament when any of these happens, at most once a month unless James calls it: (1) a platform documents a change to how it picks sources or shows answers; (2) after thresholds are set, CW's or CBD's citation share moves past its threshold on 2 or more models for 2 weeks in a row; (3) the first weekly run of each month, as a short standing review; (4) James asks for it.",
+      "once_a_month_log": "reports/decisions/"
     }
   },
   "_basis": "Long-query clicks and AI-referral sessions are judged on 4-week rolling totals, never on one week, because weekly counts are too small to alert on (James, 2026-12-11)."
