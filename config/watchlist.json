@@ -1,0 +1,73 @@
+{
+  "_status": "DRAFT. James must confirm every entry before Phase 1 uses it. Nothing here has been checked against a tool yet.",
+  "_updated": "2026-12-11",
+  "brands": {
+    "CW": {
+      "name": "Closet World",
+      "domain": "closetworld.com",
+      "gsc_property": null,
+      "ga4_property": null,
+      "profound_project": null
+    },
+    "CBD": {
+      "name": "Closets by Design",
+      "domain": null,
+      "domain_note": "James to confirm the domain. Closets by Design may run several location domains.",
+      "gsc_property": null,
+      "ga4_property": null,
+      "profound_project": null
+    }
+  },
+  "money_topics": [
+    {"id": "walk-in-closet-design", "label": "Custom walk-in closet design", "brands": ["CW", "CBD"]},
+    {"id": "reach-in-closet", "label": "Reach-in closet systems", "brands": ["CW", "CBD"]},
+    {"id": "closet-cost", "label": "Custom closet cost and pricing", "brands": ["CW", "CBD"]},
+    {"id": "closet-vs-diy", "label": "Custom closet vs DIY or big-box systems", "brands": ["CW", "CBD"]},
+    {"id": "garage-storage", "label": "Garage cabinets and storage", "brands": ["CW", "CBD"]},
+    {"id": "pantry", "label": "Pantry organization and cabinets", "brands": ["CW", "CBD"]},
+    {"id": "home-office", "label": "Home office cabinets and built-ins", "brands": ["CW", "CBD"]},
+    {"id": "murphy-bed", "label": "Wall beds and murphy beds", "brands": ["CW", "CBD"]},
+    {"id": "laundry-room", "label": "Laundry room storage", "brands": ["CW", "CBD"]},
+    {"id": "local-near-me", "label": "Custom closet company near me", "brands": ["CW", "CBD"]}
+  ],
+  "prompts": {
+    "_note": "Sample conversational prompts. Written to sound like a person talking, not typing keywords. James edits, adds and removes. Profound prompts must already be tracked for the citations Sentinel to read them.",
+    "items": [
+      {"topic": "closet-cost", "text": "How much does a custom walk-in closet cost for a master bedroom, and what changes the price?"},
+      {"topic": "closet-vs-diy", "text": "Is a custom closet worth it compared with buying a system and installing it myself?"},
+      {"topic": "walk-in-closet-design", "text": "I have a small walk-in closet. What layout fits the most hanging space and shoes?"},
+      {"topic": "reach-in-closet", "text": "What is the best way to organize a reach-in closet with only one rod and one shelf?"},
+      {"topic": "garage-storage", "text": "What should I look for when I hire someone to put cabinets in my garage?"},
+      {"topic": "pantry", "text": "How do I design a pantry that works for a family of five without a walk-in space?"},
+      {"topic": "home-office", "text": "Can a closet be turned into a home office, and who builds that?"},
+      {"topic": "murphy-bed", "text": "Is a wall bed a good choice for a guest room that I also use as an office?"},
+      {"topic": "local-near-me", "text": "Who are the best custom closet companies near me, and how do I compare them?"},
+      {"topic": "closet-cost", "text": "How long does a custom closet project take from the first visit to installation?"}
+    ]
+  },
+  "competitors": {
+    "_note": "DRAFT list from general knowledge. James to confirm, remove and add. Verify each domain before use.",
+    "items": [
+      {"name": "California Closets", "domain": null},
+      {"name": "Closet Factory", "domain": null},
+      {"name": "The Container Store (Elfa)", "domain": null},
+      {"name": "Inspired Closets", "domain": null},
+      {"name": "Tailored Living", "domain": null},
+      {"name": "IKEA (PAX)", "domain": null},
+      {"name": "The Home Depot", "domain": null},
+      {"name": "Lowe's", "domain": null}
+    ]
+  },
+  "platforms": [
+    "Google AI Overviews",
+    "Google AI Mode",
+    "ChatGPT search",
+    "Perplexity",
+    "Claude",
+    "Gemini"
+  ],
+  "regions": {
+    "_note": "Not set. James to say which country and which metro areas to track first.",
+    "items": []
+  }
+}
