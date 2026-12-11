@@ -9,7 +9,7 @@ Input: the run date, `research/baseline.json` (read its `method` block first), `
 
 Source: BigQuery project `closet-world-marketing-data`. Search Console: `api_exports.gsc_data_export` (CW) and `api_exports.gsc_cbd_data_export` (CBD). GA4: `api_exports.ga4_cw_data_export` (CW) and `api_exports.ga4_cbd_data_export` (CBD). Ahrefs GSC tools are a cross-check only.
 
-BigQuery rules: `SELECT` only. Totals only, never per-user rows. Always filter on `date`. Note the bytes each query scanned in the output.
+BigQuery rules: `SELECT` only. Totals only, never per-user rows. Every query filters on the `date` partition column, or `_TABLE_SUFFIX` for raw `analytics_*` tables. Dry-run a new query first. Put bytes scanned per query and the run total in the signal file as a `bytes_scanned` object.
 
 Do:
 1. Use the last full Monday to Sunday week. Search Console data lags 2 to 3 days. If the week is not complete in the table, use the latest complete week and say so.
@@ -19,8 +19,8 @@ Do:
    - share of clicks from question-form queries, and the count
    - non-branded clicks in total
    - share of impressions flagged synthetic (filter in the baseline method), as a check on tracking-tool noise
-3. GA4, per brand: organic AI assistant sessions (source rules in the baseline method; exclude paid media), their share of all sessions, their conversions, and their engaged rate.
-4. Compare with the baseline and the 4-week trend. Write the previous value and the change. If non-branded clicks are fewer than 100 in the week, say the shares are too thin to read.
+3. GA4, per brand: organic AI assistant sessions (source rules in the baseline method; exclude paid media), their share of all sessions, and their engaged rate. Conversions: report only consultation requests from AI-referred sessions. CW: count `schedule` events in raw `analytics_255110623.events_*` where `session_traffic_source_last_click.manual_campaign.source` matches an AI source, filtered on `_TABLE_SUFFIX`. CBD: write null with the reason "no clean consultation event". Do not report the `conversions` column.
+4. Also compute 4-week rolling totals (this week and the 3 before): long-query clicks (7 or more words), question clicks, organic AI sessions, and AI consultation requests. Judge change on these rolling totals against the previous 4 weeks, never on one week (James, 2026-12-11). Report the weekly figures as context only. Compare shares with the baseline.
 5. If a query fails twice or a table has no rows for the week, write `null` and give the error. Never estimate.
 6. Write `memory/signals/<date>-query-shape.json` with one object per brand and metric in the form `{signal, value, previous, change, source, threshold_crossed}`. Use `threshold_crossed: null` if the threshold is null.
 

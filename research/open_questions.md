@@ -13,11 +13,13 @@ What the evidence could not settle. Status as of 2026-12-11, after the BigQuery 
 2. What content shapes get cited (answer-first passages, tables, lists, length, freshness, original data)? Needs studies with stated methods. Blocked.
 3. Do structured data, llms.txt, author and entity signals help? Is the May 2026 end of FAQ rich results confirmed? This date came from the project brief, not from a source opened here. Unverified.
 4. Are AI crawlers reaching CW and CBD pages? Profound bots returned errors for both domains. Ahrefs bot analytics needs a project that was not found.
-5. What site or Google events explain the moves? The events log lives in closets-seo-watchmen (`memory/events.md`). That repo is not attached to this session.
+5. What site or Google events explain the moves? SEO Watchmen keeps the log in `memory/rankings/events.md` on branch `claude/tender-ramanujan-bdgwv0`. Read on 2026-12-11: it records Ahrefs sync gaps (CBD history stops 2026-02-13, CW stops 2026-11-01) and a pending CW template release. Nothing there explains the CBD click break yet.
 
 ## Not blocked, but not yet answered
 
-6. Why did CBD non-branded clicks in the export fall from about 2,000 to 2,700 a month in 2025 to about 475 to 820 in 2026? Possible causes: AI Overviews, ranking changes, the export change at the turn of the year. Ranking is out of scope here, so this goes to closets-seo-watchmen.
+15. Which GA4 event is a CBD consultation request? `GA4ThankYouPage` fires on the scheduling page too. James to name one, or ask the GA4 owner to add one.
+
+6. Why do CBD clicks break between Jan and Feb 2026 (Ahrefs: 11,270 to 7,177 total clicks, per James)? SEO Watchmen owns this. Until it reports, the long-query share rise is unexplained.
 7. Is the long-query share rise real behavior, or only fewer short-query clicks? Counts of long-query clicks are 7 to 57 a month. Needs a longer run of weekly data.
 8. How much of the anonymized query share (30% to 68% of clicks) is long queries? Search Console does not say. No fix known.
 9. How many Search Console queries come from tracking tools in total? The 60-prompt check is a sample. A full match of all 492 Profound prompts and of other tools' prompts was not run.

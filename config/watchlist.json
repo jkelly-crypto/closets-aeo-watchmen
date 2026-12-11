@@ -4,7 +4,7 @@
   "scope": {
     "country": "United States only",
     "owns": "AEO and the infinite tail: long, conversational prompts, and what AI answers mention and cite.",
-    "not_here": "Rankings for money keywords and location pages. They live in the separate repo closets-seo-watchmen. Do not build rank tracking here.",
+    "not_here": "Rankings for money keywords and location pages. They belong to SEO Watchmen on branch claude/tender-ramanujan-bdgwv0 of this repo. Do not build rank tracking on this branch.",
     "markets_first": [
       "California",
       "Las Vegas"
@@ -224,7 +224,7 @@
       ]
     },
     "proposed_additions_waiting_for_james": {
-      "_status": "PROPOSED. Not added. Adding a prompt to Profound or Brand Radar is a write, so James decides. Nothing here has been sent.",
+      "_status": "Items 4 and 9 to 12 were added on 2026-12-11 with James's OK. The other 7 wait for James. No agent adds prompts.",
       "_where": "Profound org Closet World, category Custom closets, region United States, same six models as the panel, analysis type visibility. Topics are existing Profound topics.",
       "items": [
         {
@@ -232,84 +232,101 @@
           "prompt": "How do I organize clothes in a closet by category?",
           "real_query_source": "how to organize clothes in closet by category (CBD, BigQuery, 706 impressions, 10 clicks)",
           "profound_topic": "Closet Design",
-          "why": "Not tracked. Real query, question form added."
+          "why": "Not tracked. Real query, question form added.",
+          "status": "Waiting for James"
         },
         {
           "n": 2,
           "prompt": "Is it better to organize a closet by color or by style?",
           "real_query_source": "is it better to organize closet by color or style (CBD and CW, BigQuery, 145 impressions, 2 clicks)",
           "profound_topic": "Closet Design",
-          "why": "Not tracked."
+          "why": "Not tracked.",
+          "status": "Waiting for James"
         },
         {
           "n": 3,
           "prompt": "Is it better to keep shoes in their boxes?",
           "real_query_source": "is it better to keep shoes in their boxes (CBD, Ahrefs GSC sample, 2 impressions, 1 click). Not rechecked in BigQuery",
           "profound_topic": "Closet Design",
-          "why": "Not tracked. Very low volume. Cheap to add, easy to drop."
+          "why": "Not tracked. Very low volume. Cheap to add, easy to drop.",
+          "status": "Waiting for James"
         },
         {
           "n": 4,
           "prompt": "What are good walk-in closet design ideas for a master bedroom?",
           "real_query_source": "walk in closet designs for a master bedroom (CBD, BigQuery, 11,991 impressions, 100 clicks)",
           "profound_topic": "Walk In Closets",
-          "why": "Partly tracked. The panel has a general walk-in design prompt but not the master bedroom angle that drives real impressions."
+          "why": "Partly tracked. The panel has a general walk-in design prompt but not the master bedroom angle that drives real impressions.",
+          "status": "ADDED 2026-12-11 with James's OK. US, 6 models, visibility, tag from-search-console",
+          "profound_id": "7b2d004b-3686-4564-b4e9-421f50c44667"
         },
         {
           "n": 5,
           "prompt": "What is the best way to organize a reach-in closet that has only one rod and one shelf?",
           "real_query_source": "draft prompt A (James kept it), not from Search Console",
           "profound_topic": "Reach In Closets",
-          "why": "Partly tracked. The panel has the generic small reach-in question."
+          "why": "Partly tracked. The panel has the generic small reach-in question.",
+          "status": "Waiting for James"
         },
         {
           "n": 6,
           "prompt": "What should I look for when I hire someone to put cabinets in my garage?",
           "real_query_source": "draft prompt A",
           "profound_topic": "Garage Storage",
-          "why": "Partly tracked. The panel has 'find a contractor' and 'free consultation' garage prompts, not a buyer checklist."
+          "why": "Partly tracked. The panel has 'find a contractor' and 'free consultation' garage prompts, not a buyer checklist.",
+          "status": "Waiting for James"
         },
         {
           "n": 7,
           "prompt": "How do I design a pantry that works for a family of five without a walk-in space?",
           "real_query_source": "draft prompt A",
           "profound_topic": "Pantry Storage",
-          "why": "Partly tracked. The panel has walk-in and narrow pantry prompts."
+          "why": "Partly tracked. The panel has walk-in and narrow pantry prompts.",
+          "status": "Waiting for James"
         },
         {
           "n": 8,
           "prompt": "How long does a custom closet project take from the first visit to installation?",
           "real_query_source": "draft prompt A",
           "profound_topic": "Closet Installation Services",
-          "why": "Partly tracked. The panel has the timeline question only with a brand name in it."
+          "why": "Partly tracked. The panel has the timeline question only with a brand name in it.",
+          "status": "Waiting for James"
         },
         {
           "n": 9,
           "prompt": "How deep does a closet need to be to hang clothes?",
           "real_query_source": "how deep does a closet need to be to hang clothes (CW, BigQuery, 1,127 impressions, 10 clicks) and coat closet variant (425 impressions, 1 click)",
           "profound_topic": "Reach In Closets",
-          "why": "Not tracked. Top clicked long query for CW."
+          "why": "Not tracked. Top clicked long query for CW.",
+          "status": "ADDED 2026-12-11 with James's OK. US, 6 models, visibility, tag from-search-console",
+          "profound_id": "63433bee-0324-4a49-a20e-09c9e0974e8e"
         },
         {
           "n": 10,
           "prompt": "What is the standard size of a closet?",
           "real_query_source": "what is the standard size of a closet (CW, BigQuery, 242 impressions, 6 clicks)",
           "profound_topic": "Closet Design",
-          "why": "Not tracked."
+          "why": "Not tracked.",
+          "status": "ADDED 2026-12-11 with James's OK. US, 6 models, visibility, tag from-search-console",
+          "profound_id": "613796e5-e6ed-4c6b-8361-16fbf1083682"
         },
         {
           "n": 11,
           "prompt": "How do I organize a closet that has sliding doors?",
           "real_query_source": "how to organize a closet with sliding doors (CW, BigQuery, 201 impressions, 5 clicks)",
           "profound_topic": "Reach In Closets",
-          "why": "Not tracked. The panel asks who installs doors, not how to organize behind them."
+          "why": "Not tracked. The panel asks who installs doors, not how to organize behind them.",
+          "status": "ADDED 2026-12-11 with James's OK. US, 6 models, visibility, tag from-search-console",
+          "profound_id": "f9ee7740-0c69-455f-aacf-f47bade4efb5"
         },
         {
           "n": 12,
           "prompt": "What are good laundry room ideas for a stackable washer and dryer?",
           "real_query_source": "laundry room ideas with stackable washer and dryer (CW, BigQuery, 197 impressions, 4 clicks)",
           "profound_topic": "Laundry Room Storage",
-          "why": "Partly tracked. The panel asks where to buy cabinets, not for ideas."
+          "why": "Partly tracked. The panel asks where to buy cabinets, not for ideas.",
+          "status": "ADDED 2026-12-11 with James's OK. US, 6 models, visibility, tag from-search-console",
+          "profound_id": "bba02996-ca26-4846-8396-20a42e1f2ef4"
         }
       ],
       "brand_radar": "Not proposed. Brand Radar holds 7 short prompts as a cross-check sample. Adding prompts there may use plan units. Say so if you want the same 8 there.",
@@ -323,6 +340,11 @@
       "source_rule": "Real queries of 8 or more words with at least 1 click in the last 7 days, from BigQuery Search Console tables. Never invented. If fewer than 5 are found, the Trickster proposes fewer.",
       "approval_rule": "Proposals go in memory/proposals/<date>-prompts.md. Nothing is added to Profound or Brand Radar without James's OK. No agent in this repo has a write tool for either.",
       "known_limit": "BigQuery has no row cap. 10 clicked long queries were found across 18 months, so 5 new ones a week is not yet shown to be possible. Query rows hold only 32% to 70% of site clicks, so some real queries are hidden by Google's anonymization."
+    },
+    "tags_in_profound": {
+      "from-search-console": "cf4bfee0-2fdf-56be-a7f5-18149d26e34f",
+      "branded_split": "research/panel/branded_split_2026-12-11.csv",
+      "rule": "branded = the prompt names any brand (ours or a competitor). non-branded = it names none. Approved by James 2026-12-11."
     }
   },
   "competitors": {
@@ -1393,7 +1415,7 @@
         "thertastore.com",
         "wallbedsbywilding.com"
       ],
-      "note": "Many of these are real local or niche players. They matter for rankings, which closets-seo-watchmen owns. Here they are context only."
+      "note": "Many of these are real local or niche players. They matter for rankings, which SEO Watchmen owns. Here they are context only."
     },
     "draft_names_cross_check": [
       {
@@ -1606,5 +1628,41 @@
     "ga4": {
       "primary": "BigQuery api_exports.ga4_cw_data_export (CW, 255110623), ga4_cbd_data_export (CBD, 267420842)"
     }
+  },
+  "platform_sources": {
+    "_set_by": "James, 2026-12-11",
+    "hosts": [
+      "developers.google.com",
+      "blog.google",
+      "support.google.com",
+      "status.search.google.com",
+      "openai.com",
+      "help.openai.com",
+      "perplexity.ai",
+      "anthropic.com"
+    ],
+    "map": {
+      "Google AI Overviews and AI Mode": [
+        "developers.google.com",
+        "blog.google",
+        "support.google.com",
+        "status.search.google.com"
+      ],
+      "Gemini": [
+        "blog.google",
+        "support.google.com"
+      ],
+      "ChatGPT search": [
+        "openai.com",
+        "help.openai.com"
+      ],
+      "Perplexity": [
+        "perplexity.ai"
+      ],
+      "Claude": [
+        "anthropic.com"
+      ]
+    },
+    "note": "Microsoft Copilot is tracked in Profound but has no allowed host. Ask James if it is needed."
   }
 }

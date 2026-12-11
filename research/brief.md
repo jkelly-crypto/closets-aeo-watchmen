@@ -14,7 +14,7 @@ The limits that remain:
 - Monthly counts of long-query clicks are small: 7 to 57 a month.
 - AI visibility and citation figures come from Profound's runs of a team-written prompt set. They are not real user behavior.
 
-The main findings are two. The share of real clicks from long and question queries went up, but the count of those clicks did not clearly go up. And tracking tools now put fake long queries into Search Console, about 3,800 in the second half of Nov 2026 alone.
+The main findings are two. The share of real clicks from long and question queries went up, but the count did not clearly go up, and the rise is unexplained until SEO Watchmen looks at a CBD click break in Feb 2026. And tracking tools now put fake long queries into Search Console, about 3,800 in the second half of Nov 2026 alone.
 
 ## What the data shows
 
@@ -24,12 +24,11 @@ All figures are measured and first-party unless marked. None is proof of cause.
    - CBD: mean words per non-branded click was 2.55 to 2.68 from Aug to Dec 2025 and 2.75 to 3.27 in 2026. The share of clicks from queries of 7 or more words rose from 0.3% to 0.6% (late 2025) to 0.84% to 4.57% (2026). Question share rose from 0.7% to 1.5% to a peak of 7.5% (Aug 2026), then fell back to 2.1% in Nov 2026.
    - CW (May to Nov 2026, 7 full months): mean words 3.07 to 3.79, 7-plus share 2.8% to 5.4%, question share 4.9% to 7.8%. The months between moved up and down. Counts fell: 7-plus clicks from 57 to 21 and question clicks from 98 to 30, as non-branded clicks fell from about 2,000 to 387.
    - In counts, CBD long-query clicks were 7 to 16 a month in late 2025 and 10 to 35 a month in 2026. Question clicks were 13 to 55 a month, with a bump from Apr to Aug 2026 and no steady rise. CBD non-branded clicks in the export were 2,040 to 2,741 a month from Aug 2025 to Jan 2026, and 475 to 1,111 from Feb 2026, except Jun 2026 (2,642).
-   - Counts across the turn of the year are not comparable. The share rise may come from fewer short-query clicks, from anonymization, from real behavior, or a mix.
-   - We cannot tell from this data why short-query clicks fell. AI Overviews, ranking changes and the export change are all possible. Rankings and site events are tracked in closets-seo-watchmen, which is not attached to this session.
+   - **The share rise is unexplained.** CBD clicks break between Jan and Feb 2026 in Ahrefs too: total clicks went from 11,270 (Jan) to 7,177 (Feb), and Ahrefs' Search Console history stops after Feb (SEO Watchmen events log, entry dated 2026-02-14). SEO Watchmen will investigate the break. Until it reports, this brief does not interpret the share rise.
 2. **AI tracking tools, including our own, fill Search Console with fake long queries.** In a check of 60 random Profound panel prompts, 26 appear word for word in CW Search Console and 33 in CBD, all with 0 clicks, first seen in July 2026. Sentiment prompts that start "evaluate the ... company closets by design on ..." appear daily from July 2026. From 2026-11-17, 3,822 CBD queries of 101 to 165 words that start "i am a 45-54 year old female" add 31,410 impressions and 0 clicks. Any impression-based measure of query length after June 2026 is not usable. This is why this repo now measures by clicks.
 3. **AI referral traffic is small, engaged, and mostly ChatGPT.** Organic sessions from AI assistants in GA4:
-   - CBD: 0.017% to 0.023% of sessions in late 2025, then 0.038% to 0.129% in May to Nov 2026 (262 to 827 ChatGPT sessions a month). AI conversions (the GA4 `conversions` field, key events as set in each property; which events count was not checked): 41 to 77 a month from Aug to Nov 2026.
-   - CW: flat at 0.034% to 0.083% (86 to 181 sessions a month). 1 to 8 conversions a month.
+   - CBD: 0.017% to 0.023% of sessions in late 2025, then 0.038% to 0.129% in May to Nov 2026 (262 to 827 ChatGPT sessions a month). AI conversions 41 to 77 a month from Aug to Nov 2026 (**unverified**). CBD's `conversions` field equals one event, `GA4ThankYouPage`, which also fires on the `/schedulerequests` page itself (15,314 of 36,911 in Nov 2026). So it is not a count of consultation requests. CBD has no clean consultation event in GA4.
+   - CW: flat at 0.034% to 0.083% (86 to 181 sessions a month). Consultation requests (the `schedule` event) from AI-referred sessions: 4 (2026-10-19 to 10-31), 9 (Nov), 1 (Dec 1 to 10), all from chatgpt.com. Raw GA4 events start 2026-10-19, so there is no earlier count.
    - Engaged session rate for AI visits was 49% to 77%, against 28% to 41% for all sessions, paid included. Organic search alone was not compared.
    - ChatGPT is 56% to 98% of AI sessions by month. Gemini and Perplexity matter more for CW in some months. Claude was 0 to 19 sessions a month.
    - CBD ran paid ChatGPT ads in Jun and Jul 2026 (713 and 1,826 sessions). These are excluded.
@@ -39,13 +38,12 @@ All figures are measured and first-party unless marked. None is proof of cause.
 6. **The top 20 cited pages.** Six are cost or "worth it" guides (6,625 citations). Five are competitor brand pages (5,228). Five are third-party best-company or best-system lists. Four are Home Depot or Lowe's service pages. No CW or CBD page is in the top 20. Pages were classed from URL and title, not opened.
 7. **Real long questions people click on are practical.** The top clicked queries of 8 or more words that name no brand: "walk in closet designs for a master bedroom" (CBD, 100 clicks in 18 months), "how deep does a closet need to be to hang clothes" (CW, 10), "how to organize clothes in closet by category" (CBD, 10), "what is the standard size of a closet" (CW, 6), "how to organize a closet with sliding doors" (CW, 5) and "laundry room ideas with stackable washer and dryer" (CW, 4). CW counts cover 8 months only (from 2026-04-08). Most of these are not in the Profound panel. See `config/watchlist.json`, `prompts.B_from_search_console`.
 
-Rankings are out of scope in this repo. They live in closets-seo-watchmen.
+Rankings are out of scope here. They belong to SEO Watchmen, which lives in this repo on branch `claude/tender-ramanujan-bdgwv0`.
 
 ## What it may mean
 
-- As a share of real clicks, long and question-shaped queries are higher than a year ago. The count of such clicks is too small, and the data too uneven, to call a trend.
-- Fewer clicks on short generic queries may be part of it. This repo cannot say why. If it matters, ask closets-seo-watchmen.
-- AI assistants already send CBD a few hundred engaged, converting visits a month. That is small next to Google, but worth watching.
+- The long-query share rise is unexplained until SEO Watchmen reports on the CBD click break.
+- AI assistants send CBD a few hundred engaged visits a month. That is small next to Google, but worth watching. How many become consultation requests is not known for CBD.
 - The Profound panel is mostly sales and brand questions. The real long queries that get clicks are practical how-to and sizing questions. The panel does not track them.
 - Our own tracking tools now distort Search Console. Anyone reading impressions or average position for long queries needs to know that.
 
@@ -54,10 +52,10 @@ Rankings are out of scope in this repo. They live in closets-seo-watchmen.
 For James to decide. Nothing in this repo carries them out. Each says how the weekly monitor will measure it.
 
 1. **Measure query shape by clicks, and filter tool prompts.** Use click-weighted mean words, 7-plus share and question share as the main signals. Report counts next to shares. Propose to James a note to other teams that long-query impressions after June 2026 include tracking-tool prompts. Effort: low, done in this repo. Monitor: the query-shape Sentinel.
-2. **Decide on the 12 proposed prompt additions.** Items 9 to 12 come straight from clicked BigQuery queries (closet depth, standard size, sliding doors, stackable laundry). Adding them will put tool impressions on the same queries in Search Console, so read those queries by clicks only. Effort: low, a Profound edit that James decides. Monitor: visibility and citation share for those prompts once added.
-3. **Split the Profound prompts into branded and non-branded, then re-read the CW gap.** First do it read-only from the panel CSV in this repo. Tagging in Profound is a write, and James decides. Findings 4 and 6 depend on it. Effort: low. Monitor: visibility and citation share per topic, branded and non-branded.
+2. **Track the real long questions in Profound.** Done 2026-12-11 with James's OK: 5 prompts added, tagged `from-search-console` (closet depth, standard size, sliding doors, stackable laundry, walk-in designs for a master bedroom). The other 7 proposals wait for James. These prompts will put tool impressions on the same queries in Search Console, so read those queries by clicks only. Monitor: visibility and citation share for the tag.
+3. **Read the CW gap on non-branded prompts.** James approved the tags `branded` and `non-branded` on 2026-12-11. The split is in `research/panel/branded_split_2026-12-11.csv`. Monitor: visibility per brand on all, branded and non-branded prompts.
 4. **Check what CW and CBD already have for the practical questions and for cost.** Is there a page that answers closet depth, closet sizes and walk-in designs for a master bedroom? Is there a cost page? Are the brands on the five third-party list pages? Pages cannot be opened here, so someone with access checks. Publishing prices may not fit a consultation-led sales model. That choice is James's. Effort: low. Monitor: citation of those pages.
-5. **Watch AI referral traffic and conversions weekly.** Keep paid ChatGPT traffic out. Weekly CW counts will be tiny (about 20 to 45 sessions). Confirm which GA4 events count as conversions. Effort: low, done in this repo. Monitor: GA4 AI sessions, share and conversions per brand.
+5. **Watch AI referral traffic and consultation requests on 4-week rolling totals.** Keep paid ChatGPT traffic out. Weekly counts are too small to alert on. CW consultation requests come from the `schedule` event. CBD needs James to name a consultation event. Monitor: GA4 AI sessions and consultation requests per brand, 4-week rolling.
 6. **Audit presence by platform (weaker: one month of team-written prompts).** Google surfaces lean on YouTube, Facebook and Reddit. ChatGPT leans on Angi, Houzz, HomeGuide and Home Depot. List what the brands have in each place today. Propose tests only after that. Effort: medium. Monitor: citation share by model for owned domains.
 7. **Check AI crawler access for all major bots (weaker: no finding shows a crawler problem; this is a cheap check).** Needs someone with robots.txt and server log access. The Profound bots report failed for both domains, so the monitor cannot measure it yet.
 

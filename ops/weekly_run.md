@@ -1,13 +1,13 @@
 # Weekly run
 
-Written so a fresh session can follow it cold. Runs once a week from a scheduled task. This is Phase 2. Do not start it until James has approved the brief, the watchlist and the thresholds, and `memory/state.md` says Phase 2.
+Written so a fresh session can follow it cold. Runs once a week from a scheduled task. This is Phase 2. James approved Phase 1 on 2026-12-11. Thresholds stay null until after 4 weekly runs. Start only when `memory/state.md` says Phase 2 and James asks for a run.
 
 ## Before you start
 
 1. Read `CLAUDE.md` and follow its rules.
 2. Read `memory/state.md` and the newest file in `reports/weekly/`.
 3. Read `config/watchlist.json` and `config/thresholds.json`. If a threshold is null, signals for it carry `threshold_crossed: null`. Do not set it.
-4. If `closets-seo-watchmen` is attached to the session, read its `memory/events.md` for site and Google events in the last 7 days. If it is not attached, say so in the summary. Do not keep an events log here.
+4. Read SEO Watchmen's events log for site and Google events in the last 7 days: `git fetch origin claude/tender-ramanujan-bdgwv0` then `git show FETCH_HEAD:memory/rankings/events.md`. Read only. Never edit, merge or check out that branch. If the fetch fails, say so in the summary. Do not keep an events log here.
 5. Today's date is the run date. Use `YYYY-MM-DD` in every file name.
 
 ## Branch
@@ -31,14 +31,18 @@ Because each run starts fresh, everything the next run needs must be in the repo
 5. Start `pod-cross-seo-memory-keeper`. It appends to `memory/log.md` and rewrites `memory/state.md`.
 6. Start `pod-cross-seo-memory-caller`. It writes `reports/weekly/<date>.md`, one page at most.
 7. If a kept signal matches the `parliament_trigger` rule that James wrote in `config/thresholds.json`, do not decide anything. Tell James and offer to run `parliament-cross-aeo-strategy-*` once.
-8. Commit with `weekly: <date>` and push the branch.
-9. End with a 5-line summary for James: what ran, what was missing, what changed, the one action to consider, and what needs his decision.
+8. Append one line to `memory/bigquery_bytes.md`: date, bytes scanned per Sentinel, run total.
+9. Commit with `weekly: <date>` and push the branch.
+10. End with a 5-line summary for James: what ran, what was missing, what changed, the one action to consider, and what needs his decision.
 
 ## Rules that matter most here
 
 - Read-only outside this repo. No website, CMS, ticket or setting changes.
 - A Sentinel never reads another Sentinel's file.
 - First-party numbers only from connected tools. Search Console and GA4 come from BigQuery, project `closet-world-marketing-data`, `SELECT` only, totals only, filtered on `date`, bytes scanned noted. Ahrefs GSC is a cross-check. If a tool is missing, leave the cell null and say so.
+- Every BigQuery query filters on the `date` partition (or `_TABLE_SUFFIX` for raw GA4). Bytes scanned are logged per run.
+- Long-query clicks and AI-referral sessions are judged on 4-week rolling totals, never one week.
+- AI-referral conversions are consultation requests only: CW `schedule` event. CBD stays blank until James names an event.
 - Query length is measured by clicks, not impressions. Tracking tools, including our own Profound panel, put long 0-click queries into Search Console.
 - Prompts are proposed, never added. Only James adds a prompt to Profound or Brand Radar, or tells a session to.
 - Do not create Jira tickets or send messages. The report is a draft for James.
