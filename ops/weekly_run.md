@@ -11,13 +11,13 @@ Written so a fresh session can follow it cold. Runs once a week from a scheduled
 
 ## Branch
 
-James's plan is a branch called `weekly-log`: fetch it, check it out, and create it from the default branch the first time.
+Each weekly run starts in a fresh session and pushes to its own branch, named by the session. Do not look for or create a `weekly-log` branch. Never push to the default branch. Never force push. If a push fails, say so and stop.
 
-Open point: the session rules for this repo only allow pushes to the session's own branch. Until James gives permission for `weekly-log`, work on the session branch and say so in the summary. Never push to the default branch. Never force push. If a push fails, say so and stop.
+Because each run starts fresh, everything the next run needs must be in the repo: `memory/state.md`, `memory/log.md` and the last report. A run on a new branch should first read the newest report and state on the default branch or on the branch James names in the task prompt, and say in its summary which branch it read them from.
 
 ## Steps
 
-1. Check out the branch above. Confirm the working tree is clean.
+1. Confirm you are on the session's own branch and the working tree is clean.
 2. Start the four Sentinels in parallel, each with a fresh context and none told what the others will write:
    - `conspiracy-cross-ai-search-watch-platform`
    - `conspiracy-cross-ai-search-watch-query-shape`

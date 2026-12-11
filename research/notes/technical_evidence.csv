@@ -1,0 +1,9 @@
+claim,type,source_url,opened_on,applies_to,strength
+"Anthropic runs three bots: ClaudeBot (may be used for training), Claude-User (fetches pages for user questions), Claude-SearchBot (improves search results). Blocking Claude-User or Claude-SearchBot may reduce visibility in answers (fetch tool summary of the page)",vendor claim,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,2026-12-11,both,weak
+FAQ rich results ended in May 2026,,,,both,
+Structured data effect on AI answers,,,,both,
+llms.txt effect on AI answers,,,,both,
+OpenAI bot roles (GPTBot / OAI-SearchBot / ChatGPT-User),,,,both,
+Perplexity bot roles,,,,both,
+Crawl counts by AI bot for www.closetworld.com,,,,CW,
+Crawl counts by AI bot for www.closetsbydesign.com,,,,CBD,
