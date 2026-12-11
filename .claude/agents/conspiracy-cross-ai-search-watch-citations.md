@@ -17,3 +17,10 @@ Do:
 Return: the path of the file you wrote and a two-line summary.
 
 Never: read the other Sentinels' files, create or edit Profound prompts or projects, or set a threshold.
+
+## Task 1 (rankings watch, appended 2026-12-11)
+
+Task 1 needs our mention rate and citation rate on the fixed prompt panel in `config/watchlist.json`, per brand. In the same run, also:
+- Report, per fixed prompt and per platform, whether the brand was mentioned and whether it was cited, and the overall rates. Use `get_prompt_answers` for the fixed prompts. Do not create prompts.
+- Profound tracks the CW organization only. CBD is not tracked, so write null for CBD and say so.
+- Include the rates in `memory/signals/<date>-citations.json` as extra signals. The rankings Messenger reads them from there.

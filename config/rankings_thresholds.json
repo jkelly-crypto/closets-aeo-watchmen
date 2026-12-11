@@ -1,0 +1,44 @@
+{
+  "_status": "Every value is null until James approves it. The 'proposed' field holds the starting point from the handoff. 'evidence' says what data backs it. At Stop 1 no noise has been measured, so no proposal has evidence yet.",
+  "_updated": "2026-12-11",
+  "money_keyword_drop": {
+    "value": null,
+    "proposed": "Down 3 or more positions, two weeks running",
+    "evidence": "None yet. Stop 2 measures normal week to week movement per keyword from Rank Tracker history. Threshold must sit above that noise."
+  },
+  "new_domain_top3": {
+    "value": null,
+    "proposed": "A domain not in the previous 4 weeks enters the top 3 for a money keyword",
+    "evidence": "None yet. Stop 2 checks how often the top 3 changes with no real event."
+  },
+  "location_page_clicks_drop": {
+    "value": null,
+    "proposed": "Clicks down more than 25% against the page's own 8-week average",
+    "evidence": "None yet. Stop 2 measures weekly click variation per location page. CBD location pages show 1 to 3 clicks in two months, so most will be pure noise."
+  },
+  "location_page_impressions_floor": {
+    "value": null,
+    "proposed": "To be proposed at Stop 2 from the impressions spread",
+    "evidence": "None yet. Seen so far: most CBD /schedulerequests?m_code pages have under 700 impressions in two months."
+  },
+  "long_query_share_drop": {
+    "value": null,
+    "proposed": "Share of impressions from queries of 8 or more words falls beyond normal noise, two weeks running",
+    "evidence": "None yet. CBD only. CW Search Console query data is blocked."
+  },
+  "prompt_panel_mention_rate_drop": {
+    "value": null,
+    "proposed": "Mention rate on the fixed prompts falls beyond normal noise, two weeks running",
+    "evidence": "None yet. Profound history for CW only. CBD is not tracked in Profound."
+  },
+  "index_or_canonical_change": {
+    "value": null,
+    "proposed": "Any money or location page leaves the index or changes canonical",
+    "evidence": "None yet. Needs a first crawl snapshot from Ahrefs or Semrush Site Audit. Both Ahrefs crawls were In_progress on 2026-12-11."
+  },
+  "sleuth_auto_start_limit": {
+    "value": null,
+    "proposed": "At most 2 investigations start on their own each week. The rest wait for James.",
+    "evidence": "Set by the handoff. James to confirm."
+  }
+}

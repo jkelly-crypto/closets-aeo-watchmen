@@ -43,3 +43,7 @@ Because each run starts fresh, everything the next run needs must be in the repo
 ## Quarterly
 
 Rerun Phase 1 on `research/open_questions.md` only and update `research/brief.md`.
+
+## Task 1 step (added 2026-12-11)
+
+10. Run `ops/weekly_rankings.md`, then the Pod Caller writes one combined "needs James" note.

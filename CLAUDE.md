@@ -89,3 +89,16 @@ Each Sentinel writes `memory/signals/<date>-<name>.json`:
 
 - Each quarter, rerun Phase 1 on `research/open_questions.md` only and update the brief.
 - When a weekly signal could change the strategy, run the Parliament once and write the memo to `reports/decisions/`.
+
+## Task 1: rankings watch
+
+Weekly SEO rankings watch for CW and CBD, added 2026-12-11. It reuses this repo's memory and Pod. It never fixes anything.
+
+- Weekly steps: `ops/weekly_rankings.md`
+- Watchlist and sources: `config/rankings_watchlist.json`
+- Thresholds (all null until James approves): `config/rankings_thresholds.json`
+- Memory: `memory/rankings/` (`baseline/`, `weekly/`, `events.md`, `state.md`)
+- Reports: `reports/weekly/<date>-rankings.md`, `reports/investigations/`, setup review in `reports/setup/`
+- Scripts: `scripts/`
+- Agents: `conspiracy-cross-rankings-*`, `swarm-cross-location-tail-*`, `sleuth-cross-rank-drop-*`, `conspiracy-cross-ai-search-watch-trickster`
+- Stops: Stop 1 setup review, Stop 2 baseline and thresholds. James approves each.

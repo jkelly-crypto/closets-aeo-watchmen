@@ -1,0 +1,135 @@
+{
+  "_status": "DRAFT 1 for Stop 1. Task 1 rankings watch. James has not approved any value here. Nothing is a threshold.",
+  "_updated": "2026-12-11",
+  "_rules": "Keep CW and CBD separate. A blank or null cell means no connected tool gave the number. Do not fill from memory.",
+  "week_definition": "Last complete Sunday to Saturday week. Search Console lags 2 to 3 days. Dry run week: 2026-11-29 to 2026-12-05.",
+  "search_console_window": {"from": "2025-08-01", "to": "2026-11-30", "note": "16 complete months. Ahrefs history for CBD returns 2025-08 to 2026-02 only on the history endpoint, but keyword and page pulls for 2026-10 and 2026-11 worked. This is an open conflict."},
+  "data_sources": {
+    "layer_1_money_keywords": {
+      "primary": "Ahrefs Rank Tracker (rank-tracker-overview, free). CW project 9886515 (101 keywords, US, desktop). CBD project 8553153 (143 keywords, US).",
+      "local_markets": "Semrush Position Tracking. CW California project 30442265 campaign 30442265_5140384 (229 keywords, phone, California). CW Las Vegas project 26834172 campaign 26834172_5163927 (180 keywords, desktop). CBD US project 5393247278207249 (252 keywords, desktop).",
+      "fallback": "Search Console average position for our pages (CBD only, via Ahrefs). Competitor data from Ahrefs serp-overview or Semrush. Always label the source.",
+      "serp_top10": "Ahrefs serp-overview, country us, type organic. National only. No city SERPs. Semrush tracking_competitors_organic for local markets (1000 units per competitor)."
+    },
+    "layer_2_location_tail": {
+      "CBD": "Search Console through Ahrefs project 8553153 (gsc-pages, gsc-keywords). Works.",
+      "CW": "Search Console is NOT available at page or query level for project 9886515 (error 'No GSC data available'). Monthly totals work. Needs James: reconnect Search Console in Ahrefs, or restart Supermetrics (trial expired)."
+    },
+    "layer_3_infinite_tail": {
+      "long_queries": "Search Console query data, 8 or more words. CBD works. CW blocked as above.",
+      "prompt_panel": "Profound (org Closet World, category Custom closets, 100+ active prompts, US and California). CBD domain not tracked in Profound.",
+      "reuse": "Task 2 query-shape and citations Sentinels. See reports/setup/2026-12-11-stop1.md"
+    },
+    "technical": "Ahrefs Site Audit projects 9886515 (CW) and 8553153 (CBD). Semrush Site Audit on projects 30442265, 26834172 (CW) and 5393247278207249 (CBD). Both Ahrefs crawls were In_progress on 2026-12-11."
+  },
+  "brands": {
+    "CW": {
+      "name": "Closet World",
+      "domain": "closetworld.com",
+      "markets": [
+        {"market": "California", "semrush_campaign": "30442265_5140384", "page_count": null},
+        {"market": "Las Vegas", "semrush_campaign": "26834172_5163927", "page_count": null}
+      ],
+      "market_note": "Task 2 uses California and Las Vegas as first markets. Page counts per market need the CW page list. 117 location pages are in scope in the content engine. Not confirmed by Search Console.",
+      "location_url_patterns": ["/near/{city}"],
+      "location_pattern_status": "/near/san-francisco seen in Ahrefs Rank Tracker on 2026-12-10. Showroom page pattern not found yet. James to confirm."
+    },
+    "CBD": {
+      "name": "Closets by Design",
+      "domain": "closetsbydesign.com",
+      "markets": [{"market": "United States national site", "semrush_campaign": "5393247278207249", "page_count": null}],
+      "location_url_patterns": ["/locations", "/schedulerequests?m_code={code}"],
+      "location_pattern_status": "CONFLICT. The handoff says /our-locations/. Search Console (2026-10 to 2026-11) shows /locations and /schedulerequests?m_code=XX pages. No /our-locations/ page appeared in the top 40 rows. James to confirm which pattern is the location page."
+    }
+  },
+  "money_keywords": {
+    "_note": "Draft. Ranked by impressions and clicks. CBD from Search Console (Ahrefs), US, 2026-10-01 to 2026-11-30, non-brand. CW from the Ahrefs Rank Tracker list ranked by tracked volume, because CW Search Console is unavailable. Source column says which. Position is Search Console average position (CBD) or Rank Tracker position on 2026-12-10, US desktop (CW).",
+    "CBD": [
+      {"rank": 1, "keyword": "custom closets", "market": "national", "target_page": "/", "impressions": 10219, "clicks": 32, "position": 16.9, "source": "Search Console via Ahrefs"},
+      {"rank": 2, "keyword": "custom closet systems", "market": "national", "target_page": "/", "impressions": 5492, "clicks": 33, "position": 15.1, "source": "Search Console via Ahrefs"},
+      {"rank": 3, "keyword": "custom closet design", "market": "national", "target_page": "/", "impressions": 5132, "clicks": 8, "position": 25.2, "source": "Search Console via Ahrefs"},
+      {"rank": 4, "keyword": "custom closet", "market": "national", "target_page": "/", "impressions": 3356, "clicks": 5, "position": 27.1, "source": "Search Console via Ahrefs"},
+      {"rank": 5, "keyword": "walk in closet design", "market": "national", "target_page": "/product/walk-in-closets", "impressions": 2692, "clicks": 23, "position": 8.8, "source": "Search Console via Ahrefs"},
+      {"rank": 6, "keyword": "custom walk in closet", "market": "national", "target_page": "/product/walk-in-closets", "impressions": 2169, "clicks": 7, "position": 21.8, "source": "Search Console via Ahrefs"},
+      {"rank": 7, "keyword": "custom walk in closets", "market": "national", "target_page": "/product/walk-in-closets", "impressions": 1866, "clicks": 0, "position": 17.2, "source": "Search Console via Ahrefs"},
+      {"rank": 8, "keyword": "closet systems", "market": "national", "target_page": "/category/closets", "impressions": 1456, "clicks": 5, "position": 16.7, "source": "Search Console via Ahrefs"},
+      {"rank": 9, "keyword": "closet design", "market": "national", "target_page": "/", "impressions": 13178, "clicks": 60, "position": 17.0, "source": "Search Console via Ahrefs"},
+      {"rank": 10, "keyword": "custom closets near me", "market": "national", "target_page": "/schedulerequests?m_code=SCTX", "impressions": 2501, "clicks": 3, "position": 22.6, "source": "Search Console via Ahrefs"},
+      {"rank": 11, "keyword": "closet designer", "market": "national", "target_page": "/", "impressions": 3430, "clicks": 6, "position": 20.8, "source": "Search Console via Ahrefs"},
+      {"rank": 12, "keyword": "closet builder", "market": "national", "target_page": "/", "impressions": 1316, "clicks": 3, "position": 16.3, "source": "Search Console via Ahrefs"},
+      {"rank": 13, "keyword": "custom closet builder", "market": "national", "target_page": "/", "impressions": 731, "clicks": 3, "position": 13.1, "source": "Search Console via Ahrefs"},
+      {"rank": 14, "keyword": "custom garage cabinets", "market": "national", "target_page": "/category/garage", "impressions": 1854, "clicks": 0, "position": 23.6, "source": "Search Console via Ahrefs"},
+      {"rank": 15, "keyword": "custom pantry", "market": "national", "target_page": "/product/pantry", "impressions": 618, "clicks": 0, "position": 20.0, "source": "Search Console via Ahrefs"},
+      {"rank": 16, "keyword": "pantry design", "market": "national", "target_page": "/product/pantry", "impressions": 909, "clicks": 2, "position": 20.4, "source": "Search Console via Ahrefs"},
+      {"rank": 17, "keyword": "wall beds", "market": "national", "target_page": "/product/wall-beds", "impressions": 1147, "clicks": 5, "position": 13.0, "source": "Search Console via Ahrefs"},
+      {"rank": 18, "keyword": "custom laundry room", "market": "national", "target_page": "/product/laundry-rooms", "impressions": 558, "clicks": 2, "position": 20.0, "source": "Search Console via Ahrefs"},
+      {"rank": 19, "keyword": "reach in closets", "market": "national", "target_page": "/reach-in-closet-gallery/", "impressions": 2210, "clicks": 0, "position": 10.1, "source": "Search Console via Ahrefs"},
+      {"rank": 20, "keyword": "custom closet companies", "market": "national", "target_page": "/schedulerequests", "impressions": 981, "clicks": 0, "position": 19.6, "source": "Search Console via Ahrefs"},
+      {"rank": 21, "keyword": "closet design companies", "market": "national", "target_page": "/", "impressions": 1488, "clicks": 3, "position": 16.0, "source": "Search Console via Ahrefs"},
+      {"rank": 22, "keyword": "closet systems near me", "market": "national", "target_page": "/schedulerequests", "impressions": 1174, "clicks": 0, "position": 33.6, "source": "Search Console via Ahrefs"},
+      {"rank": 23, "keyword": "custom wardrobe closet", "market": "national", "target_page": "/category/closets", "impressions": 1290, "clicks": 2, "position": 18.2, "source": "Search Console via Ahrefs"},
+      {"rank": 24, "keyword": "custom made closets", "market": "national", "target_page": "/", "impressions": 781, "clicks": 1, "position": 18.4, "source": "Search Console via Ahrefs"},
+      {"rank": 25, "keyword": "walk in closets near me", "market": "national", "target_page": "/schedulerequests", "impressions": 1256, "clicks": 0, "position": 19.4, "source": "Search Console via Ahrefs"}
+    ],
+    "CBD_excluded": "Brand terms. Head terms with no buying intent ('closet' 66,722 impressions, 'closets'). Ideas and how-to queries. Two quirks: 'walk in closet' (13,026 impressions) is left out as a head term; add it if James wants it. The first pull dropped any query containing 'design'; a second pull recovered them.",
+    "CW": [
+      {"rank": 1, "keyword": "custom closets", "market": "national and California and Las Vegas", "target_page": null, "volume": null, "position": null, "source": "NOT TRACKED in Ahrefs project 9886515. Whether Semrush tracks it is unread (needs approval). Handoff says it comes first."},
+      {"rank": 2, "keyword": "custom closet systems", "market": "national", "target_page": null, "volume": 5200, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10. Not ranking in the top 100 tracked depth."},
+      {"rank": 3, "keyword": "custom garage cabinets", "market": "national", "target_page": "/products/garage-cabinets", "volume": 2900, "position": 31, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 4, "keyword": "garage cabinets", "market": "national", "target_page": null, "volume": 28000, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 5, "keyword": "closet installation", "market": "national", "target_page": "/rooms/closets", "volume": 2200, "position": 22, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 6, "keyword": "walk in closet design", "market": "national", "target_page": null, "volume": 1600, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 7, "keyword": "closet company", "market": "national", "target_page": null, "volume": 1400, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 8, "keyword": "closet designers", "market": "national", "target_page": null, "volume": 800, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10 (position 26 on 2026-12-03)"},
+      {"rank": 9, "keyword": "custom walk in closets", "market": "national", "target_page": "/products/walk-in-closets", "volume": 700, "position": 28, "source": "Ahrefs Rank Tracker 2026-12-10 (position 2 on 2026-12-03, likely a data glitch, check before trusting)"},
+      {"rank": 10, "keyword": "pantry closet organizer", "market": "national", "target_page": "/products/pantry", "volume": 700, "position": 3, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 11, "keyword": "custom closet system", "market": "national", "target_page": null, "volume": 600, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 12, "keyword": "custom closet companies", "market": "national", "target_page": null, "volume": 500, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10 (position 16 on 2026-12-03)"},
+      {"rank": 13, "keyword": "custom closet design and installation", "market": "national", "target_page": null, "volume": 350, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10 (position 26 on 2026-12-03)"},
+      {"rank": 14, "keyword": "custom built closets", "market": "national", "target_page": null, "volume": 350, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10 (position 29 on 2026-12-03)"},
+      {"rank": 15, "keyword": "closet design companies", "market": "national", "target_page": null, "volume": 350, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10 (position 35 on 2026-12-03)"},
+      {"rank": 16, "keyword": "custom closet organizers", "market": "national", "target_page": null, "volume": 300, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10 (position 32 on 2026-12-03)"},
+      {"rank": 17, "keyword": "custom made closets", "market": "national", "target_page": null, "volume": 300, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 18, "keyword": "customized closets", "market": "national", "target_page": null, "volume": 300, "position": null, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 19, "keyword": "closet design consultation", "market": "national", "target_page": "/rooms/closets", "volume": 250, "position": 31, "source": "Ahrefs Rank Tracker 2026-12-10"},
+      {"rank": 20, "keyword": "custom closets las vegas", "market": "Las Vegas", "target_page": null, "volume": null, "position": null, "source": "Task 2 SERP check. Not read from Semrush yet."},
+      {"rank": 21, "keyword": "custom closets los angeles", "market": "California", "target_page": null, "volume": null, "position": null, "source": "Task 2 SERP check. Not read from Semrush yet."}
+    ],
+    "CW_note": "CW is tracked nationally in Ahrefs but sells in California and Las Vegas. National rank may not match the sales footprint. Search Console would rank these by clicks. It is blocked, so this list is ranked by tracked volume and is weaker than the CBD list."
+  },
+  "competitors": {
+    "_source": "custom closets: Ahrefs serp-overview, country us, pulled 2026-12-11 (147 units). Other keywords: Task 2 draft in config/watchlist.json, pulled 2026-12-11, partial positions only. A fresh top 10 per keyword is in the baseline cost estimate.",
+    "by_keyword": {
+      "custom closets": {
+        "organic_top_10": ["modularclosets.com (3)", "ikea.com (6)", "harmonyhomeconcepts.com (7)", "homedepot.com (8)", "containerstore.com (9)"],
+        "local_pack": ["harmonyhomeconcepts.com", "kitchenwise.com"],
+        "image_block_at_10": ["closetfactory.com", "californiaclosets.com", "inspiredclosets.com", "morespaceplace.com", "closetartusa.com", "cabinetsystems.com"],
+        "serp_features": ["local_pack", "ai_overview", "organic_shopping", "people_also_ask"],
+        "our_brands_in_top_10": "Neither CW nor CBD"
+      },
+      "walk in closet design": ["ikea.com", "closetsbydesign.com (owned)", "pinterest.com", "californiaclosets.com", "containerstore.com"],
+      "garage cabinets and custom garage cabinets": ["gladiatorgarageworks.com", "garagegiantusa.com", "sevilleclassics.com", "newageproducts.com", "costco.com", "lowes.com"],
+      "pantry": ["containerstore.com", "hardwareresources.com", "thehomeedit.com", "katheats.com"],
+      "closet cost": ["reddit.com", "homedepot.com", "inspiredclosets.com", "californiaclosets.com"],
+      "near me, Las Vegas": ["inspiredclosets.com", "customclosetvegas.com", "yelp.com", "closetslasvegas.com", "closetfactory.com", "classyclosets.com"],
+      "near me, California": ["yelp.com", "californiaclosets.com", "inspiredclosets.com", "dellannocalifornia.com", "closetfactory.com", "laclosetdesign.com", "houzz.com"]
+    },
+    "task2_draft_competitors_check": [
+      {"name": "California Closets", "seen": true, "where": "image block on custom closets"},
+      {"name": "Closet Factory", "seen": true, "where": "image block on custom closets"},
+      {"name": "The Container Store", "seen": true, "where": "organic 9 on custom closets"},
+      {"name": "Inspired Closets", "seen": true, "where": "image block on custom closets"},
+      {"name": "IKEA", "seen": true, "where": "organic 6 on custom closets"},
+      {"name": "The Home Depot", "seen": true, "where": "organic 8 on custom closets"},
+      {"name": "Lowe's", "seen": false, "where": "not in the custom closets SERP. Seen in garage and home office in Task 2"},
+      {"name": "Tailored Living", "seen": false, "where": "not in any SERP pulled by Task 1 or Task 2"}
+    ],
+    "new_vs_task2": ["modularclosets.com", "harmonyhomeconcepts.com", "kitchenwise.com (local pack)", "morespaceplace.com", "closetartusa.com", "cabinetsystems.com"]
+  },
+  "location_pages": {
+    "CBD_search_console_sample": "2026-10-01 to 2026-11-30, US, first 40 rows matching 'location' or 'schedulerequests'. /locations (index) 901 clicks, 63,071 impressions, position 3.3. About 35 /schedulerequests?m_code=XX pages seen, each with 1 to 3 clicks. The pull hit its row limit, so the true count is unknown.",
+    "CW_search_console": "Not available. Page list cannot be built from Search Console. Rank Tracker shows /near/san-francisco exists.",
+    "counts": {"CW": null, "CBD": null},
+    "counts_note": "Both counts stay blank until James confirms the patterns and Search Console access for CW is fixed."
+  }
+}
