@@ -743,5 +743,91 @@
   "why": "Tracking tools inflate CBD impressions. CBD www export: 4,517 distinct queries of 100 or more words since 2026-10-15, 50,971 impressions, 0 clicks. They start the week of 2026-11-15.",
   "how": "Filter ARRAY_LENGTH(SPLIT(query,' ')) <= 30 in every impressions query. Keep the over-30 count as a separate line in reports.",
   "clicks": "Clicks are not filtered. Over-30-word queries had 0 clicks in the check."
+ },
+ "money_keywords_tier1": {
+  "set_by": "James, 2026-12-11",
+  "precedence": "Tier 1 comes first in every report and every pull. The other lists stay as tier 2. Nothing is removed.",
+  "applies_to": "both",
+  "keywords": [
+   "closet",
+   "closet organizer",
+   "closet systems",
+   "pantry cabinet",
+   "garage organization",
+   "garage floor coating",
+   "wardrobe closet",
+   "custom closets",
+   "garage storage",
+   "garage storage near me",
+   "mudroom",
+   "closet organization",
+   "closet systems near me",
+   "garage storage systems",
+   "pantry shelving",
+   "walk in closets",
+   "garage cabinets",
+   "murphy beds",
+   "wall beds",
+   "reach in closets"
+  ],
+  "stats_file": "memory/rankings/baseline/tier1_product_keywords.csv",
+  "stats_note": "Exact-match Search Console queries, US. CW from 2026-04-08 to 2026-12-09. CBD from 2026-03-01 to 2026-12-09. Anonymized queries are not in the exports. Position is impression weighted Search Console position, not Rank Tracker.",
+  "ahrefs_rank_tracker_status": {
+   "CW_tracked": [
+    "closet",
+    "garage cabinets"
+   ],
+   "CW_not_tracked": [
+    "closet organizer",
+    "closet systems",
+    "pantry cabinet",
+    "garage organization",
+    "garage floor coating",
+    "wardrobe closet",
+    "custom closets",
+    "garage storage",
+    "garage storage near me",
+    "mudroom",
+    "closet organization",
+    "closet systems near me",
+    "garage storage systems",
+    "pantry shelving",
+    "walk in closets",
+    "murphy beds",
+    "wall beds",
+    "reach in closets"
+   ],
+   "CBD_tracked": [
+    "closet",
+    "closet organizer",
+    "closet systems",
+    "garage organization",
+    "custom closets",
+    "mudroom",
+    "closet organization",
+    "walk in closets",
+    "garage cabinets",
+    "reach in closets"
+   ],
+   "CBD_not_tracked": [
+    "pantry cabinet",
+    "garage floor coating",
+    "wardrobe closet",
+    "garage storage",
+    "garage storage near me",
+    "closet systems near me",
+    "garage storage systems",
+    "pantry shelving",
+    "murphy beds",
+    "wall beds"
+   ]
+  },
+  "semrush_status": "Not checked. Reading Semrush rows costs 100 units each.",
+  "near_me_terms": [
+   "garage storage near me",
+   "closet systems near me"
+  ],
+  "near_me_note": "Near-me terms belong in Semrush local markets, not the national Ahrefs projects.",
+  "pending": "Group drop rule and weekly Semrush top 10 were backtested on the old lists. Rerun when tier 1 has history. Thresholds stay null."
  }
 }

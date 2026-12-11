@@ -15,3 +15,4 @@ date,purpose,tables,partition_filter,bytes_billed
 2026-12-11,CBD long query counts by word bucket since 2026-10-15,api_exports.gsc_cbd_data_export,date >= 2026-10-15,51380224
 2026-12-11,CBD weekly impressions from queries over 30 words,api_exports.gsc_cbd_data_export,date >= 2026-10-25,49283072
 2026-12-11,CW money keyword candidates by clicks since 2026-04-08,api_exports.gsc_data_export,date between 2026-04-08 and 2026-12-09,81788928
+2026-12-11,tier 1 product keyword exact-match stats (CW and CBD),api_exports.gsc_data_export and gsc_cbd_data_export,date CW 2026-04-08 to 2026-12-09 and CBD 2026-03-01 to 2026-12-09,240123904

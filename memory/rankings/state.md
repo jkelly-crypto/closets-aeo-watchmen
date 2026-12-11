@@ -11,4 +11,4 @@ Updated 2026-12-11. Phase: Stop 2b (BigQuery source, CBD investigation) waiting 
 - Search Console source is now BigQuery for both brands (Ahrefs GSC is the fallback). Log bytes in `memory/rankings/baseline/bigquery_log.csv`.
 - Impressions leave out queries over 30 words.
 - Report: `reports/setup/2026-12-11-stop2b.md`. First investigation: `reports/investigations/2026-12-11-cbd-clicks-sleuth.md`.
-- Waiting on James: confirm rebuilt CW money keywords, CW clicks rule (25 or 35 percent), Search Console property history, franchise consolidation date.
+- Tier 1 product keywords (20, both brands) take precedence. Waiting on James: where to track the untracked ones. Also confirm rebuilt CW money keywords, CW clicks rule (25 or 35 percent), Search Console property history, franchise consolidation date.
