@@ -31,3 +31,7 @@ Result: 0 of 4 opened. Specialists cannot open outside pages. Rule in force: rep
 - CW query-level baseline (words per query, 7 or more words, question share) is blank. No connected tool returns it.
 - AI referral traffic is blank for both brands.
 - AI citation data exists in Profound and Ahrefs Brand Radar. Profound has no CW and CBD history before its first tracked date, so the 16 month window does not apply to it.
+
+## Addendum, later on 2026-12-11
+
+The technical specialist opened one outside page, support.claude.com, through the fetch tool (summary only). So a few hosts are reachable. The four test hosts and the following all failed with DNS or proxy errors: developers.google.com, help.openai.com, platform.openai.com, docs.perplexity.ai, docs.anthropic.com, ai.google.dev, llmstxt.org, semrush.com, ahrefs.com, searchengineland.com, tryprofound.com, backlinko.com. WebSearch works for finding URLs only.

@@ -1,0 +1,67 @@
+{
+ "_status": "PROPOSED ONLY. Not in config/thresholds.json. After the critic's review every numeric value is left null. The baseline is monthly, capped at 500 queries, and has no CW data, so it cannot support a weekly alert limit. James approves any value.",
+ "_basis": "Observed monthly ranges for CBD (top 500, non-branded, excluding two spike queries): mean words 2.3 to 3.0; 7-plus-word share 0.3% to 1.4%; question-form share 0.0% to 2.5%. Largest month-to-month moves in that view: mean words +0.4 (Oct to Nov 2026), 7-plus share +0.6 points (Apr to May 2026), question share about 1.3 points (Jan to Feb 2026). Citation share: owned domains 2.5% to 3.1% on the models where they appear (one month). No weekly data exists yet. Set the numbers after 4 weekly runs.",
+ "query_shape": {
+  "mean_words_per_query_change_pct": {
+   "proposed": null,
+   "unit": "percent change week on week",
+   "observed_context": "Monthly mean words moved 1% to 8% between months (2.48 to 3.38 over 16 months, largest single move Oct to Nov 2026 at 15%)."
+  },
+  "share_7plus_words_change_pp": {
+   "proposed": null,
+   "unit": "percentage points week on week",
+   "observed_context": "Monthly share stayed under 1.2%. The largest one month move was 0.45 points (Apr to May 2026)."
+  },
+  "question_share_change_pp": {
+   "proposed": null,
+   "unit": "percentage points week on week",
+   "observed_context": "Monthly moves were mostly under 1.5 points. Sep to Oct 2026 was 6.1 points, which would have crossed it."
+  },
+  "four_week_trend_same_direction_weeks": {
+   "proposed": null,
+   "unit": "weeks in a row",
+   "observed_context": null
+  },
+  "_scope": "CBD only until CW query data is available"
+ },
+ "citations": {
+  "ai_citation_share_change_pp": {
+   "proposed": null,
+   "unit": "percentage points week on week per brand and model",
+   "observed_context": "Owned domains sit near 2.5% to 3.1% share on the models where they appear (one month). No weekly data yet."
+  },
+  "domain_gain_or_loss_pp": {
+   "proposed": null,
+   "unit": "percentage points of citation share for one domain",
+   "observed_context": null
+  },
+  "new_domain_in_top_cited": {
+   "proposed": null,
+   "unit": "rank cutoff, a new domain entering the top 5",
+   "observed_context": null
+  }
+ },
+ "ai_referrals": {
+  "ai_referral_sessions_change_pct": {
+   "proposed": null,
+   "unit": "percent change",
+   "basis": "No data source works. Leave null."
+  }
+ },
+ "platform": {
+  "documented_change_counts_as_signal": {
+   "proposed": true
+  }
+ },
+ "competitors": {
+  "competitor_page_change_counts_as_signal": {
+   "proposed": true
+  }
+ },
+ "strategy_review": {
+  "parliament_trigger": {
+   "proposed": "An owned brand crosses the citation share threshold on 2 or more models for 2 weeks in a row, or a platform documents a change to how it picks or shows sources.",
+   "unit": "rule"
+  }
+ }
+}

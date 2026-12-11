@@ -3,7 +3,10 @@
   "_updated": "2026-12-11",
   "scope": {
     "country": "United States only",
-    "markets_first": ["California", "Las Vegas"]
+    "markets_first": [
+      "California",
+      "Las Vegas"
+    ]
   },
   "brands": {
     "CW": {
@@ -33,9 +36,15 @@
         "profound_domain": null,
         "note": "Profound does not track the CBD domain for referrals or bots (403). Ahrefs Search Console query-level data works."
       },
-      "location_slugs_seen_in_search_console": "see research/notes/behavior.md once complete",
+      "location_slugs_seen_in_search_console": [
+        "/our-locations/southern-california (263 impressions, 0 clicks, Nov 2026). Only one location path appeared in the capped data. Not a full list."
+      ],
       "old_franchise_subsites_found_not_added": [
-        {"domain": "closetsbydesign.ca", "how_found": "Ahrefs linked-domains from www.closetsbydesign.com, one page links to it", "note": "Appears to be a Canadian site. Out of scope (United States only). Not added."}
+        {
+          "domain": "closetsbydesign.ca",
+          "how_found": "Ahrefs linked-domains from www.closetsbydesign.com, one page links to it",
+          "note": "Appears to be a Canadian site. Out of scope (United States only). Not added."
+        }
       ],
       "old_franchise_subsites_note": "Pages could not be opened, so this list comes only from link data. Not exhaustive. Do not add any to scope until James says."
     }
@@ -49,73 +58,422 @@
     "report": "CW/CBD Brand Monitoring (id 019e6bd1-b441-7882-98ee-2137223ccbc1), 7 prompts, US, weekly on ChatGPT, Gemini, AI Overviews, AI Mode. Competitors set: California Closets, Inspired Closets."
   },
   "money_topics": [
-    {"id": "custom-closets", "label": "Custom closets", "serp_keyword": "custom closets", "brands": ["CW", "CBD"], "order": 1},
-    {"id": "walk-in-closet-design", "label": "Custom walk-in closet design", "serp_keyword": "walk in closet design", "brands": ["CW", "CBD"]},
-    {"id": "reach-in-closet", "label": "Reach-in closet systems", "serp_keyword": "reach in closet organization", "brands": ["CW", "CBD"]},
-    {"id": "closet-cost", "label": "Custom closet cost and pricing", "serp_keyword": "how much do custom closets cost", "brands": ["CW", "CBD"]},
-    {"id": "closet-vs-diy", "label": "Custom closet vs DIY or big-box systems", "serp_keyword": "custom closet vs diy", "brands": ["CW", "CBD"]},
-    {"id": "garage-storage", "label": "Garage cabinets and storage", "serp_keyword": "garage cabinets", "brands": ["CW", "CBD"]},
-    {"id": "pantry", "label": "Pantry organization and cabinets", "serp_keyword": "pantry organization", "brands": ["CW", "CBD"]},
-    {"id": "home-office", "label": "Home office cabinets and built-ins", "serp_keyword": "home office cabinets", "brands": ["CW", "CBD"]},
-    {"id": "murphy-bed", "label": "Wall beds and murphy beds", "serp_keyword": "murphy bed", "brands": ["CW", "CBD"]},
-    {"id": "laundry-room", "label": "Laundry room storage", "serp_keyword": "laundry room storage", "brands": ["CW", "CBD"]},
-    {"id": "local-near-me", "label": "Custom closet company near me", "serp_keyword": "custom closets near me", "brands": ["CW", "CBD"]},
-    {"id": "market-las-vegas", "label": "Custom closets, Las Vegas (market check)", "serp_keyword": "custom closets las vegas", "brands": ["CW", "CBD"]},
-    {"id": "market-california", "label": "Custom closets, Los Angeles (California market check)", "serp_keyword": "custom closets los angeles", "brands": ["CW", "CBD"]}
+    {
+      "id": "custom-closets",
+      "label": "Custom closets",
+      "serp_keyword": "custom closets",
+      "brands": [
+        "CW",
+        "CBD"
+      ],
+      "order": 1
+    },
+    {
+      "id": "walk-in-closet-design",
+      "label": "Custom walk-in closet design",
+      "serp_keyword": "walk in closet design",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "reach-in-closet",
+      "label": "Reach-in closet systems",
+      "serp_keyword": "reach in closet organization",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "closet-cost",
+      "label": "Custom closet cost and pricing",
+      "serp_keyword": "how much do custom closets cost",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "closet-vs-diy",
+      "label": "Custom closet vs DIY or big-box systems",
+      "serp_keyword": "custom closet vs diy",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "garage-storage",
+      "label": "Garage cabinets and storage",
+      "serp_keyword": "garage cabinets",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "pantry",
+      "label": "Pantry organization and cabinets",
+      "serp_keyword": "pantry organization",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "home-office",
+      "label": "Home office cabinets and built-ins",
+      "serp_keyword": "home office cabinets",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "murphy-bed",
+      "label": "Wall beds and murphy beds",
+      "serp_keyword": "murphy bed",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "laundry-room",
+      "label": "Laundry room storage",
+      "serp_keyword": "laundry room storage",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "local-near-me",
+      "label": "Custom closet company near me",
+      "serp_keyword": "custom closets near me",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "market-las-vegas",
+      "label": "Custom closets, Las Vegas (market check)",
+      "serp_keyword": "custom closets las vegas",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    },
+    {
+      "id": "market-california",
+      "label": "Custom closets, Los Angeles (California market check)",
+      "serp_keyword": "custom closets los angeles",
+      "brands": [
+        "CW",
+        "CBD"
+      ]
+    }
   ],
   "prompts": {
-    "_note": "Section A are the 10 drafts James kept. Section B will hold 10 taken from real Search Console queries of 8 or more words, added after the Behavior specialist finishes. If Section B is empty, say why.",
+    "_note": "Section A: the 10 drafts James kept. Section B: real Search Console queries of 8 or more words (CBD only, Ahrefs project 8553153, web, US, 2025-08 to 2026-11). Only 8 usable queries were found, not 10, because each monthly pull was capped at 500 rows and CW query data is unavailable. None were invented. Several are near-copies of one query. James can add more by hand.",
     "A_drafts": [
-      {"topic": "closet-cost", "text": "How much does a custom walk-in closet cost for a master bedroom, and what changes the price?"},
-      {"topic": "closet-vs-diy", "text": "Is a custom closet worth it compared with buying a system and installing it myself?"},
-      {"topic": "walk-in-closet-design", "text": "I have a small walk-in closet. What layout fits the most hanging space and shoes?"},
-      {"topic": "reach-in-closet", "text": "What is the best way to organize a reach-in closet with only one rod and one shelf?"},
-      {"topic": "garage-storage", "text": "What should I look for when I hire someone to put cabinets in my garage?"},
-      {"topic": "pantry", "text": "How do I design a pantry that works for a family of five without a walk-in space?"},
-      {"topic": "home-office", "text": "Can a closet be turned into a home office, and who builds that?"},
-      {"topic": "murphy-bed", "text": "Is a wall bed a good choice for a guest room that I also use as an office?"},
-      {"topic": "local-near-me", "text": "Who are the best custom closet companies near me, and how do I compare them?"},
-      {"topic": "closet-cost", "text": "How long does a custom closet project take from the first visit to installation?"}
+      {
+        "topic": "closet-cost",
+        "text": "How much does a custom walk-in closet cost for a master bedroom, and what changes the price?"
+      },
+      {
+        "topic": "closet-vs-diy",
+        "text": "Is a custom closet worth it compared with buying a system and installing it myself?"
+      },
+      {
+        "topic": "walk-in-closet-design",
+        "text": "I have a small walk-in closet. What layout fits the most hanging space and shoes?"
+      },
+      {
+        "topic": "reach-in-closet",
+        "text": "What is the best way to organize a reach-in closet with only one rod and one shelf?"
+      },
+      {
+        "topic": "garage-storage",
+        "text": "What should I look for when I hire someone to put cabinets in my garage?"
+      },
+      {
+        "topic": "pantry",
+        "text": "How do I design a pantry that works for a family of five without a walk-in space?"
+      },
+      {
+        "topic": "home-office",
+        "text": "Can a closet be turned into a home office, and who builds that?"
+      },
+      {
+        "topic": "murphy-bed",
+        "text": "Is a wall bed a good choice for a guest room that I also use as an office?"
+      },
+      {
+        "topic": "local-near-me",
+        "text": "Who are the best custom closet companies near me, and how do I compare them?"
+      },
+      {
+        "topic": "closet-cost",
+        "text": "How long does a custom closet project take from the first visit to installation?"
+      }
     ],
-    "B_from_search_console": []
+    "B_from_search_console": [
+      {
+        "text": "walk in closet designs for a master bedroom",
+        "impressions": 5625,
+        "clicks": 57,
+        "brand": "CBD"
+      },
+      {
+        "text": "small walk in closet designs for a master bedroom",
+        "impressions": 653,
+        "clicks": 13,
+        "brand": "CBD"
+      },
+      {
+        "text": "modern walk in closet designs for a master bedroom",
+        "impressions": 454,
+        "clicks": 12,
+        "brand": "CBD"
+      },
+      {
+        "text": "how to organize clothes in closet by category",
+        "impressions": 225,
+        "clicks": 6,
+        "brand": "CBD"
+      },
+      {
+        "text": "simple walk in closet designs for a master bedroom",
+        "impressions": 206,
+        "clicks": 4,
+        "brand": "CBD"
+      },
+      {
+        "text": "is it better to organize closet by color or style",
+        "impressions": 20,
+        "clicks": 1,
+        "brand": "CBD"
+      },
+      {
+        "text": "best way to store out of season clothes",
+        "impressions": 4,
+        "clicks": 1,
+        "brand": "CBD"
+      },
+      {
+        "text": "is it better to keep shoes in their boxes",
+        "impressions": 2,
+        "clicks": 1,
+        "brand": "CBD"
+      }
+    ],
+    "B_left_out": [
+      {
+        "text": "what is the best flooring for a garage",
+        "reason": "off topic for closet products"
+      },
+      {
+        "text": "how much is a murphy bed from california closets",
+        "reason": "names a competitor"
+      },
+      {
+        "text": "how to put outfits together from your own closet",
+        "reason": "styling, not storage"
+      },
+      {
+        "text": "should you organize your closet by color or style",
+        "reason": "near copy of an included query"
+      }
+    ]
   },
   "competitors": {
     "_source": "Ahrefs serp-overview, country us, organic rows, top 10 requested, pulled 2026-12-11. The API returned only some positions per query (gaps in rank numbers), and one query (custom closet vs diy) returned none. Treat the lists as a partial view. Cross-checked with Profound visibility (Nov 2026).",
     "by_topic": {
-      "custom-closets": ["modularclosets.com", "ikea.com", "harmonyhomeconcepts.com", "homedepot.com", "containerstore.com"],
-      "walk-in-closet-design": ["ikea.com", "closetsbydesign.com (owned)", "pinterest.com", "californiaclosets.com", "containerstore.com"],
-      "reach-in-closet": ["ikea.com", "californiaclosets.com", "containerstore.com", "reddit.com"],
-      "closet-cost": ["reddit.com", "homedepot.com", "inspiredclosets.com", "californiaclosets.com", "spacemanager.com", "instagram.com", "ikitchen.shop"],
+      "custom-closets": [
+        "modularclosets.com",
+        "ikea.com",
+        "harmonyhomeconcepts.com",
+        "homedepot.com",
+        "containerstore.com"
+      ],
+      "walk-in-closet-design": [
+        "ikea.com",
+        "closetsbydesign.com (owned)",
+        "pinterest.com",
+        "californiaclosets.com",
+        "containerstore.com"
+      ],
+      "reach-in-closet": [
+        "ikea.com",
+        "californiaclosets.com",
+        "containerstore.com",
+        "reddit.com"
+      ],
+      "closet-cost": [
+        "reddit.com",
+        "homedepot.com",
+        "inspiredclosets.com",
+        "californiaclosets.com",
+        "spacemanager.com",
+        "instagram.com",
+        "ikitchen.shop"
+      ],
       "closet-vs-diy": [],
-      "garage-storage": ["gladiatorgarageworks.com", "garagegiantusa.com", "sevilleclassics.com", "newageproducts.com", "costco.com", "lowes.com"],
-      "pantry": ["containerstore.com", "hardwareresources.com", "thehomeedit.com", "katheats.com"],
-      "home-office": ["ikea.com", "capitaldiscountfurniture.com", "amazon.com", "thertastore.com", "lowes.com", "cabinetjoint.com"],
-      "murphy-bed": ["murphybeds.com", "costco.com", "loribeds.com", "murphybeddepot.com", "wallbedsbywilding.com", "amazon.com"],
-      "laundry-room": ["amazon.com", "homedepot.com", "ikea.com", "containerstore.com", "hgtv.com", "wayfair.com"],
-      "local-near-me": ["homedepot.com", "costco.com (Closet Factory page)", "yelp.com", "containerstore.com", "houzz.com", "inspiredclosets.com", "lowes.com"],
-      "market-las-vegas": ["inspiredclosets.com", "customclosetvegas.com", "yelp.com", "instagram.com", "closetslasvegas.com", "closetfactory.com", "classyclosets.com"],
-      "market-california": ["yelp.com", "californiaclosets.com", "inspiredclosets.com", "dellannocalifornia.com", "closetfactory.com", "laclosetdesign.com", "houzz.com", "instagram.com"]
+      "garage-storage": [
+        "gladiatorgarageworks.com",
+        "garagegiantusa.com",
+        "sevilleclassics.com",
+        "newageproducts.com",
+        "costco.com",
+        "lowes.com"
+      ],
+      "pantry": [
+        "containerstore.com",
+        "hardwareresources.com",
+        "thehomeedit.com",
+        "katheats.com"
+      ],
+      "home-office": [
+        "ikea.com",
+        "capitaldiscountfurniture.com",
+        "amazon.com",
+        "thertastore.com",
+        "lowes.com",
+        "cabinetjoint.com"
+      ],
+      "murphy-bed": [
+        "murphybeds.com",
+        "costco.com",
+        "loribeds.com",
+        "murphybeddepot.com",
+        "wallbedsbywilding.com",
+        "amazon.com"
+      ],
+      "laundry-room": [
+        "amazon.com",
+        "homedepot.com",
+        "ikea.com",
+        "containerstore.com",
+        "hgtv.com",
+        "wayfair.com"
+      ],
+      "local-near-me": [
+        "homedepot.com",
+        "costco.com (Closet Factory page)",
+        "yelp.com",
+        "containerstore.com",
+        "houzz.com",
+        "inspiredclosets.com",
+        "lowes.com"
+      ],
+      "market-las-vegas": [
+        "inspiredclosets.com",
+        "customclosetvegas.com",
+        "yelp.com",
+        "instagram.com",
+        "closetslasvegas.com",
+        "closetfactory.com",
+        "classyclosets.com"
+      ],
+      "market-california": [
+        "yelp.com",
+        "californiaclosets.com",
+        "inspiredclosets.com",
+        "dellannocalifornia.com",
+        "closetfactory.com",
+        "laclosetdesign.com",
+        "houzz.com",
+        "instagram.com"
+      ]
     },
     "direct_competitors_in_data": [
-      {"name": "California Closets", "domain": "californiaclosets.com", "seen_in": "SERP (walk-in, reach-in, cost, Los Angeles), Profound visibility rank 1, cited on 6 of 7 AI models"},
-      {"name": "Inspired Closets", "domain": "inspiredclosets.com", "seen_in": "SERP (cost, near me, Las Vegas, Los Angeles), Profound visibility rank 5"},
-      {"name": "Closet Factory", "domain": "closetfactory.com", "seen_in": "SERP (near me via a Costco page, Las Vegas, Los Angeles), Profound visibility rank 2"},
-      {"name": "The Container Store", "domain": "containerstore.com", "seen_in": "SERP (custom closets, walk-in, reach-in, pantry, laundry, near me), Profound visibility rank 4"}
+      {
+        "name": "California Closets",
+        "domain": "californiaclosets.com",
+        "seen_in": "SERP (walk-in, reach-in, cost, Los Angeles), Profound visibility rank 1, cited on 6 of 7 AI models"
+      },
+      {
+        "name": "Inspired Closets",
+        "domain": "inspiredclosets.com",
+        "seen_in": "SERP (cost, near me, Las Vegas, Los Angeles), Profound visibility rank 5"
+      },
+      {
+        "name": "Closet Factory",
+        "domain": "closetfactory.com",
+        "seen_in": "SERP (near me via a Costco page, Las Vegas, Los Angeles), Profound visibility rank 2"
+      },
+      {
+        "name": "The Container Store",
+        "domain": "containerstore.com",
+        "seen_in": "SERP (custom closets, walk-in, reach-in, pantry, laundry, near me), Profound visibility rank 4"
+      }
     ],
-    "retail_and_marketplace_in_data": ["ikea.com", "homedepot.com", "lowes.com", "costco.com", "amazon.com", "wayfair.com"],
-    "directories_forums_social_in_data": ["yelp.com", "houzz.com", "reddit.com", "pinterest.com", "instagram.com"],
-    "small_local_in_data": ["customclosetvegas.com", "closetslasvegas.com", "classyclosets.com", "laclosetdesign.com", "dellannocalifornia.com", "harmonyhomeconcepts.com", "modularclosets.com"],
+    "retail_and_marketplace_in_data": [
+      "ikea.com",
+      "homedepot.com",
+      "lowes.com",
+      "costco.com",
+      "amazon.com",
+      "wayfair.com"
+    ],
+    "directories_forums_social_in_data": [
+      "yelp.com",
+      "houzz.com",
+      "reddit.com",
+      "pinterest.com",
+      "instagram.com"
+    ],
+    "small_local_in_data": [
+      "customclosetvegas.com",
+      "closetslasvegas.com",
+      "classyclosets.com",
+      "laclosetdesign.com",
+      "dellannocalifornia.com",
+      "harmonyhomeconcepts.com",
+      "modularclosets.com"
+    ],
     "draft_names_cross_check": [
-      {"name": "California Closets", "in_data": true},
-      {"name": "Closet Factory", "in_data": true},
-      {"name": "The Container Store (Elfa)", "in_data": true},
-      {"name": "Inspired Closets", "in_data": true},
-      {"name": "Tailored Living", "in_data": false, "note": "Not in any SERP result pulled. Not in the Profound top 10. Mark as not seen in the data."},
-      {"name": "IKEA (PAX)", "in_data": true},
-      {"name": "The Home Depot", "in_data": true},
-      {"name": "Lowe's", "in_data": true}
+      {
+        "name": "California Closets",
+        "in_data": true
+      },
+      {
+        "name": "Closet Factory",
+        "in_data": true
+      },
+      {
+        "name": "The Container Store (Elfa)",
+        "in_data": true
+      },
+      {
+        "name": "Inspired Closets",
+        "in_data": true
+      },
+      {
+        "name": "Tailored Living",
+        "in_data": false,
+        "note": "Not in any SERP result pulled. Not in the Profound top 10. Mark as not seen in the data."
+      },
+      {
+        "name": "IKEA (PAX)",
+        "in_data": true
+      },
+      {
+        "name": "The Home Depot",
+        "in_data": true
+      },
+      {
+        "name": "Lowe's",
+        "in_data": true
+      }
     ],
-    "also_in_profound_top_10": ["ClosetMaid"]
+    "also_in_profound_top_10": [
+      "ClosetMaid"
+    ]
   },
   "platforms": [
     "Google AI Overviews",
@@ -125,6 +483,14 @@
     "Claude",
     "Gemini"
   ],
-  "platforms_tracked_in_profound": ["ChatGPT", "Google AI Mode", "Google AI Overviews", "Google Gemini", "Microsoft Copilot", "Perplexity", "Perplexity API"],
+  "platforms_tracked_in_profound": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Google Gemini",
+    "Microsoft Copilot",
+    "Perplexity",
+    "Perplexity API"
+  ],
   "platforms_note": "Claude is not tracked in Profound. Ahrefs Brand Radar has Claude set to off. Citation data for Claude stays blank."
 }

@@ -1,0 +1,23 @@
+{
+  "generated_on": "2026-12-11",
+  "source": "CBD only (Ahrefs project 8553153, gsc-keywords, web, US). CW query data unavailable.",
+  "selection": "Queries of 8 or more words (whitespace split) found in the retrieved monthly rows, branded queries removed (closets by design, closet by design, closetsbydesign, closet world, closetworld), yard sale and garage sale queries removed as off topic, mental health query removed as off topic. Deduplicated after treating walk-in and walk in as the same. Impressions and clicks are summed over the months the query appeared in the retrieved rows. Ranked by total impressions.",
+  "limits": "Only 12 queries found, not 40. Each monthly pull returned about 1000 rows (size-based inference), so long-tail queries are probably missing. Month to file mapping assumes tool results came back in call order. No names, phones, addresses or emails appear.",
+  "candidates": [
+    {"query": "walk in closet designs for a master bedroom", "impressions": 5625, "clicks": 57, "months_seen": "2025-11, 2025-12, 2026-01 to 2026-11 (13 months)", "peak": "2026-01 (676 impressions)"},
+    {"query": "small walk in closet designs for a master bedroom", "impressions": 653, "clicks": 13, "months_seen": "2025-12, 2026-03, 2026-04 to 2026-07, 2026-09 to 2026-11"},
+    {"query": "modern walk in closet designs for a master bedroom", "impressions": 454, "clicks": 12, "months_seen": "2026-05 to 2026-09, 2026-11"},
+    {"query": "how to organize clothes in closet by category", "impressions": 225, "clicks": 6, "months_seen": "2026-02, 2026-03, 2026-07, 2026-08"},
+    {"query": "simple walk in closet designs for a master bedroom", "impressions": 206, "clicks": 4, "months_seen": "2026-06, 2026-08, 2026-10, 2026-11"},
+    {"query": "is it better to organize closet by color or style", "impressions": 20, "clicks": 1, "months_seen": "2026-08"},
+    {"query": "what is the best flooring for a garage", "impressions": 13, "clicks": 1, "months_seen": "2026-06"},
+    {"query": "how much is a murphy bed from california closets", "impressions": 6, "clicks": 1, "months_seen": "2026-03", "note": "names a competitor"},
+    {"query": "best way to store out of season clothes", "impressions": 4, "clicks": 1, "months_seen": "2026-06"},
+    {"query": "how to put outfits together from your own closet", "impressions": 4, "clicks": 1, "months_seen": "2026-04"},
+    {"query": "should you organize your closet by color or style", "impressions": 2, "clicks": 1, "months_seen": "2026-02"},
+    {"query": "is it better to keep shoes in their boxes", "impressions": 2, "clicks": 1, "months_seen": "2026-03"}
+  ],
+  "locations_list_nov_2026": [
+    {"path": "/our-locations/southern-california", "impressions": 263, "clicks": 0, "note": "only /our-locations/ path in CBD gsc-pages for 2026-11, US, web"}
+  ]
+}
