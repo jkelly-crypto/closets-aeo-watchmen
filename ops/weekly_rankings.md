@@ -18,13 +18,13 @@ Task 1. Written so a fresh session can follow it cold. Runs once a week after th
    - `conspiracy-cross-rankings-competitors`
    - `conspiracy-cross-rankings-technical`
 2. Run `swarm-cross-location-tail-queen`. It sends one `swarm-cross-location-tail-worker` per market and writes `<week>-location.json` and `.csv`.
-3. Layer 3 comes from Task 2. Run `conspiracy-cross-ai-search-watch-query-shape` (7-plus word share, landing pages) and `conspiracy-cross-ai-search-watch-citations` (mention and citation rate on the fixed prompts), then `conspiracy-cross-ai-search-watch-trickster` (5 new prompt drafts, blind spots). If the Task 2 weekly run already ran this week, read its files in `memory/signals/` instead of running them again.
+3. Long queries, prompts and AI answers belong to AEO Watchmen. Do not run them here and do not report them in the digest.
 4. Check every file exists. Retry a failed agent once. If it fails twice, note it as missing and carry on.
 5. Check thresholds. If a threshold in `config/rankings_thresholds.json` is null, do not set it and do not call it crossed.
 6. If a threshold tripped, start the Sleuth for it: `sleuth-cross-rank-drop-lead`, then investigators, then `sleuth-cross-rank-drop-skeptic`. At most 2 start on their own each week. List the others in the digest as "waiting for James".
-7. Run `conspiracy-cross-rankings-messenger`. It writes `reports/weekly/<week>-rankings.md`: "Needs you" first (at most 5 items), then one short table per layer with movers only.
+7. Run `conspiracy-cross-rankings-messenger`. It writes `reports/weekly/<week>-rankings.md`: "Needs you" first (at most 5 items), then one short table per layer (money keywords, location pages) with movers only.
 8. Save full tables in `memory/rankings/weekly/`. Keep large raw pulls in `memory/rankings/raw/` (git ignored).
-9. Commit as `weekly-rankings: <week>` and push the branch.
+9. Commit as `seo: weekly rankings <week>` and push the branch.
 10. End with 5 lines for James: what ran, what was missing, what moved, what needs his decision, what the Sleuth found.
 
 ## Rules that matter most
@@ -38,9 +38,8 @@ Task 1. Written so a fresh session can follow it cold. Runs once a week after th
 
 ## Known gaps on 2026-12-11
 
-- CW Search Console page and query data is blocked in Ahrefs (project 9886515). Layers 2 and 3 for CW are blank until James fixes access.
+- CW Search Console page and query data is blocked in Ahrefs (project 9886515). Layer 2 for CW is blank until James fixes access.
 - CBD location page pattern is unconfirmed.
-- Profound does not track the CBD domain.
 - Supermetrics trial expired. GA4 is not connected.
 
 ## Weekly plan after Stop 1 (James, 2026-12-11)
@@ -55,3 +54,12 @@ This block replaces any older plan above where they differ.
 - CW Search Console: blocked since 2026-11-02. Layers 2 and 3 for CW stay blank. Say so in the digest.
 - Location tail: CBD /locations only until /our-locations/ is live. Flag every week that /schedulerequests?m_code= pages are the top pages for CBD near-me queries.
 - Outliers listed in `memory/rankings/baseline/outliers.csv` stay out of the noise figures.
+
+## Updates from James, Stop 2 answers (2026-12-11)
+
+- SEO Watchmen has two layers: money keywords and location pages. Long-query share and Profound are AEO Watchmen. Leave them out of the digest.
+- Semrush weekly: top 10 CW money keywords in the California and Las Vegas campaigns (about 2,000 units). All 21 once a month (about 4,200).
+- Rules to check each week (values still null until James approves): big move (CBD 12, CW 14 positions in one week), page-one exit (top 10 to below 10 for 2 weeks), smoothed drop (2-week median vs 8-week median beyond that keyword's own 90th percentile), group drop (average position of each brand's top 10). Run `scripts/backtest_rules.py` logic on the new week.
+- Rank Tracker near me terms stay out of the national projects. CW near me terms live in the Semrush campaigns. CBD near me waits for market tracking when /our-locations/ is live.
+- Unstable keywords (kept in the data): CW "custom walk in closets". See `memory/rankings/events.md`.
+- Commit prefix: `seo:`.

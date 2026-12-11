@@ -62,7 +62,7 @@ Names follow `[group]-[brand]-[job]`. Files are in `.claude/agents/`.
 | `reports/decisions/` | Parliament memos |
 | `ops/weekly_run.md` | The weekly run steps. A fresh session can follow them cold |
 
-The memory format is general on purpose. The same Pod and `memory/` folder are meant to serve the SEO rankings watch (Task 1) when it is built.
+The memory format is general on purpose. The same Pod and `memory/` folder are meant to serve the SEO Watchmen (Task 1) when it is built.
 
 ## Evidence format
 
@@ -90,9 +90,11 @@ Each Sentinel writes `memory/signals/<date>-<name>.json`:
 - Each quarter, rerun Phase 1 on `research/open_questions.md` only and update the brief.
 - When a weekly signal could change the strategy, run the Parliament once and write the memo to `reports/decisions/`.
 
-## Task 1: rankings watch
+## SEO Watchmen (Task 1)
 
-Weekly SEO rankings watch for CW and CBD, added 2026-12-11. It reuses this repo's memory and Pod. It never fixes anything.
+This repo holds two projects. AEO Watchmen is everything above: long queries, prompts and AI answers. SEO Watchmen is Google rankings and location pages, added 2026-12-11. Commit prefix for SEO Watchmen: `seo:`.
+
+Weekly SEO rankings watch for CW and CBD. It reuses this repo's memory and Pod. It never fixes anything.
 
 - Weekly steps: `ops/weekly_rankings.md`
 - Watchlist and sources: `config/rankings_watchlist.json`
@@ -100,5 +102,6 @@ Weekly SEO rankings watch for CW and CBD, added 2026-12-11. It reuses this repo'
 - Memory: `memory/rankings/` (`baseline/`, `weekly/`, `events.md`, `state.md`)
 - Reports: `reports/weekly/<date>-rankings.md`, `reports/investigations/`, setup review in `reports/setup/`
 - Scripts: `scripts/`
-- Agents: `conspiracy-cross-rankings-*`, `swarm-cross-location-tail-*`, `sleuth-cross-rank-drop-*`, `conspiracy-cross-ai-search-watch-trickster`
+- Agents: `conspiracy-cross-rankings-*`, `swarm-cross-location-tail-*`, `sleuth-cross-rank-drop-*`
+- Not in SEO Watchmen: long-query share, Profound prompts and AI citations. AEO Watchmen reports those.
 - Stops: Stop 1 setup review, Stop 2 baseline and thresholds. James approves each.

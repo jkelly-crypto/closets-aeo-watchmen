@@ -1,0 +1,209 @@
+{
+ "brand": "CBD",
+ "weeks": [
+  "2026-10-17",
+  "2026-10-24",
+  "2026-10-31",
+  "2026-11-07",
+  "2026-11-14",
+  "2026-11-21",
+  "2026-11-28",
+  "2026-12-05"
+ ],
+ "windows": {
+  "big_move": 107,
+  "page_one_exit": 49,
+  "smoothed_drop": 40,
+  "group_drop": 7
+ },
+ "fires": {
+  "big_move": [
+   [
+    "walk in closet design",
+    "2026-10-24",
+    1.0,
+    13.0
+   ],
+   [
+    "closet design",
+    "2026-11-28",
+    1.0,
+    17.0
+   ],
+   [
+    "closet designer",
+    "2026-10-24",
+    2.0,
+    14.0
+   ],
+   [
+    "closet designer",
+    "2026-10-31",
+    14.0,
+    28.0
+   ],
+   [
+    "closet builder",
+    "2026-11-07",
+    4.0,
+    29.0
+   ],
+   [
+    "custom garage cabinets",
+    "2026-11-21",
+    15.0,
+    28.0
+   ],
+   [
+    "pantry design",
+    "2026-11-07",
+    6.0,
+    21.0
+   ],
+   [
+    "pantry design",
+    "2026-12-05",
+    3.0,
+    15.0
+   ]
+  ],
+  "page_one_exit": [
+   [
+    "custom closet systems",
+    "2026-10-31",
+    2.0,
+    13.0,
+    13.0
+   ],
+   [
+    "custom closet systems",
+    "2026-11-28",
+    8.0,
+    12.0,
+    14.0
+   ],
+   [
+    "closet designer",
+    "2026-10-31",
+    2.0,
+    14.0,
+    28.0
+   ],
+   [
+    "closet builder",
+    "2026-11-14",
+    4.0,
+    29.0,
+    null
+   ],
+   [
+    "custom pantry",
+    "2026-11-14",
+    4.0,
+    null,
+    null
+   ],
+   [
+    "pantry design",
+    "2026-11-14",
+    6.0,
+    21.0,
+    12.0
+   ],
+   [
+    "reach in closets",
+    "2026-11-28",
+    5.0,
+    11.0,
+    12.0
+   ],
+   [
+    "closet design companies",
+    "2026-11-07",
+    7.0,
+    null,
+    12.0
+   ]
+  ],
+  "group_drop": [
+   [
+    "2026-10-24",
+    3.14
+   ]
+  ]
+ },
+ "group": {
+  "keywords_used": [
+   "custom closets",
+   "custom closet systems",
+   "custom closet design",
+   "custom closet",
+   "walk in closet design",
+   "custom walk in closet",
+   "custom walk in closets",
+   "closet systems",
+   "closet design"
+  ],
+  "weekly": [
+   {
+    "week": "2026-10-24",
+    "pairs": 7,
+    "avg_change": 3.14
+   },
+   {
+    "week": "2026-10-31",
+    "pairs": 8,
+    "avg_change": -1.38
+   },
+   {
+    "week": "2026-11-07",
+    "pairs": 8,
+    "avg_change": 1.75
+   },
+   {
+    "week": "2026-11-14",
+    "pairs": 8,
+    "avg_change": -2.12
+   },
+   {
+    "week": "2026-11-21",
+    "pairs": 7,
+    "avg_change": -2.43
+   },
+   {
+    "week": "2026-11-28",
+    "pairs": 7,
+    "avg_change": 3.0
+   },
+   {
+    "week": "2026-12-05",
+    "pairs": 8,
+    "avg_change": -1.5
+   }
+  ],
+  "weeks_with_3plus_pairs": 7,
+  "mean_abs": 2.19,
+  "p90_abs": 3.0
+ },
+ "keyword_p90_weekly_move": {
+  "custom closets": 5.0,
+  "custom closet systems": 4.0,
+  "custom closet design": 8.0,
+  "custom closet": 7.0,
+  "walk in closet design": 5.0,
+  "custom walk in closet": 6.0,
+  "custom walk in closets": 5.0,
+  "closet systems": null,
+  "closet design": 13.0,
+  "closet designer": 13.0,
+  "closet builder": 25.0,
+  "custom garage cabinets": 13.0,
+  "custom pantry": 16.0,
+  "pantry design": 12.0,
+  "reach in closets": 6.0,
+  "custom closet companies": 4.0,
+  "closet design companies": 9.0,
+  "custom wardrobe closet": 8.0,
+  "custom made closets": 5.0
+ }
+}

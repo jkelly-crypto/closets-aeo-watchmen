@@ -1,0 +1,143 @@
+{
+ "brand": "CW",
+ "weeks": [
+  "2026-10-22",
+  "2026-10-29",
+  "2026-11-05",
+  "2026-11-12",
+  "2026-11-19",
+  "2026-11-26",
+  "2026-12-03",
+  "2026-12-10"
+ ],
+ "windows": {
+  "big_move": 19,
+  "page_one_exit": 2,
+  "smoothed_drop": 0,
+  "group_drop": 2
+ },
+ "fires": {
+  "big_move": [
+   [
+    "closet design companies",
+    "2026-11-05",
+    4.0,
+    18.0
+   ],
+   [
+    "custom closet companies",
+    "2026-11-12",
+    18.0,
+    32.0
+   ],
+   [
+    "custom walk in closets",
+    "2026-11-19",
+    2.0,
+    22.0
+   ],
+   [
+    "custom walk in closets",
+    "2026-11-26",
+    22.0,
+    36.0
+   ],
+   [
+    "custom walk in closets",
+    "2026-12-10",
+    2.0,
+    28.0
+   ]
+  ],
+  "page_one_exit": [
+   [
+    "closet design companies",
+    "2026-11-12",
+    4.0,
+    18.0,
+    18.0
+   ],
+   [
+    "custom walk in closets",
+    "2026-11-26",
+    2.0,
+    22.0,
+    36.0
+   ]
+  ],
+  "group_drop": []
+ },
+ "group": {
+  "keywords_used": [
+   "custom closet systems",
+   "custom garage cabinets",
+   "garage cabinets",
+   "closet installation",
+   "walk in closet design",
+   "closet company",
+   "closet designers",
+   "custom walk in closets",
+   "pantry closet organizer"
+  ],
+  "weekly": [
+   {
+    "week": "2026-10-29",
+    "pairs": 3,
+    "avg_change": 1.0
+   },
+   {
+    "week": "2026-11-05",
+    "pairs": 1,
+    "avg_change": -2.0
+   },
+   {
+    "week": "2026-11-12",
+    "pairs": 1,
+    "avg_change": -5.0
+   },
+   {
+    "week": "2026-11-19",
+    "pairs": 3,
+    "avg_change": 5.67
+   },
+   {
+    "week": "2026-11-26",
+    "pairs": 2,
+    "avg_change": 6.0
+   },
+   {
+    "week": "2026-12-03",
+    "pairs": 1,
+    "avg_change": -34.0
+   },
+   {
+    "week": "2026-12-10",
+    "pairs": 1,
+    "avg_change": 26.0
+   }
+  ],
+  "weeks_with_3plus_pairs": 2,
+  "mean_abs": 3.33,
+  "p90_abs": 5.67
+ },
+ "keyword_p90_weekly_move": {
+  "closet design companies": 14.0,
+  "closet installation": 5.0,
+  "closet company": 0.0,
+  "custom closet companies": 14.0,
+  "custom closet organizers": 2.0,
+  "pantry closet organizer": 3.0,
+  "custom made closets": 0.0,
+  "customized closets": null,
+  "custom built closets": null,
+  "custom walk in closets": 34.0,
+  "closet designers": null,
+  "custom closet systems": 5.0,
+  "closet design consultation": null,
+  "walk in closet design": null,
+  "custom garage cabinets": null,
+  "custom closet design and installation": null,
+  "garage cabinets": null,
+  "custom closet system": null
+ }
+}

@@ -1,20 +1,9 @@
 {
-  "outliers_left_out": [
-    [
-      "custom walk in closets",
-      "2026-12-03",
-      "2"
-    ],
-    [
-      "custom walk in closets",
-      "2026-12-10",
-      "28"
-    ]
-  ],
+  "outliers_left_out": [],
   "overall": {
-    "changes": 30,
-    "mean_abs_change": 6.1333,
-    "p90_abs_change": 14.0
+    "changes": 32,
+    "mean_abs_change": 7.625,
+    "p90_abs_change": 17.0
   },
   "per_key": {
     "closet design companies": {
@@ -63,9 +52,9 @@
       "p90_abs_change": 1.0
     },
     "custom walk in closets": {
-      "weeks": 3,
-      "mean_abs_change": 17.0,
-      "p90_abs_change": 20.0
+      "weeks": 5,
+      "mean_abs_change": 23.5,
+      "p90_abs_change": 34.0
     },
     "closet designers": {
       "weeks": 2,

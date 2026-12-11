@@ -1,15 +1,10 @@
 {
- "_status": "Every value is null until James approves it. 'proposed' is a Stop 2 proposal. 'evidence' is the measured noise behind it. Noise files are in memory/rankings/baseline/.",
+ "_status": "Every value is null until James approves it. 'proposed' is a Stop 2 proposal and 'evidence' is the measured noise and backtest behind it. Backtests: memory/rankings/baseline/*_backtest.json. Long-query share and Profound belong to AEO Watchmen and are not here.",
  "_updated": "2026-12-11",
- "money_keyword_drop": {
-  "value": null,
-  "proposed": "CBD: down 12 or more positions in one week for two weeks running, or out of the top 10 two weeks running. CW: same with 14. The handoff start of 3 positions is below normal noise.",
-  "evidence": "Ahrefs Rank Tracker, 8 weekly points 2026-10-17 to 12-05. CBD: 19 keywords, 114 week to week changes, mean 4.9 positions, 90th percentile 12. CW: 30 changes, mean 6.1, 90th percentile 14 (outlier 'custom walk in closets' 2026-12-03 and 12-10 left out). Replay of the handoff rule (down 3 or more, two weeks running): CBD fired 3 times in 85 windows, about once a week across 25 keywords. Keywords outside the top 100 are skipped, so exits are not counted. Files: cbd_rank_noise.json, cw_rank_noise.json."
- },
  "new_domain_top3": {
   "value": null,
   "proposed": "A domain not in the previous 4 weeks enters the top 3 for a money keyword",
-  "evidence": "Cannot measure yet. One SERP snapshot only (memory/rankings/baseline/serp_top10_2026-12-11.json). Needs 4 weekly SERP pulls to see how often the top 3 changes. Keep the proposal and review after week 4."
+  "evidence": "Cannot measure yet. One SERP snapshot only. Needs 4 weekly SERP pulls. Keep the proposal and review after week 4."
  },
  "location_page_clicks_drop": {
   "value": null,
@@ -21,16 +16,6 @@
   "proposed": "Do not alert on a page under 500 impressions a week. This is a placeholder: no per-page spread exists yet.",
   "evidence": "Only /locations measured: 6,764 to 8,861 impressions a week (mean change 889, 90th percentile 1,554). Other CBD pages in the earlier pull had under 700 impressions in two months. A real floor needs the per-page spread for the CW 117 pages, which needs Search Console back."
  },
- "long_query_share_drop": {
-  "value": null,
-  "proposed": "Share of impressions from queries of 7 or more words falls beyond normal noise, two weeks running",
-  "evidence": "Not measured. Ahrefs MCP cannot return the full query list, so the 7-plus word share cannot be computed exactly. Needs a Search Console query export for CBD dropped into memory/rankings/raw/, then scripts/long_query_share.py. CW is blocked."
- },
- "prompt_panel_mention_rate_drop": {
-  "value": null,
-  "proposed": "Visibility score falls by more than the 90th percentile weekly change, two weeks running: CBD 5.3 points, CW 1.4 points.",
-  "evidence": "Profound category 'Custom closets', all models, all prompts in the category, weekly, 2026-10-04 to 11-29. This is the whole category, not the 10 fixed prompts. Both brands are owned assets in it, so CBD is tracked (earlier note said it was not). CBD 19.6% to 32.1%, mean weekly change 2.6 points. CW 5.2% to 9.4%, mean 0.6, 90th percentile 1.4. Trend is up for both. Files: profound_visibility_noise.json."
- },
  "index_or_canonical_change": {
   "value": null,
   "proposed": "Any money or location page leaves the index or changes canonical",
@@ -40,5 +25,25 @@
   "value": null,
   "proposed": "At most 2 investigations start on their own each week. The rest wait for James.",
   "evidence": "Set by the handoff. James to confirm."
+ },
+ "money_keyword_big_move": {
+  "value": null,
+  "proposed": "One week worse by 12 or more positions (CBD) or 14 or more (CW). Single-week 'big move' alert only.",
+  "evidence": "Ahrefs Rank Tracker, 8 weekly points 2026-10-17 to 12-05. CBD weekly change mean 4.9, 90th percentile 12 (114 changes). CW with all points kept: mean 7.6, 90th percentile 17 (32 changes), so 14 is below the CW 90th percentile. Backtest: CBD fired 8 times in 107 windows (about 1 a week across 19 keywords). CW fired 5 times in 19 windows, 3 of them 'custom walk in closets' (unstable keyword). Windows count only weeks with a number in both weeks."
+ },
+ "page_one_exit": {
+  "value": null,
+  "proposed": "A money keyword in the top 10 falls below 10 (or out of the tracked range) and stays there 2 weeks running.",
+  "evidence": "Backtest: CBD fired 8 times in 49 windows (windows start from a top 10 week). Examples: custom closet systems (2 to 13 to 13), closet designer (2, 14, 28), pantry design. CW fired 2 times in 2 windows (closet design companies, custom walk in closets). Many CBD top 10 keywords are unstable week to week, so this rule fires about once every 1 to 2 weeks on today's data."
+ },
+ "smoothed_drop": {
+  "value": null,
+  "proposed": "The 2-week median is worse than the 8-week median by more than that keyword's own 90th percentile weekly move.",
+  "evidence": "Backtest: CBD fired 0 times in 40 windows. CW has too few numbers (0 windows with 6 or more numbers in 8 weeks). Own 90th percentile comes from the same 8 points, so it is in-sample and loose. Needs 12 or more weeks to test properly."
+ },
+ "group_drop": {
+  "value": null,
+  "proposed": "Average change in position of each brand's top 10 money keywords that rank in both weeks. Proposed CBD threshold: 3.5 positions worse (above the 90th percentile of 3.0). CW: not set.",
+  "evidence": "CBD: 7 weekly changes, mean 2.2 positions, 90th percentile 3.0 (7 to 8 keywords per week). The 3.0 rule fired in 1 of 7 weeks (2026-10-24, +3.1); at 3.5 it fired 0 of 7. CW: only 1 to 3 top 10 keywords rank in both weeks, so the group measure cannot be computed. Rerun when CW Search Console is back and the keyword set is rebuilt. Top 10 keyword lists: memory/rankings/baseline/cbd_top10.txt, cw_top10.txt (CBD list has 9 tracked terms because the near me term is not in the national project)."
  }
 }
