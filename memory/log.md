@@ -25,3 +25,13 @@ Dated entries. Append only. Never edit or delete an entry.
 ## 2026-12-11 (BigQuery)
 
 - Found project closet-world-marketing-data via Timur's data map in Drive. Confirmed read access and date ranges for GA4 and Search Console exports. No baseline numbers pulled yet. Details in research/connector_check.md.
+
+## 2026-12-11 (Phase 1 rebuilt from BigQuery)
+
+- James made BigQuery the Search Console source. CLAUDE.md updated, GA4 from the same project.
+- Baseline rebuilt from BigQuery for both brands. Old Ahrefs baseline kept in research/notes/. About 5 GB scanned in total, read-only.
+- Found that tracking-tool prompts, including our Profound panel, appear in Search Console with 0 clicks. Query length now measured by clicks.
+- Watchlist prompts B replaced with 10 real clicked long queries. 4 more prompt additions proposed (12 total).
+- Brief, evidence, open questions and proposed thresholds rewritten. Query-shape and Trickster agents and the weekly run moved to BigQuery. Query-shape now also reports organic AI sessions from GA4.
+- Critic reviewed the rebuild: 16 fixes, all applied (research/notes/critic.md).
+- Brief doc refreshed. Phase 1 complete, waiting on James.
