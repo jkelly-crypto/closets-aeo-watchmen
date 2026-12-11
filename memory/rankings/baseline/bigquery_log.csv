@@ -16,3 +16,8 @@ date,purpose,tables,partition_filter,bytes_billed
 2026-12-11,CBD weekly impressions from queries over 30 words,api_exports.gsc_cbd_data_export,date >= 2026-10-25,49283072
 2026-12-11,CW money keyword candidates by clicks since 2026-04-08,api_exports.gsc_data_export,date between 2026-04-08 and 2026-12-09,81788928
 2026-12-11,tier 1 product keyword exact-match stats (CW and CBD),api_exports.gsc_data_export and gsc_cbd_data_export,date CW 2026-04-08 to 2026-12-09 and CBD 2026-03-01 to 2026-12-09,240123904
+2026-12-11,"weekly pull 2026-11-29: cw/cbd location pages weekly (10 wk), daily totals, cbd franchise hosts",gsc_data_export; gsc_cbd_data_export; gsc_daily_totals; gsc_cbd_domain_data_export,date BETWEEN 2026-09-27 AND 2026-12-05,214958080
+2026-12-11,"weekly pull 2026-11-29: cw location+money pages, page-level 2wk vs 8wk, near pooled",gsc_data_export,date BETWEEN 2026-09-27 AND 2026-12-05,45088768
+2026-12-11,cbd sleuth: daily totals weekly 2025-07 to 2026-12,gsc_daily_totals,date BETWEEN 2025-07-01 AND 2026-12-05,10485760
+2026-12-11,"cbd sleuth: www vs franchise clicks by month, domain export",gsc_cbd_domain_data_export,date BETWEEN 2025-06-21 AND 2026-12-05,788529152
+2026-12-11,"cbd sleuth: short vs long query position, weekly 2026-10-18 to 12-05",gsc_cbd_data_export,date BETWEEN 2026-10-18 AND 2026-12-05,51380224

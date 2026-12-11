@@ -1,0 +1,26 @@
+{
+  "week": "2026-11-29",
+  "run_date": "2026-12-11",
+  "note": "First technical run. No first full crawl snapshot yet, so nothing to compare and no rule can fire. Money page and location page checks (index, canonical, status code, speed) were not read: no finished full Ahrefs crawl exists, and the Semrush cap was used on audit dates only.",
+  "CW": [
+    {"signal": "ahrefs_crawl_status_project_9886515", "value": "In_progress", "previous": null, "change": null, "source": "Ahrefs site-audit-projects, project 9886515, latest crawl, read 2026-12-11. Counts shown on the in-progress crawl (total 1444, errors 371, warnings 1141, notices 857, health 74) are partial and not used.", "threshold_crossed": null},
+    {"signal": "ahrefs_first_full_snapshot_date", "value": null, "previous": null, "change": null, "source": "Crawl still In_progress on 2026-12-11. A query with date=2026-12-05 returned status Completed but echoed the requested timestamp as its date, so it is not proof of a finished crawl and was not used.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_not_indexable", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl. first snapshot not read.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_canonical_changed_or_elsewhere", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_non_200", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_slow", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl.", "threshold_crossed": null},
+    {"signal": "semrush_last_audit_date_project_30442265", "value": "2026-07-15", "previous": null, "change": null, "source": "Semrush site_audit snapshots, project 30442265, one snapshot listed, finish_date 1784156358235 converted by script. This audit is about 5 months old.", "threshold_crossed": null},
+    {"signal": "semrush_last_audit_date_project_26834172", "value": "2026-12-06", "previous": null, "change": null, "source": "Semrush site_audit snapshots, project 26834172, 63 snapshots listed, newest finish_date 1796522936082 converted by script. Page level issues not read (cap).", "threshold_crossed": null},
+    {"signal": "index_or_canonical_change", "value": null, "previous": null, "change": null, "source": "Rule starts after the first full crawl snapshot. first snapshot not yet available.", "threshold_crossed": null}
+  ],
+  "CBD": [
+    {"signal": "ahrefs_crawl_status_project_8553153", "value": "In_progress", "previous": null, "change": null, "source": "Ahrefs site-audit-projects, project 8553153, latest crawl, read 2026-12-11. Counts shown on the in-progress crawl (total 1001, errors 307, warnings 990, notices 786, health 69) are partial and not used.", "threshold_crossed": null},
+    {"signal": "ahrefs_first_full_snapshot_date", "value": null, "previous": null, "change": null, "source": "Crawl still In_progress on 2026-12-11. A query with date=2026-12-05 returned status Completed but echoed the requested timestamp as its date, so it is not proof of a finished crawl and was not used.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_not_indexable", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_canonical_changed_or_elsewhere", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_non_200", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl.", "threshold_crossed": null},
+    {"signal": "money_and_location_pages_slow", "value": null, "previous": null, "change": null, "source": "No finished full Ahrefs crawl.", "threshold_crossed": null},
+    {"signal": "semrush_last_audit_date_project_5393247278207249", "value": "2026-12-09", "previous": null, "change": null, "source": "Semrush site_audit snapshots, project 5393247278207249, 276 snapshots listed, newest finish_date 1796787266145 converted by script. Page level issues not read (cap).", "threshold_crossed": null},
+    {"signal": "index_or_canonical_change", "value": null, "previous": null, "change": null, "source": "Rule starts after the first full crawl snapshot. first snapshot not yet available.", "threshold_crossed": null}
+  ]
+}

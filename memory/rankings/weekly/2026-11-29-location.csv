@@ -1,0 +1,11 @@
+brand,page,group,avg8_clicks,last2_clicks,change,above_floor,crossed
+CBD,https://www.closetsbydesign.com/locations,location,115.5,85.0,-0.2641,True,False
+CW,https://www.closetworld.com/locations/hayward,"location (pooled, under floor)",8.375,0.0,-1.0,False,
+CW,https://www.closetworld.com/locations/las-vegas,"location (pooled, under floor)",8.375,6.5,-0.2239,False,
+CW,https://www.closetworld.com/locations/vista,"location (pooled, under floor)",7.875,6.5,-0.1746,False,
+CW,https://www.closetworld.com/locations/whittier,"location (pooled, under floor)",9.375,8.0,-0.1467,False,
+CW,https://www.closetworld.com/products/garage-cabinets,money,2.375,3.0,0.2632,,False
+CW,https://www.closetworld.com/products/pantry,money,1.5,4.5,2.0,,False
+CW,https://www.closetworld.com/products/walk-in-closets,money,1.375,1.5,0.0909,,False
+CW,https://www.closetworld.com/rooms/closets,money,8.75,11.0,0.2571,,False
+CW,"near pages (pooled, 53 pages)",location,5.5,42.5,6.7273,False,

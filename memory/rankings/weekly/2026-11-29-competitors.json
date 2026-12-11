@@ -1,0 +1,170 @@
+{
+ "week": "2026-11-29",
+ "week_range": "2026-11-29 to 2026-12-05",
+ "window_used": "2026-11-28 to 2026-12-05",
+ "run_date": "2026-12-11",
+ "sentinel": "conspiracy-cross-rankings-competitors",
+ "pass": "light pass, first live run. Competitor pages and referring domains are a monthly pull in the approved plan.",
+ "assumptions": [
+  "Top 3 domains come from memory/rankings/baseline/serp_top10_2026-12-11.json (pulled 2026-12-11, after the week). The file only has rows labelled organic, so positions 1 to 3 can be missing. No SERP for the week itself was read.",
+  "CBD top 5 money keywords are the five named in the task. CW top 5 are ranks 1 to 5 of money_keywords.CW in config/rankings_watchlist.json (old provisional list, James has not confirmed the rebuilt list).",
+  "No threshold exists for competitor pages or referring domains, so threshold_crossed is null on every row."
+ ],
+ "brands": {
+  "CBD": {
+   "domains_in_top3": {
+    "modularclosets.com": ["custom closets (3)", "custom closet design (1)", "custom closet (2)"],
+    "ikea.com": ["custom closet systems (2)", "custom closet design (3)", "custom closet (3)", "walk in closet design (2)"]
+   },
+   "signals": [
+    {
+     "signal": "new_pages_modularclosets.com",
+     "money_keyword": "custom closets; custom closet design; custom closet",
+     "value": 3,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-top-pages, us, 2026-12-05 vs 2026-11-28, status left, top 5 rows by traffic_diff. Value is the count in the 5 rows read, not the full count. New pages: /products/closet-island?variant=41422527332534 (70 visits, top keyword closet island), /products/closet-island?variant=41422526972086 (0, shoe island closet), multifamily.modularclosets.com/ (0, modular closets lakewood nj). None has a money keyword as its top keyword.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "lost_pages_modularclosets.com",
+     "money_keyword": "custom closets; custom closet design; custom closet",
+     "value": 2,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-top-pages, status right, same call, count in the 5 rows read only. Lost: /products/1-drawer-base-shelf-tower (0 visits before), /products/vista-short-tower (1 visit before). Neither is a money keyword page.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "ranking_page_traffic_change_modularclosets.com",
+     "money_keyword": "custom closets; custom closet design; custom closet",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "Not read. The call was filtered to new and lost pages and the cap did not allow a second pull for the ranking page (homepage). Left blank on purpose.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "referring_domains_gained_lost_modularclosets.com",
+     "money_keyword": "custom closets; custom closet design; custom closet",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-refdomains-history, weekly, 2026-11-28 to 2026-12-05, returned one point only: 2,092 on 2026-11-30. One point gives no change. Gained and lost not computable. The per-domain list with history costs more than the cap allowed for a useful read.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "new_pages_ikea.com",
+     "money_keyword": "custom closet systems; custom closet design; custom closet; walk in closet design",
+     "value": 5,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-top-pages, us, 2026-12-05 vs 2026-11-28, status left, top 5 rows by traffic_diff, count in the 5 rows read only. Top new page: /us/en/cat/desks-computer-desks-20649/f/wood-desks (1,894 visits, wood desk). Others are store events, a jobs page and /cat/ivar-system-11703/?page=3 (201, ikea ivar). None is a money keyword page.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "lost_pages_ikea.com",
+     "money_keyword": "custom closet systems; custom closet design; custom closet; walk in closet design",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "The 5 rows read were all new pages, so lost pages were not returned. The call was capped at 5 rows. Not read.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "ranking_page_traffic_change_ikea.com",
+     "money_keyword": "custom closet systems; custom closet design; custom closet; walk in closet design",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "Not read. Cap. Ranking page is the ikea.com homepage or a category page, and the pull was limited to new and lost pages.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "referring_domains_gained_lost_ikea.com",
+     "money_keyword": "custom closet systems; custom closet design; custom closet; walk in closet design",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-refdomains-history, weekly, returned one point only: 141,901 on 2026-11-30. No change computable.",
+     "threshold_crossed": null
+    }
+   ]
+  },
+  "CW": {
+   "domains_in_top3": {
+    "modularclosets.com": ["custom closets (3)"],
+    "ikea.com": ["custom closet systems (2)"],
+    "garagecabinets.com": ["custom garage cabinets (1)"],
+    "garageliving.com": ["custom garage cabinets (2)"],
+    "gladiatorgarageworks.com": ["garage cabinets (3)"]
+   },
+   "no_top3_domain": ["closet installation (best organic row in file is homedepot.com at 4)"],
+   "signals": [
+    {
+     "signal": "new_and_lost_pages_modularclosets.com_and_ikea.com",
+     "money_keyword": "custom closets; custom closet systems",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "Same data as the CBD block above (domain level, not brand level). See CBD signals for modularclosets.com and ikea.com. Not repeated to avoid double counting.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "new_pages_garagecabinets.com",
+     "money_keyword": "custom garage cabinets",
+     "value": 5,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-top-pages, us, 2026-12-05 vs 2026-11-28, status left, top 5 rows, count in the 5 rows read only. All 5 are blog or accessory pages with 0 to 3 visits (for example /garage-gym-on-a-budget/, 3 visits, building a garage gym). None is a money keyword page.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "new_pages_garageliving.com",
+     "money_keyword": "custom garage cabinets",
+     "value": 5,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-top-pages, same window, status left, top 5 rows. Includes /f/luxury-garage-ideas/miami (13 visits, luxury custom garage), /f/products/specialty-storage-racks/tampa (10, garage cabinets tampa) and two franchise blog posts. Location style pages are being added. Top keywords are not the money keyword.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "new_pages_gladiatorgarageworks.com",
+     "money_keyword": "garage cabinets",
+     "value": 5,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-top-pages, same window, status left, top 5 rows. Includes /collections/modular-cabinets (3 visits, modular shop cabinets). Others are product and blog pages with 3 to 9 visits.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "lost_pages_garagecabinets.com_garageliving.com_gladiatorgarageworks.com",
+     "money_keyword": "custom garage cabinets; garage cabinets",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "The 5 rows read for each domain were all new pages, so lost pages were not returned. Not read.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "ranking_page_traffic_change_all_CW_domains",
+     "money_keyword": "custom closets; custom closet systems; custom garage cabinets; garage cabinets",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "Not read. Cap.",
+     "threshold_crossed": null
+    },
+    {
+     "signal": "referring_domains_gained_lost_CW_domains",
+     "money_keyword": "custom garage cabinets; garage cabinets",
+     "value": null,
+     "previous": null,
+     "change": null,
+     "source": "Ahrefs site-explorer-refdomains-history, weekly, one point only per domain on 2026-11-30: garagecabinets.com 1,397, garageliving.com 2,595, gladiatorgarageworks.com 1,928. No change computable.",
+     "threshold_crossed": null
+    }
+   ]
+  }
+ }
+}

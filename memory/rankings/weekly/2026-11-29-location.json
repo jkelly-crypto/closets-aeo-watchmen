@@ -1,0 +1,92 @@
+[
+ {
+  "signal": "CBD /locations clicks, 2-week vs 8-week average",
+  "value": 85.0,
+  "previous": 115.5,
+  "change": -0.2641,
+  "source": "BigQuery api_exports.gsc_cbd_data_export, partition date 2026-09-27 to 2026-12-05",
+  "threshold_crossed": false,
+  "route": "needs_james",
+  "note": "Position 4.99 in the week vs 3.71 the week before. Impressions leave out queries over 30 words."
+ },
+ {
+  "signal": "CW money page clicks: /products/garage-cabinets",
+  "value": 3.0,
+  "previous": 2.375,
+  "change": 0.2632,
+  "source": "BigQuery api_exports.gsc_data_export",
+  "threshold_crossed": false,
+  "route": "needs_james",
+  "note": "Under 12 clicks a week. A 35% move is 1 to 3 clicks."
+ },
+ {
+  "signal": "CW money page clicks: /products/pantry",
+  "value": 4.5,
+  "previous": 1.5,
+  "change": 2.0,
+  "source": "BigQuery api_exports.gsc_data_export",
+  "threshold_crossed": false,
+  "route": "needs_james",
+  "note": "Under 12 clicks a week. A 35% move is 1 to 3 clicks."
+ },
+ {
+  "signal": "CW money page clicks: /products/walk-in-closets",
+  "value": 1.5,
+  "previous": 1.375,
+  "change": 0.0909,
+  "source": "BigQuery api_exports.gsc_data_export",
+  "threshold_crossed": false,
+  "route": "needs_james",
+  "note": "Under 12 clicks a week. A 35% move is 1 to 3 clicks."
+ },
+ {
+  "signal": "CW money page clicks: /rooms/closets",
+  "value": 11.0,
+  "previous": 8.75,
+  "change": 0.2571,
+  "source": "BigQuery api_exports.gsc_data_export",
+  "threshold_crossed": false,
+  "route": "needs_james",
+  "note": "Under 12 clicks a week. A 35% move is 1 to 3 clicks."
+ },
+ {
+  "signal": "CW location pages pooled (4 showrooms + near pages), 2-week vs 8-week clicks",
+  "value": 63.5,
+  "previous": 39.5,
+  "change": 0.6076,
+  "source": "BigQuery api_exports.gsc_data_export",
+  "threshold_crossed": false,
+  "route": "needs_james",
+  "note": "Distorted. Near pages only have rows from 2026-11-01 (53 pages, 2 to 5 weeks each), so their 8-week average is low and the pool grows as pages appear."
+ },
+ {
+  "signal": "CW 4 showroom pages only, 2-week vs 8-week clicks (watch item, not a rule)",
+  "value": 21.0,
+  "previous": 34.0,
+  "change": -0.3824,
+  "source": "BigQuery api_exports.gsc_data_export",
+  "threshold_crossed": null,
+  "route": "digest_only",
+  "note": "Hayward has no impressions in the last 2 weeks (last rows week of 2026-11-15). Las Vegas position 29.3 in the week vs 12.2 on 2026-11-01."
+ },
+ {
+  "signal": "CBD total clicks (all pages), 2-week vs 8-week average",
+  "value": 2267.0,
+  "previous": 2068.0,
+  "change": 0.0962,
+  "source": "BigQuery api_exports.gsc_daily_totals",
+  "threshold_crossed": null,
+  "route": "digest_only",
+  "note": "Context only. No rule covers site totals. CBD totals step up in the week of 2026-10-18 and sit near the end of the known BigQuery gap (Sep to Oct 20). Cause not known."
+ },
+ {
+  "signal": "CW total clicks (all pages), 2-week vs 8-week average",
+  "value": 633.0,
+  "previous": 843.8,
+  "change": -0.2498,
+  "source": "BigQuery api_exports.gsc_daily_totals",
+  "threshold_crossed": null,
+  "route": "digest_only",
+  "note": "Context only. No rule covers site totals."
+ }
+]

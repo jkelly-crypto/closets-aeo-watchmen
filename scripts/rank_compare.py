@@ -4,7 +4,8 @@
 Input CSV columns: keyword, position   (blank position means not ranking)
 Usage: rank_compare.py this_week.csv last_week.csv [--thresholds config/rankings_thresholds.json]
 A drop is position_this - position_last (bigger number = worse).
-If money_keyword_drop.value is null the script reports changes and sets crossed to null.
+The threshold is money_keyword_big_move.value[BRAND] (CBD 12, CW 14), approved 2026-12-11.
+Pass --brand CBD or CW. Without it, or if the value is null, crossed is null.
 """
 import argparse, csv, json, sys
 
@@ -20,11 +21,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("this_week"); ap.add_argument("last_week")
     ap.add_argument("--thresholds", default="config/rankings_thresholds.json")
+    ap.add_argument("--brand", choices=["CBD", "CW"])
     a = ap.parse_args()
     now, prev = load(a.this_week), load(a.last_week)
     try:
-        thr = json.load(open(a.thresholds))["money_keyword_drop"]["value"]
-    except (OSError, KeyError):
+        thr = json.load(open(a.thresholds))["money_keyword_big_move"]["value"][a.brand]
+    except (OSError, KeyError, TypeError):
         thr = None
     rows = []
     for k in sorted(set(now) | set(prev)):

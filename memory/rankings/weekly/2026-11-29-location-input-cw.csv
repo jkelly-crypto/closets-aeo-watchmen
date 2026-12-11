@@ -1,0 +1,10 @@
+kind,key,group,weeks_with_data,first_wk,avg8,last2,wk_clk,wk_imp
+page,https://www.closetworld.com/locations/hayward,location,8,2026-09-27,8.375,0.0,0,0
+page,https://www.closetworld.com/locations/las-vegas,location,10,2026-09-27,8.375,6.5,7,1189
+page,https://www.closetworld.com/locations/vista,location,10,2026-09-27,7.875,6.5,5,345
+page,https://www.closetworld.com/locations/whittier,location,10,2026-09-27,9.375,8.0,9,2837
+page,https://www.closetworld.com/products/garage-cabinets,money,10,2026-09-27,2.375,3.0,0,1809
+page,https://www.closetworld.com/products/pantry,money,10,2026-09-27,1.5,4.5,2,4517
+page,https://www.closetworld.com/products/walk-in-closets,money,10,2026-09-27,1.375,1.5,0,7706
+page,https://www.closetworld.com/rooms/closets,money,10,2026-09-27,8.75,11.0,11,4205
+near_summary,near pages,location,53,,5.5,42.5,46,6980

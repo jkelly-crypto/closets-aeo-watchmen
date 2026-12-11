@@ -1,49 +1,134 @@
 {
- "_status": "Every value is null until James approves it. 'proposed' is a Stop 2 proposal and 'evidence' is the measured noise and backtest behind it. Backtests: memory/rankings/baseline/*_backtest.json. Long-query share and Profound belong to AEO Watchmen and are not here.",
+ "_status": "Approved by James on 2026-12-11 (Stop 2). Values below are set. 'route' says who sees a crossing: needs_james goes in 'Needs you' in the digest, digest_only goes in the tables only. Long-query share and Profound belong to AEO Watchmen and are not here. Backtests: memory/rankings/baseline/*_backtest.json.",
  "_updated": "2026-12-11",
- "new_domain_top3": {
-  "value": null,
-  "proposed": "A domain not in the previous 4 weeks enters the top 3 for a money keyword",
-  "evidence": "Cannot measure yet. One SERP snapshot only. Needs 4 weekly SERP pulls. Keep the proposal and review after week 4."
- },
- "location_page_clicks_drop": {
-  "value": null,
-  "proposed": "Clicks down more than 35% against the page's own 8-week average, two weeks running, and only above the impressions floor. Based on one page. Review when /our-locations/ and CW data exist.",
-  "evidence": "CBD /locations only (the one page in scope). Weekly clicks 81 to 134, mean week to week change 14.9, 90th percentile 28 (about 12% and 23% of a typical week of 120). Only 9 weeks measured, so the 8-week average has one usable test. Week of 2026-11-22 was 34% under the prior 7 week average and the next week recovered, so 25% fires on normal noise. No CW data. CBD per-page weekly series for /schedulerequests pages not built (out of scope)."
- },
- "location_page_impressions_floor": {
-  "value": null,
-  "proposed": "Do not alert on a page under 500 impressions a week. This is a placeholder: no per-page spread exists yet.",
-  "evidence": "Only /locations measured: 6,764 to 8,861 impressions a week (mean change 889, 90th percentile 1,554). Other CBD pages in the earlier pull had under 700 impressions in two months. A real floor needs the per-page spread for the CW 117 pages, which needs Search Console back."
- },
- "index_or_canonical_change": {
-  "value": null,
-  "proposed": "Any money or location page leaves the index or changes canonical",
-  "evidence": "Not measured. Both Ahrefs crawls were In_progress on 2026-12-11. No first snapshot. Semrush Site Audit not read."
- },
- "sleuth_auto_start_limit": {
-  "value": null,
-  "proposed": "At most 2 investigations start on their own each week. The rest wait for James.",
-  "evidence": "Set by the handoff. James to confirm."
+ "_defs": {
+  "week": "Sunday to Saturday. Named by its Sunday.",
+  "cbd_top5_money_keywords": [
+   "custom closets",
+   "custom closet systems",
+   "custom closet design",
+   "custom closet",
+   "walk in closet design"
+  ],
+  "cbd_top5_source": "Ranks 1 to 5 of money_keywords.CBD in config/rankings_watchlist.json. Assumption: James said 'top 5 money keywords' without a list. Confirm or replace.",
+  "two_week_clicks": "Mean weekly clicks of the last 2 complete weeks, compared with the mean weekly clicks of the 8 complete weeks before those 2. Assumption: the 8 weeks do not include the 2.",
+  "tier1": "The 20 product keywords in money_keywords_tier1, both brands."
  },
  "money_keyword_big_move": {
-  "value": null,
-  "proposed": "One week worse by 12 or more positions (CBD) or 14 or more (CW). Single-week 'big move' alert only.",
+  "value": {
+   "CBD": 12,
+   "CW": 14,
+   "unit": "positions worse in one week"
+  },
+  "route": {
+   "CBD": "needs_james only for the CBD top 5 money keywords, digest_only for other CBD keywords",
+   "CW": "digest_only"
+  },
+  "starts_after": "now",
   "evidence": "Ahrefs Rank Tracker, 8 weekly points 2026-10-17 to 12-05. CBD weekly change mean 4.9, 90th percentile 12 (114 changes). CW with all points kept: mean 7.6, 90th percentile 17 (32 changes), so 14 is below the CW 90th percentile. Backtest: CBD fired 8 times in 107 windows (about 1 a week across 19 keywords). CW fired 5 times in 19 windows, 3 of them 'custom walk in closets' (unstable keyword). Windows count only weeks with a number in both weeks."
  },
  "page_one_exit": {
-  "value": null,
-  "proposed": "A money keyword in the top 10 falls below 10 (or out of the tracked range) and stays there 2 weeks running.",
+  "value": {
+   "rule": "A money keyword in the top 10 falls below 10 and stays below 10 for 2 weeks running"
+  },
+  "route": {
+   "CBD": "needs_james for the CBD top 5, or when CBD has 2 or more exits in one week. Otherwise digest_only",
+   "CW": "digest_only"
+  },
+  "starts_after": "now",
   "evidence": "Backtest: CBD fired 8 times in 49 windows (windows start from a top 10 week). Examples: custom closet systems (2 to 13 to 13), closet designer (2, 14, 28), pantry design. CW fired 2 times in 2 windows (closet design companies, custom walk in closets). Many CBD top 10 keywords are unstable week to week, so this rule fires about once every 1 to 2 weeks on today's data."
  },
  "smoothed_drop": {
-  "value": null,
-  "proposed": "The 2-week median is worse than the 8-week median by more than that keyword's own 90th percentile weekly move.",
+  "value": {
+   "rule": "The 2-week median is worse than the 8-week median by more than that keyword's own 90th percentile weekly move"
+  },
+  "route": {
+   "CBD": "digest_only",
+   "CW": "digest_only"
+  },
+  "starts_after": "12 weeks of data for the keyword",
   "evidence": "Backtest: CBD fired 0 times in 40 windows. CW has too few numbers (0 windows with 6 or more numbers in 8 weeks). Own 90th percentile comes from the same 8 points, so it is in-sample and loose. Needs 12 or more weeks to test properly."
  },
  "group_drop": {
-  "value": null,
-  "proposed": "Average change in position of each brand's top 10 money keywords that rank in both weeks. Proposed CBD threshold: 3.5 positions worse (above the 90th percentile of 3.0). CW: not set.",
+  "value": {
+   "CBD": 3.5,
+   "CW": null,
+   "unit": "average positions worse across the brand's top 10 money keywords that rank in both weeks"
+  },
+  "route": {
+   "CBD": "needs_james",
+   "CW": "not computed"
+  },
+  "starts_after": "CBD now. CW only when enough CW keywords rank in both weeks. James has not set what counts as enough, so CW stays blank.",
   "evidence": "CBD: 7 weekly changes, mean 2.2 positions, 90th percentile 3.0 (7 to 8 keywords per week). The 3.0 rule fired in 1 of 7 weeks (2026-10-24, +3.1); at 3.5 it fired 0 of 7. CW: only 1 to 3 top 10 keywords rank in both weeks, so the group measure cannot be computed. Rerun when CW Search Console is back and the keyword set is rebuilt. Top 10 keyword lists: memory/rankings/baseline/cbd_top10.txt, cw_top10.txt (CBD list has 9 tracked terms because the near me term is not in the national project)."
+ },
+ "new_domain_top3": {
+  "value": {
+   "rule": "A domain that was not in the top 3 in any of the previous 4 weekly SERP pulls enters the top 3 for a tier 1 keyword"
+  },
+  "route": {
+   "CBD": "digest_only",
+   "CW": "digest_only"
+  },
+  "starts_after": "4 weekly SERP pulls exist",
+  "evidence": "Cannot measure yet. One SERP snapshot only. Needs 4 weekly SERP pulls. Keep the proposal and review after week 4."
+ },
+ "cw_money_page_clicks_drop": {
+  "value": {
+   "CW": 0.35,
+   "rule": "2-week clicks 35% or more below the 8-week average, for CW money pages"
+  },
+  "route": {
+   "CW": "needs_james"
+  },
+  "starts_after": "8 weeks of CW BigQuery data for the page. CW BigQuery starts 2026-04-08, so it can run now.",
+  "evidence": "Stop 2b report, reports/setup/2026-12-11-stop2b.md. Recommended at 35% because 25% fires on normal noise."
+ },
+ "location_page_clicks_drop": {
+  "value": {
+   "CBD": 0.35,
+   "CW": 0.35,
+   "rule": "2-week clicks 35% or more below the page's 8-week average"
+  },
+  "route": {
+   "CBD": "needs_james",
+   "CW": "needs_james"
+  },
+  "starts_after": "8 weeks of data for the page. CW near pages have about 4 weeks, so they are blank until 2026-12-31.",
+  "evidence": "CBD /locations only (the one page in scope). Weekly clicks 81 to 134, mean week to week change 14.9, 90th percentile 28 (about 12% and 23% of a typical week of 120). Only 9 weeks measured, so the 8-week average has one usable test. Week of 2026-11-22 was 34% under the prior 7 week average and the next week recovered, so 25% fires on normal noise. No CW data. CBD per-page weekly series for /schedulerequests pages not built (out of scope)."
+ },
+ "location_page_impressions_floor": {
+  "value": {
+   "rule": "The clicks rule above applies to a page on its own only if it averages 20 or more clicks a week over the 8 weeks. Pages under 20 are pooled per brand. The same 35% rule is applied to the pooled total.",
+   "floor_clicks_per_week": 20,
+   "pooled_drop": 0.35
+  },
+  "route": {
+   "CBD": "needs_james",
+   "CW": "needs_james"
+  },
+  "note": "This replaces the earlier 500 impressions placeholder. The key name is kept so scripts do not break. The floor is now in clicks.",
+  "evidence": "Only /locations measured: 6,764 to 8,861 impressions a week (mean change 889, 90th percentile 1,554). Other CBD pages in the earlier pull had under 700 impressions in two months. A real floor needs the per-page spread for the CW 117 pages, which needs Search Console back."
+ },
+ "index_or_canonical_change": {
+  "value": {
+   "rule": "Any money or location page leaves the index or changes canonical"
+  },
+  "route": {
+   "CBD": "needs_james",
+   "CW": "needs_james"
+  },
+  "starts_after": "The first full crawl snapshot exists. Both Ahrefs crawls were In_progress on 2026-12-11.",
+  "evidence": "Not measured. Both Ahrefs crawls were In_progress on 2026-12-11. No first snapshot. Semrush Site Audit not read."
+ },
+ "sleuth_auto_start_limit": {
+  "value": {
+   "max_per_week": 2,
+   "only_from": "needs_james items"
+  },
+  "route": {
+   "all": "The rest wait for James and are listed in the digest as waiting for James"
+  },
+  "evidence": "Set by James 2026-12-11."
  }
 }

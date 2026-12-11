@@ -829,5 +829,14 @@
   ],
   "near_me_note": "Near-me terms belong in Semrush local markets, not the national Ahrefs projects.",
   "pending": "Group drop rule and weekly Semrush top 10 were backtested on the old lists. Rerun when tier 1 has history. Thresholds stay null."
+ },
+ "budget_caps_2026-12-11": {
+  "set_by": "James, Stop 2 answers",
+  "per_weekly_run": {
+   "semrush_units": 2500,
+   "ahrefs_units": 4000
+  },
+  "monthly_semrush_pull_units": "about 4,200, approved on top of the weekly cap",
+  "rule": "If a run would go over a cap, stop and ask. Log units per call in memory/rankings/units_log.csv. BigQuery bytes go in memory/rankings/baseline/bigquery_log.csv."
  }
 }

@@ -1,0 +1,1595 @@
+{
+ "meta": {
+  "week": "2026-11-29",
+  "week_range": "2026-11-29 to 2026-12-05",
+  "run_date": "2026-12-11",
+  "snapshot_label": "These are live SERPs. Ahrefs Rank Tracker update_date is 2026-12-09 for most keywords, 2026-12-10 for closet design and 2026-12-11 for wall beds. None is a 2026-12-05 SERP.",
+  "comparison": "One snapshot only. The earlier file memory/rankings/baseline/serp_top10_2026-12-11.json was pulled on 2026-12-11, so it is under one week apart. No previous values and no change are given.",
+  "baseline_note": "The watchlist lists ai_overview for custom closets in the 2026-12-11 serp-overview pull. The 2026-12-09 Rank Tracker pull shows no AI Overview row. Different tool and date, so this is not read as a change.",
+  "shared_serps": "Keywords tracked in both projects (custom closets, custom closet systems, walk in closet design, custom walk in closets, garage cabinets, closet, closet systems) were pulled once, from one project. The same SERP is shown under both brands. CW and CBD fields are kept in separate signals.",
+  "featured_snippet_note": "No row of type snippet was returned for any keyword, so featured_snippet is false for every pulled keyword.",
+  "device": "desktop for all keywords. No location setting was passed. Local pack results show other US cities, so local pack data is not a clean national view.",
+  "pull_number_for_new_domain_top3": "1 of 4",
+  "cw_note": "CW custom closets, custom closets las vegas and custom closets los angeles were added to Rank Tracker on 2026-12-11. The custom closets SERP has a 2026-12-09 snapshot. Money keyword rank 1 for CW and CBD uses it.",
+  "thresholds": "None set for SERP feature presence. Route copied only for new_domain_top3 (digest_only both brands)."
+ },
+ "signals": [
+  {
+   "signal": "serp_features:CBD:custom closets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": true,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 4,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 6,
+      "domain": "easyclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 1
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:custom closet systems",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": false,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 5,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 6,
+      "domain": "easyclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "closetsbydesign.com at 9 (/)",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 2
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:custom closet design",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": false,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 2,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 3,
+      "domain": "serenityclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 3
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:custom closet",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": true,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 2,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 3,
+      "domain": "easyclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 4
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:walk in closet design",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": true,
+    "shopping": true,
+    "images": false,
+    "ai_overview_cited_domains": [
+     "suzettegebhardt.com",
+     "californiaclosets.com",
+     "youtube.com",
+     "lazzoni.com",
+     "bungalow47.com",
+     "closetsbydesign.com",
+     "ikea.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 3,
+      "domain": "closetsbydesign.com"
+     },
+     {
+      "position": 4,
+      "domain": "pinterest.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview lists 1 Google Shopping product link with no merchant domain",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 5
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:custom walk in closet",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": true,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "ikea.com",
+     "californiaclosets.com",
+     "closetfactory.com",
+     "closetsbydesign.com",
+     "sawdustgirl.com",
+     "contempospace.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 3,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 5,
+      "domain": "closetsbydesign.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists Google Shopping product links with no merchant domain. closetworld.com/products/walk-in-closets is in the image block at 4",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 6
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:custom walk in closets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "ikea.com",
+     "closetsbydesign.com",
+     "californiaclosets.com",
+     "closetfactory.com",
+     "sawdustgirl.com",
+     "contempospace.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 3,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 5,
+      "domain": "californiaclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists Google Shopping product links with no merchant domain. closetsbydesign.com organic at 10",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 7
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:closet systems",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": true,
+    "shopping": true,
+    "images": false,
+    "ai_overview_cited_domains": [
+     "ikea.com",
+     "lowes.com",
+     "youtube.com",
+     "homedepot.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 4,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 7,
+      "domain": "bestar.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists 8 Google Shopping product links with no merchant domain",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 8
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:closet design",
+   "value": {
+    "snapshot_date": "2026-12-10",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": true,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "lowes.com",
+     "youtube.com",
+     "ikea.com",
+     "nytimes.com",
+     "containerstore.com",
+     "houzz.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 3,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 4,
+      "domain": "closetsbydesign.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists 2 Google Shopping product links with no merchant domain. Local pack at 10 shows closets by design Denver and Colorado Springs",
+    "brand": "CBD",
+    "tier": "top10_money",
+    "money_rank": 9
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:custom closets near me",
+   "value": {
+    "brand": "CBD",
+    "money_rank": 10,
+    "snapshot_date": null,
+    "ai_overview": null,
+    "featured_snippet": null,
+    "people_also_ask": null,
+    "local_pack": null,
+    "video": null,
+    "shopping": null,
+    "images": null,
+    "ai_overview_cited_domains": null,
+    "organic_top3": [
+     {
+      "position": 4,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 5,
+      "domain": "costco.com"
+     },
+     {
+      "position": 6,
+      "domain": "yelp.com"
+     }
+    ],
+    "organic_top3_note": "Positions 1 to 3 came back with no organic label (taken by SERP features), so the first three organic results are at 4, 5 and 6.",
+    "note": "Not tracked in the national Rank Tracker project (near me terms are kept out on purpose). Pulled with Ahrefs serp-overview type organic, top 10, live on 2026-12-11. The Ahrefs snapshot date was not requested, so it is not known."
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs serp-overview, country us, type organic, top 10, select position url type. 50 units. Pulled 2026-12-11.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "SERP features are blank: the call was filtered to organic rows only, and Rank Tracker does not track this keyword. Reading features would need a second paid call without the type filter."
+  },
+  {
+   "signal": "serp_features:CW:custom closets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": true,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 4,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 6,
+      "domain": "easyclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 1
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:custom closet systems",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": false,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 5,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 6,
+      "domain": "easyclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "closetsbydesign.com at 9 (/)",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 2
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:custom garage cabinets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "garagecabinets.com"
+     },
+     {
+      "position": 3,
+      "domain": "garageliving.com"
+     },
+     {
+      "position": 7,
+      "domain": "garagestoragecabinets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 3
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:garage cabinets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": false,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "homedepot.com",
+     "garageappeal.com",
+     "lowes.com",
+     "sevilleclassics.com",
+     "wayfair.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "newageproducts.com"
+     },
+     {
+      "position": 5,
+      "domain": "garageappeal.com"
+     },
+     {
+      "position": 8,
+      "domain": "sevilleclassics.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists 6 Google Shopping product links with no merchant domain",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 4
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:closet installation",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": true,
+    "shopping": false,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "homedepot.com",
+     "lowes.com",
+     "youtube.com",
+     "homebyames.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 6,
+      "domain": "costco.com"
+     },
+     {
+      "position": 7,
+      "domain": "lowes.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 5
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:walk in closet design",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": true,
+    "shopping": true,
+    "images": false,
+    "ai_overview_cited_domains": [
+     "suzettegebhardt.com",
+     "californiaclosets.com",
+     "youtube.com",
+     "lazzoni.com",
+     "bungalow47.com",
+     "closetsbydesign.com",
+     "ikea.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 3,
+      "domain": "closetsbydesign.com"
+     },
+     {
+      "position": 4,
+      "domain": "pinterest.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview lists 1 Google Shopping product link with no merchant domain",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 6
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:closet company",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": false,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "theclosetcompany.com"
+     },
+     {
+      "position": 4,
+      "domain": "californiaclosets.com"
+     },
+     {
+      "position": 5,
+      "domain": "stlouisclosetco.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "Local pack and organic results are location driven (St Louis, Portland, Green Bay area). Not a clean national SERP",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 7
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:closet designers",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": false,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 3,
+      "domain": "closetsbydesign.com"
+     },
+     {
+      "position": 4,
+      "domain": "californiaclosets.com"
+     },
+     {
+      "position": 5,
+      "domain": "containerstore.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "closetsbydesign.com is CBD, shown here as a competitor in a CW keyword SERP. Local pack lists CBD Denver",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 8
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:custom walk in closets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "ikea.com",
+     "closetsbydesign.com",
+     "californiaclosets.com",
+     "closetfactory.com",
+     "sawdustgirl.com",
+     "contempospace.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "modularclosets.com"
+     },
+     {
+      "position": 3,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 5,
+      "domain": "californiaclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists Google Shopping product links with no merchant domain. closetsbydesign.com organic at 10",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 9
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:pantry closet organizer",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 4,
+      "domain": "hardwareresources.com"
+     },
+     {
+      "position": 5,
+      "domain": "costco.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "closetworld.com/products/pantry is in the image block at 3",
+    "brand": "CW",
+    "tier": "top10_money",
+    "money_rank": 10
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:closet",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 5,
+      "domain": "bestar.com"
+     },
+     {
+      "position": 6,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 7,
+      "domain": "wikipedia.org"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CW:closet",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 5,
+      "domain": "bestar.com"
+     },
+     {
+      "position": 6,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 7,
+      "domain": "wikipedia.org"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CW",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 9886515, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:closet organizer",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "homedepot.com",
+     "ikea.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 4,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 6,
+      "domain": "modularclosets.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists many Google Shopping product links with no merchant domain",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:both:pantry cabinet",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:CBD:garage organization",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": false,
+    "images": false,
+    "ai_overview_cited_domains": [
+     "lowes.com",
+     "storeyourboard.com",
+     "homedepot.com",
+     "youtube.com",
+     "ikea.com",
+     "facebook.com",
+     "marthastewart.com",
+     "harborfreight.com",
+     "pinterest.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 3,
+      "domain": "lowes.com"
+     },
+     {
+      "position": 4,
+      "domain": "harborfreight.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:both:garage floor coating",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:both:wardrobe closet",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:both:garage storage",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:both:garage storage near me",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:CBD:mudroom",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": true,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "merriam-webster.com",
+     "youtube.com",
+     "houzz.com",
+     "wayfair.com",
+     "pinterest.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 5,
+      "domain": "themudroomcompany.com"
+     },
+     {
+      "position": 6,
+      "domain": "pinterest.com"
+     },
+     {
+      "position": 8,
+      "domain": "housebeautiful.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists 2 Google Shopping product links with no merchant domain",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:closet organization",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "homedepot.com",
+     "containerstore.com",
+     "ikea.com",
+     "thespruce.com",
+     "youtube.com",
+     "nytimes.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "homedepot.com"
+     },
+     {
+      "position": 6,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 8,
+      "domain": "lowes.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists 2 Google Shopping product links with no merchant domain",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:both:closet systems near me",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:both:garage storage systems",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:both:pantry shelving",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:CBD:walk in closets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": false,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": true,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [],
+    "ai_overview_cited_domains_note": "No AI Overview row in this snapshot.",
+    "organic_top3": [
+     {
+      "position": 1,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 5,
+      "domain": "californiaclosets.com"
+     },
+     {
+      "position": 6,
+      "domain": "houzz.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "closetsbydesign.com organic at 7 (/product/walk-in-closets). closetworld.com/products/walk-in-closets is in the image block at 4",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:garage cabinets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": false,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "homedepot.com",
+     "garageappeal.com",
+     "lowes.com",
+     "sevilleclassics.com",
+     "wayfair.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "newageproducts.com"
+     },
+     {
+      "position": 5,
+      "domain": "garageappeal.com"
+     },
+     {
+      "position": 8,
+      "domain": "sevilleclassics.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists 6 Google Shopping product links with no merchant domain",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:both:murphy beds",
+   "value": null,
+   "previous": null,
+   "change": null,
+   "source": "Not pulled. Keyword is tracked in neither Rank Tracker project, and Rank Tracker SERP overview is free only for tracked keywords.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "Blank. Tier 1 keyword is not tracked in Rank Tracker (CBD 8553153, CW 9886515). A paid serp-overview pull was outside this run's scope."
+  },
+  {
+   "signal": "serp_features:CBD:wall beds",
+   "value": {
+    "snapshot_date": "2026-12-11",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": true,
+    "video": false,
+    "shopping": true,
+    "images": false,
+    "ai_overview_cited_domains": [
+     "murphybeds.com",
+     "wallbedsbywilding.com",
+     "costco.com",
+     "forbes.com",
+     "youtube.com",
+     "bredabeds.com",
+     "murphybeddepot.com",
+     "wallbedscompany.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "murphybeds.com"
+     },
+     {
+      "position": 6,
+      "domain": "wallbedsbywilding.com"
+     },
+     {
+      "position": 9,
+      "domain": "bredabeds.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists 6 Google Shopping product links with no merchant domain. Keyword added to the CBD project on 2026-12-11, so this snapshot is the first",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "serp_features:CBD:reach in closets",
+   "value": {
+    "snapshot_date": "2026-12-09",
+    "ai_overview": true,
+    "featured_snippet": false,
+    "people_also_ask": true,
+    "local_pack": false,
+    "video": false,
+    "shopping": true,
+    "images": true,
+    "ai_overview_cited_domains": [
+     "californiaclosets.com",
+     "ikea.com",
+     "innovatehomeorg.com",
+     "houzz.com",
+     "reddit.com"
+    ],
+    "ai_overview_cited_domains_note": "Domains read from ai_overview_sitelink rows. Google Shopping viewer links carry no merchant domain, so those are not listed as domains.",
+    "organic_top3": [
+     {
+      "position": 2,
+      "domain": "ikea.com"
+     },
+     {
+      "position": 3,
+      "domain": "californiaclosets.com"
+     },
+     {
+      "position": 5,
+      "domain": "reddit.com"
+     }
+    ],
+    "organic_top3_note": "Three highest ranked organic labelled results in the top 10. Positions taken by SERP features are skipped.",
+    "note": "AI Overview also lists Google Shopping product links with no merchant domain. closetsbydesign.com/product/reach-in-closets is in the image block at 4",
+    "brand": "CBD",
+    "tier": "tier1",
+    "money_rank": null
+   },
+   "previous": null,
+   "change": null,
+   "source": "Ahrefs Rank Tracker SERP overview (free), project 8553153, US, desktop. Snapshot dated by Ahrefs update_date, not the report week.",
+   "threshold_crossed": null,
+   "route": null,
+   "reason": "One snapshot only. No feature threshold exists, so threshold_crossed is null."
+  },
+  {
+   "signal": "new_domain_top3:CBD",
+   "value": {
+    "pull_number": 1,
+    "pulls_needed": 4,
+    "stored_top3_by_keyword": {
+     "custom closets": [
+      "modularclosets.com",
+      "homedepot.com",
+      "easyclosets.com"
+     ],
+     "custom closet systems": [
+      "ikea.com",
+      "homedepot.com",
+      "easyclosets.com"
+     ],
+     "custom closet design": [
+      "modularclosets.com",
+      "ikea.com",
+      "serenityclosets.com"
+     ],
+     "custom closet": [
+      "modularclosets.com",
+      "ikea.com",
+      "easyclosets.com"
+     ],
+     "walk in closet design": [
+      "ikea.com",
+      "closetsbydesign.com",
+      "pinterest.com"
+     ],
+     "custom walk in closet": [
+      "modularclosets.com",
+      "ikea.com",
+      "closetsbydesign.com"
+     ],
+     "custom walk in closets": [
+      "modularclosets.com",
+      "ikea.com",
+      "californiaclosets.com"
+     ],
+     "closet systems": [
+      "modularclosets.com",
+      "ikea.com",
+      "bestar.com"
+     ],
+     "closet design": [
+      "modularclosets.com",
+      "ikea.com",
+      "closetsbydesign.com"
+     ],
+     "custom closets near me": [
+      "homedepot.com",
+      "costco.com",
+      "yelp.com"
+     ],
+     "closet": [
+      "bestar.com",
+      "ikea.com",
+      "wikipedia.org"
+     ],
+     "closet organizer": [
+      "homedepot.com",
+      "ikea.com",
+      "modularclosets.com"
+     ],
+     "garage organization": [
+      "homedepot.com",
+      "lowes.com",
+      "harborfreight.com"
+     ],
+     "mudroom": [
+      "themudroomcompany.com",
+      "pinterest.com",
+      "housebeautiful.com"
+     ],
+     "closet organization": [
+      "homedepot.com",
+      "ikea.com",
+      "lowes.com"
+     ],
+     "walk in closets": [
+      "ikea.com",
+      "californiaclosets.com",
+      "houzz.com"
+     ],
+     "garage cabinets": [
+      "newageproducts.com",
+      "garageappeal.com",
+      "sevilleclassics.com"
+     ],
+     "wall beds": [
+      "murphybeds.com",
+      "wallbedsbywilding.com",
+      "bredabeds.com"
+     ],
+     "reach in closets": [
+      "ikea.com",
+      "californiaclosets.com",
+      "reddit.com"
+     ]
+    },
+    "note": "Top 3 organic domains stored for the rule. Tier 1 and top 10 money keywords both included where a snapshot exists."
+   },
+   "previous": null,
+   "change": null,
+   "source": "Same Rank Tracker snapshots as above (custom closets near me from serp-overview).",
+   "threshold_crossed": null,
+   "route": "digest_only",
+   "reason": "Rule has not started. It needs 4 weekly SERP pulls and this is pull 1 of 4. Not marked crossed."
+  },
+  {
+   "signal": "new_domain_top3:CW",
+   "value": {
+    "pull_number": 1,
+    "pulls_needed": 4,
+    "stored_top3_by_keyword": {
+     "custom closets": [
+      "modularclosets.com",
+      "homedepot.com",
+      "easyclosets.com"
+     ],
+     "custom closet systems": [
+      "ikea.com",
+      "homedepot.com",
+      "easyclosets.com"
+     ],
+     "custom garage cabinets": [
+      "garagecabinets.com",
+      "garageliving.com",
+      "garagestoragecabinets.com"
+     ],
+     "garage cabinets": [
+      "newageproducts.com",
+      "garageappeal.com",
+      "sevilleclassics.com"
+     ],
+     "closet installation": [
+      "homedepot.com",
+      "costco.com",
+      "lowes.com"
+     ],
+     "walk in closet design": [
+      "ikea.com",
+      "closetsbydesign.com",
+      "pinterest.com"
+     ],
+     "closet company": [
+      "theclosetcompany.com",
+      "californiaclosets.com",
+      "stlouisclosetco.com"
+     ],
+     "closet designers": [
+      "closetsbydesign.com",
+      "californiaclosets.com",
+      "containerstore.com"
+     ],
+     "custom walk in closets": [
+      "modularclosets.com",
+      "ikea.com",
+      "californiaclosets.com"
+     ],
+     "pantry closet organizer": [
+      "homedepot.com",
+      "hardwareresources.com",
+      "costco.com"
+     ],
+     "closet": [
+      "bestar.com",
+      "ikea.com",
+      "wikipedia.org"
+     ]
+    },
+    "note": "Top 3 organic domains stored for the rule. Tier 1 and top 10 money keywords both included where a snapshot exists."
+   },
+   "previous": null,
+   "change": null,
+   "source": "Same Rank Tracker snapshots as above (custom closets near me from serp-overview).",
+   "threshold_crossed": null,
+   "route": "digest_only",
+   "reason": "Rule has not started. It needs 4 weekly SERP pulls and this is pull 1 of 4. Not marked crossed."
+  }
+ ]
+}

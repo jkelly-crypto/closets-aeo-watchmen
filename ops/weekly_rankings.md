@@ -1,6 +1,6 @@
 # Weekly rankings run
 
-Task 1. Written so a fresh session can follow it cold. Runs once a week after the Task 2 weekly run. Do not run it until James has approved Stop 2 (baseline and thresholds) and `memory/rankings/state.md` says Phase 2.
+Task 1. Written so a fresh session can follow it cold. Runs once a week after the Task 2 weekly run. James approved Stop 2 on 2026-12-11 and `memory/rankings/state.md` says Phase 2. Run it by hand until James asks for a schedule. Do not create a schedule on your own.
 
 ## Before you start
 
@@ -71,3 +71,14 @@ This block replaces any older plan above where they differ.
 
 - CBD branded filter: do not reuse AEO Watchmen's filter until AEO Watchmen confirms the fix. James lifts this hold. Report CBD clicks without a brand split until then.
 - Google core update: each week, check the Search Status Dashboard. Log the start and end dates in `memory/rankings/events.md` once Google posts them. Never fill a date from memory.
+
+## Approved at Stop 2 (2026-12-11)
+
+- Thresholds are set in `config/rankings_thresholds.json`. Each has a `route`: needs_james goes first in "Needs you". digest_only goes in the tables only. A rule with `starts_after` is reported as "not started" until then.
+- Caps per weekly run: Semrush 2,500 units, Ahrefs 4,000. The monthly Semrush pull of about 4,200 is on top. If a run would go over, stop and ask. Log units per call in `memory/rankings/units_log.csv` (each Sentinel writes `<week>-<name>-units.csv`, the main session merges them). Suggested split: rank Semrush 2,000 and Ahrefs 1,000, serp Ahrefs 1,000, competitors Ahrefs 1,000, technical Ahrefs 300 and Semrush 300.
+- Sleuth auto start: at most 2 a week, only from needs_james items.
+- Step 2 change: the location swarm agents have no BigQuery tool. Instead run `python3 scripts/bq_weekly_pull.py sql --week <Sunday>`, run each query through the BigQuery connector with the date partition filter, save the results as `memory/rankings/weekly/<week>-location-input-*.csv` and `<week>-daily-totals.csv`, log bytes with `scripts/bq_weekly_pull.py log`, then run `python3 scripts/location_rules.py <week>`. It writes `<week>-location.json` and `.csv`.
+- `scripts/rank_compare.py` takes `--brand CBD` or `--brand CW` and reads `money_keyword_big_move`.
+- Push with the plain command only: `git push -u origin claude/tender-ramanujan-bdgwv0`. If the classifier denies it, say so and stop.
+- Core update dates: see Holds. The Search Status Dashboard is blocked from the Watchmen session. If it stays blocked, take the dates from AEO Watchmen platform signals in `memory/signals/`.
+- Weekly Sleuth on total CBD clicks continues while the branded filter hold stays.

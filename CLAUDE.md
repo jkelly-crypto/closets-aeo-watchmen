@@ -98,11 +98,11 @@ Weekly SEO rankings watch for CW and CBD. It reuses this repo's memory and Pod. 
 
 - Weekly steps: `ops/weekly_rankings.md`
 - Watchlist and sources: `config/rankings_watchlist.json`
-- Thresholds (all null until James approves): `config/rankings_thresholds.json`
+- Thresholds (approved by James 2026-12-11, each has a route): `config/rankings_thresholds.json`
 - Memory: `memory/rankings/` (`baseline/`, `weekly/`, `events.md`, `state.md`)
 - Reports: `reports/weekly/<date>-rankings.md`, `reports/investigations/`, setup review in `reports/setup/`
 - Scripts: `scripts/`
 - Agents: `conspiracy-cross-rankings-*`, `swarm-cross-location-tail-*`, `sleuth-cross-rank-drop-*`
 - Search Console source for SEO Watchmen: BigQuery project `closet-world-marketing-data`, read-only, primary for both brands. Ahrefs GSC is the fallback. Filter on the date partition and log bytes billed in `memory/rankings/baseline/bigquery_log.csv`. Leave queries over 30 words out of impression metrics.
 - Not in SEO Watchmen: long-query share, Profound prompts and AI citations. AEO Watchmen reports those.
-- Stops: Stop 1 setup review, Stop 2 baseline and thresholds. James approves each.
+- Stops: Stop 1 setup review, Stop 2 baseline and thresholds. James approved both on 2026-12-11. Phase 2 started.
