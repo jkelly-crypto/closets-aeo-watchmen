@@ -1,0 +1,28 @@
+[
+  {
+    "signal": "new_prompt_candidates",
+    "value": 3,
+    "previous": null,
+    "change": null,
+    "source": "memory/proposals/2026-12-11-prompts.md",
+    "threshold_crossed": null
+  },
+  {
+    "signal": "gsc_rows_read",
+    "value": 319986,
+    "previous": null,
+    "change": null,
+    "source": "BigQuery closet-world-marketing-data api_exports.gsc_data_export (CW, 122268 rows, 13868 distinct queries) and api_exports.gsc_cbd_data_export (CBD, 197718 rows, 18086 distinct queries); date 2026-11-08 to 2026-12-05, country usa; 12 queries had 8+ words and 1+ click (6 CW, 6 CBD)",
+    "threshold_crossed": null,
+    "bytes_scanned": {
+      "window": "2026-11-08 to 2026-12-05",
+      "partition_filter": "date BETWEEN '2026-11-08' AND '2026-12-05'",
+      "dry_run_cw_long_queries": {"processed": 10087945, "billed": 0},
+      "dry_run_cbd_long_queries": {"processed": 40227606, "billed": 0},
+      "cw_long_queries": {"processed": 10087945, "billed": 10485760},
+      "cbd_long_queries": {"processed": 40227606, "billed": 40894464},
+      "row_counts_both_brands": {"processed": 43767903, "billed": 44040192},
+      "run_total": {"processed": 94083454, "billed": 95420416}
+    }
+  }
+]

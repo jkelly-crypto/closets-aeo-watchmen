@@ -1,0 +1,95 @@
+{
+  "sentinel": "conspiracy-cross-ai-search-watch-query-shape",
+  "run_date": "2026-12-11",
+  "windows": {
+    "run_week": "2026-11-29 to 2026-12-05 (Sunday to Saturday, as set by the main session for this run)",
+    "previous_week": "2026-11-22 to 2026-11-28",
+    "rolling_4wk": "2026-11-08 to 2026-12-05",
+    "previous_4wk": "2026-10-11 to 2026-11-07",
+    "data_completeness": "Search Console rows exist through 2026-12-09 for both brands, so the run week is complete. GA4 api_exports tables have all 7 days in every week of both windows. Raw analytics_255110623 events tables start 20261019, so the previous 4-week window for CW consultation requests has 20 of 28 days (2026-10-19 to 2026-11-07)."
+  },
+  "how_to_read": "Change is judged on the 4-week rolling signals only (James, 2026-12-11). Weekly signals are context. For rolling signals, previous = the previous 4 weeks. For weekly signals, previous = the previous week. Counts: change is percent. Shares and rates: change is percentage points (pp). Mean words: change is percent. Every threshold for these signals is null in config/thresholds.json, so threshold_crossed is null everywhere.",
+  "method": {
+    "search_console": "country = usa, all devices, query rows with non-empty query only. Query lowercased, spaces collapsed, trimmed. Words = space-separated tokens. Question = first word is how, what, which, who, where, when, why, is, are, can, do, does, did, should, will, would, could, was or were. Click-weighted.",
+    "branded_rule_used": "As written in research/baseline.json method: CW = contains 'closet world' or 'closetworld'. CBD = contains 'closets by design', 'closetsbydesign' or 'cbd' (substring match).",
+    "brand_rule_issue": "The written CW rule reproduces the baseline exactly (Nov 2026: 387 non-branded clicks, mean 3.786, 7+ 5.43%, question 7.75%). The written CBD rule does not. For Nov 2026 it gives 1,137 non-branded clicks against 681 in the baseline. The gap is mainly the singular query 'closet by design' (340 clicks in Nov). A wider CBD rule that also counts 'closet by design' and 'closetbydesign' gives 690, close to the baseline but not equal. So the CBD primary signals below follow the written rule and are not comparable with the CBD baseline. The same CBD figures under the wider rule are given as extra signals marked 'alt brand rule', for context only. James needs to confirm the CBD brand rule.",
+    "synthetic_filter": "Applied rules 1 to 3 of the baseline filter: starts with 'evaluate the ', starts with 'i am a' plus a digit, or more than 30 words. Rule 4 (8 or more words with 0 clicks on 20 or more days in the month) is a monthly rule and was not applied to weekly or 4-week windows. Share is of all usa impressions (branded and non-branded). Not directly comparable with the baseline monthly figure, which uses all 4 rules.",
+    "ga4": "api_exports GA4 tables. AI source = sessionSource exactly one of chatgpt.com, chatgpt, openai, chat.openai.com, perplexity.ai, perplexity, gemini.google.com, gemini, copilot.com, copilot.microsoft.com, claude.ai (this leaves out yahoogemini and *.chatgpt.site). Organic = sessionMedium does not contain cpc, ppc, paid, display or cpm. Engaged rate = engagedSessions / sessions. Validated against the baseline for Nov 2026: CW 148 sessions, 77.0% engaged, 270,698 all sessions; CBD 433 sessions, 68.4% engaged, 731,471 all sessions, 10 paid. All match.",
+    "consultation_requests": "CW: count of 'schedule' events in analytics_255110623.events_* where session_traffic_source_last_click.manual_campaign.source is one of the AI sources above and manual_campaign.medium is not paid. CBD: null. The conversions column was not used."
+  },
+  "signals": [
+    {"signal": "CW non-branded clicks, 4wk rolling total (count; change %)", "value": 351, "previous": 398, "change": -11.8, "source": "BigQuery api_exports.gsc_data_export, usa, 2026-11-08..2026-12-05 vs 2026-10-11..2026-11-07", "threshold_crossed": null},
+    {"signal": "CW non-branded clicks, run week (count; change %; context)", "value": 83, "previous": 91, "change": -8.8, "source": "BigQuery api_exports.gsc_data_export, usa, 2026-11-29..2026-12-05 vs 2026-11-22..2026-11-28", "threshold_crossed": null},
+    {"signal": "CW click-weighted mean words per non-branded query, 4wk rolling (words; change %)", "value": 3.829, "previous": 3.769, "change": 1.6, "source": "BigQuery api_exports.gsc_data_export, usa. Baseline Nov 2026: 3.786, Oct 2026: 3.744", "threshold_crossed": null},
+    {"signal": "CW click-weighted mean words per non-branded query, run week (words; change %; context)", "value": 3.795, "previous": 3.780, "change": 0.4, "source": "BigQuery api_exports.gsc_data_export, usa", "threshold_crossed": null},
+    {"signal": "CW non-branded clicks from 7+ word queries, 4wk rolling total (count; change %)", "value": 12, "previous": 33, "change": -63.6, "source": "BigQuery api_exports.gsc_data_export, usa", "threshold_crossed": null},
+    {"signal": "CW share of non-branded clicks from 7+ word queries, 4wk rolling (%; change pp)", "value": 3.42, "previous": 8.29, "change": -4.87, "source": "BigQuery api_exports.gsc_data_export, usa. Baseline Nov 2026: 5.43%, Oct 2026: 7.78%", "threshold_crossed": null},
+    {"signal": "CW share of non-branded clicks from 7+ word queries, run week (%; change pp; context)", "value": 0.0, "previous": 1.10, "change": -1.10, "source": "BigQuery api_exports.gsc_data_export, usa. Run week count 0, previous week count 1", "threshold_crossed": null},
+    {"signal": "CW non-branded question-form clicks, 4wk rolling total (count; change %)", "value": 19, "previous": 57, "change": -66.7, "source": "BigQuery api_exports.gsc_data_export, usa", "threshold_crossed": null},
+    {"signal": "CW share of non-branded clicks from question-form queries, 4wk rolling (%; change pp)", "value": 5.41, "previous": 14.32, "change": -8.91, "source": "BigQuery api_exports.gsc_data_export, usa. Baseline Nov 2026: 7.75%, Oct 2026: 14.22%", "threshold_crossed": null},
+    {"signal": "CW share of non-branded clicks from question-form queries, run week (%; change pp; context)", "value": 0.0, "previous": 2.20, "change": -2.20, "source": "BigQuery api_exports.gsc_data_export, usa. Run week count 0, previous week count 2", "threshold_crossed": null},
+    {"signal": "CW share of impressions flagged synthetic (rules 1-3), 4wk rolling (%; change pp)", "value": 1.24, "previous": 1.11, "change": 0.13, "source": "BigQuery api_exports.gsc_data_export, usa. 4,350 of 350,901 vs 3,090 of 277,503 impressions. Baseline Nov 2026 (all 4 rules): 2.86%", "threshold_crossed": null},
+    {"signal": "CW share of impressions flagged synthetic (rules 1-3), run week (%; change pp; context)", "value": 1.01, "previous": 1.57, "change": -0.56, "source": "BigQuery api_exports.gsc_data_export, usa. 866 of 85,950 vs 1,195 of 76,168", "threshold_crossed": null},
+
+    {"signal": "CBD non-branded clicks, 4wk rolling total (count; change %)", "value": 1038, "previous": 926, "change": 12.1, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule (see method.brand_rule_issue)", "threshold_crossed": null},
+    {"signal": "CBD non-branded clicks, run week (count; change %; context)", "value": 223, "previous": 268, "change": -16.8, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule", "threshold_crossed": null},
+    {"signal": "CBD click-weighted mean words per non-branded query, 4wk rolling (words; change %)", "value": 3.067, "previous": 3.167, "change": -3.2, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule. Not comparable with baseline (Nov 2026: 3.007)", "threshold_crossed": null},
+    {"signal": "CBD click-weighted mean words per non-branded query, run week (words; change %; context)", "value": 3.117, "previous": 3.108, "change": 0.3, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule", "threshold_crossed": null},
+    {"signal": "CBD non-branded clicks from 7+ word queries, 4wk rolling total (count; change %)", "value": 10, "previous": 22, "change": -54.5, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule", "threshold_crossed": null},
+    {"signal": "CBD share of non-branded clicks from 7+ word queries, 4wk rolling (%; change pp)", "value": 0.96, "previous": 2.38, "change": -1.41, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule. Not comparable with baseline (Nov 2026: 2.64%)", "threshold_crossed": null},
+    {"signal": "CBD share of non-branded clicks from 7+ word queries, run week (%; change pp; context)", "value": 1.35, "previous": 0.75, "change": 0.60, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule. Run week count 3, previous week count 2", "threshold_crossed": null},
+    {"signal": "CBD non-branded question-form clicks, 4wk rolling total (count; change %)", "value": 9, "previous": 15, "change": -40.0, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule", "threshold_crossed": null},
+    {"signal": "CBD share of non-branded clicks from question-form queries, 4wk rolling (%; change pp)", "value": 0.87, "previous": 1.62, "change": -0.75, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule. Not comparable with baseline (Nov 2026: 2.06%)", "threshold_crossed": null},
+    {"signal": "CBD share of non-branded clicks from question-form queries, run week (%; change pp; context)", "value": 0.45, "previous": 1.49, "change": -1.04, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, written brand rule. Run week count 1, previous week count 4", "threshold_crossed": null},
+    {"signal": "CBD share of impressions flagged synthetic (rules 1-3), 4wk rolling (%; change pp)", "value": 6.99, "previous": 0.81, "change": 6.18, "source": "BigQuery api_exports.gsc_cbd_data_export, usa. 49,649 of 710,421 vs 4,566 of 562,678 impressions. Jump starts in the week of 2026-11-15 (21,696 flagged), in line with the persona prompts first seen 2026-11-17 in the baseline. Baseline Nov 2026 (all 4 rules): 5.8%", "threshold_crossed": null},
+    {"signal": "CBD share of impressions flagged synthetic (rules 1-3), run week (%; change pp; context)", "value": 7.03, "previous": 7.97, "change": -0.95, "source": "BigQuery api_exports.gsc_cbd_data_export, usa. 13,060 of 185,877 vs 13,174 of 165,202", "threshold_crossed": null},
+
+    {"signal": "CBD non-branded clicks, 4wk rolling total, alt brand rule (count; change %; context only)", "value": 644, "previous": 463, "change": 39.1, "source": "BigQuery api_exports.gsc_cbd_data_export, usa. Alt rule also counts 'closet by design' and 'closetbydesign' as branded. Not the written rule", "threshold_crossed": null},
+    {"signal": "CBD click-weighted mean words per non-branded query, 4wk rolling, alt brand rule (words; change %; context only)", "value": 2.981, "previous": 3.132, "change": -4.8, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, alt rule. Run week 3.122, previous week 3.076", "threshold_crossed": null},
+    {"signal": "CBD non-branded clicks from 7+ word queries, 4wk rolling total, alt brand rule (count; change %; context only)", "value": 10, "previous": 21, "change": -52.4, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, alt rule. Share 1.55% vs 4.54%. Baseline Nov 2026: 2.64%", "threshold_crossed": null},
+    {"signal": "CBD non-branded question-form clicks, 4wk rolling total, alt brand rule (count; change %; context only)", "value": 9, "previous": 11, "change": -18.2, "source": "BigQuery api_exports.gsc_cbd_data_export, usa, alt rule. Share 1.40% vs 2.38%. Baseline Nov 2026: 2.06%", "threshold_crossed": null},
+
+    {"signal": "CW organic AI assistant sessions, 4wk rolling total (count; change %)", "value": 163, "previous": 92, "change": 77.2, "source": "BigQuery api_exports.ga4_cw_data_export, 2026-11-08..2026-12-05 vs 2026-10-11..2026-11-07. Paid AI sessions: 0 in both windows", "threshold_crossed": null},
+    {"signal": "CW organic AI assistant sessions, run week (count; change %; context)", "value": 43, "previous": 38, "change": 13.2, "source": "BigQuery api_exports.ga4_cw_data_export", "threshold_crossed": null},
+    {"signal": "CW organic AI assistant share of all sessions, 4wk rolling (%; change pp)", "value": 0.064, "previous": 0.038, "change": 0.026, "source": "BigQuery api_exports.ga4_cw_data_export. 163 of 254,924 vs 92 of 239,709. Baseline Nov 2026: 0.055%", "threshold_crossed": null},
+    {"signal": "CW organic AI assistant share of all sessions, run week (%; change pp; context)", "value": 0.070, "previous": 0.056, "change": 0.013, "source": "BigQuery api_exports.ga4_cw_data_export. 43 of 61,863 vs 38 of 67,470", "threshold_crossed": null},
+    {"signal": "CW organic AI assistant engaged rate, 4wk rolling (%; change pp)", "value": 73.0, "previous": 73.9, "change": -0.9, "source": "BigQuery api_exports.ga4_cw_data_export. 119 of 163 vs 68 of 92. Baseline Nov 2026: 77.0%", "threshold_crossed": null},
+    {"signal": "CW organic AI assistant engaged rate, run week (%; change pp; context)", "value": 62.8, "previous": 76.3, "change": -13.5, "source": "BigQuery api_exports.ga4_cw_data_export. 27 of 43 vs 29 of 38", "threshold_crossed": null},
+    {"signal": "CW consultation requests from AI-referred sessions, 4wk rolling total (schedule events; change count)", "value": 7, "previous": 7, "change": 0, "source": "BigQuery analytics_255110623.events_*, _TABLE_SUFFIX 20261108..20261205 vs 20261011..20261107. Previous window holds only 20 of 28 days (tables start 20261019), so it is not a full 4 weeks. All schedule events in the windows were organic (no paid AI medium)", "threshold_crossed": null},
+    {"signal": "CW consultation requests from AI-referred sessions, run week (schedule events; change count; context)", "value": 2, "previous": 3, "change": -1, "source": "BigQuery analytics_255110623.events_*, _TABLE_SUFFIX 20261129..20261205 vs 20261122..20261128. Site-wide schedule events: 870 vs 1,005", "threshold_crossed": null},
+
+    {"signal": "CBD organic AI assistant sessions, 4wk rolling total (count; change %)", "value": 415, "previous": 268, "change": 54.9, "source": "BigQuery api_exports.ga4_cbd_data_export, 2026-11-08..2026-12-05 vs 2026-10-11..2026-11-07. Paid AI sessions excluded: 20 vs 4", "threshold_crossed": null},
+    {"signal": "CBD organic AI assistant sessions, run week (count; change %; context)", "value": 102, "previous": 104, "change": -1.9, "source": "BigQuery api_exports.ga4_cbd_data_export. Paid AI sessions excluded: 14 vs 5", "threshold_crossed": null},
+    {"signal": "CBD organic AI assistant share of all sessions, 4wk rolling (%; change pp)", "value": 0.062, "previous": 0.039, "change": 0.023, "source": "BigQuery api_exports.ga4_cbd_data_export. 415 of 666,633 vs 268 of 684,719. Baseline Nov 2026: 0.059%", "threshold_crossed": null},
+    {"signal": "CBD organic AI assistant share of all sessions, run week (%; change pp; context)", "value": 0.065, "previous": 0.064, "change": 0.001, "source": "BigQuery api_exports.ga4_cbd_data_export. 102 of 157,447 vs 104 of 163,631", "threshold_crossed": null},
+    {"signal": "CBD organic AI assistant engaged rate, 4wk rolling (%; change pp)", "value": 70.8, "previous": 70.5, "change": 0.3, "source": "BigQuery api_exports.ga4_cbd_data_export. 294 of 415 vs 189 of 268. Baseline Nov 2026: 68.4%", "threshold_crossed": null},
+    {"signal": "CBD organic AI assistant engaged rate, run week (%; change pp; context)", "value": 68.6, "previous": 76.9, "change": -8.3, "source": "BigQuery api_exports.ga4_cbd_data_export. 70 of 102 vs 80 of 104", "threshold_crossed": null},
+    {"signal": "CBD consultation requests from AI-referred sessions, 4wk rolling total", "value": null, "previous": null, "change": null, "source": "Not measured: waiting for James to confirm the thank-you filter. The conversions column was not used", "threshold_crossed": null},
+    {"signal": "CBD consultation requests from AI-referred sessions, run week (context)", "value": null, "previous": null, "change": null, "source": "Not measured: waiting for James to confirm the thank-you filter. The conversions column was not used", "threshold_crossed": null}
+  ],
+  "bytes_scanned": {
+    "unit": "bytes",
+    "note": "processed = totalBytesProcessed, billed = totalBytesBilled (10 MB minimum per query). Dry runs billed 0 and are not counted. One dry run failed on a SQL alias error before any scan.",
+    "per_query": [
+      {"query": "GSC CW and CBD rows per day, 2026-12-03..2026-12-10 (data lag check)", "processed": 2122323, "billed": 20971520},
+      {"query": "GSC CW and CBD weekly query-shape totals, 2026-10-11..2026-12-05", "processed": 68830013, "billed": 69206016},
+      {"query": "GSC CBD top non-branded queries by clicks, Nov 2026 (brand rule reconciliation with baseline)", "processed": 30105091, "billed": 30408704},
+      {"query": "GSC CBD Nov 2026 non-branded clicks under three brand rules (reconciliation)", "processed": 30105091, "billed": 30408704},
+      {"query": "GSC CBD weekly totals under alt brand rule plus CW Nov 2026 check, 2026-10-11..2026-12-05", "processed": 56045678, "billed": 56623104},
+      {"query": "GA4 CW and CBD AI-like sources and mediums, 2026-10-11..2026-12-05", "processed": 46752911, "billed": 47185920},
+      {"query": "GA4 CW and CBD weekly AI sessions, all sessions, engaged sessions, plus Nov 2026 check", "processed": 58884847, "billed": 59768832},
+      {"query": "Raw analytics_255110623.events_* schedule events by AI source, _TABLE_SUFFIX 20261011..20261205", "processed": 67020778, "billed": 67108864}
+    ],
+    "run_total": {"processed": 359866732, "billed": 381681664}
+  },
+  "assumptions": [
+    "Run week is Sunday to Saturday (2026-11-29..2026-12-05) as the main session set it. The Sentinel's own instructions say Monday to Sunday; that week (2026-11-30..2026-12-06) is also complete in the tables but was not used.",
+    "CBD consultation reason text follows the main session's wording, not the Sentinel's default ('no clean consultation event').",
+    "CBD branded rule follows the written baseline method, which does not match the baseline numbers (see method.brand_rule_issue).",
+    "'cbd' is matched as a substring, not a whole word.",
+    "Query rows with null or empty query text are left out.",
+    "Synthetic filter rule 4 (monthly) was not applied.",
+    "GA4 AI sources are matched as exact sessionSource values. Raw events use session_traffic_source_last_click.manual_campaign.source with the same list and exclude paid mediums.",
+    "Ahrefs GSC tools were not used as a cross-check this run."
+  ]
+}
