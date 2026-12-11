@@ -342,7 +342,7 @@
       "agent": "conspiracy-cross-ai-search-watch-trickster",
       "target_per_week": 5,
       "set_by": "James, 2026-12-11",
-      "source_rule": "Real queries of 8 or more words with at least 1 click in the last 7 days, from BigQuery Search Console tables. Never invented. If fewer than 5 are found, the Trickster proposes fewer.",
+      "source_rule": "Real queries of 8 or more words with at least 1 click in the 28 days ending on the last day of the run week, from BigQuery Search Console tables. Never invented. If fewer than 5 are found, the Trickster proposes fewer.",
       "approval_rule": "Proposals go in memory/proposals/<date>-prompts.md. Nothing is added to Profound or Brand Radar without James's OK. No agent in this repo has a write tool for either.",
       "known_limit": "BigQuery has no row cap. 10 clicked long queries were found across 18 months, so 5 new ones a week is not yet shown to be possible. Query rows hold only 32% to 70% of site clicks, so some real queries are hidden by Google's anonymization."
     },
@@ -1594,7 +1594,7 @@
     "profound": {
       "organization": "Closet World",
       "category": "Custom closets",
-      "active_prompts": 492,
+      "active_prompts": 497,
       "regions": {
         "United States": 404,
         "California": 88

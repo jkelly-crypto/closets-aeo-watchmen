@@ -9,12 +9,18 @@ Input: the run date, `config/watchlist.json` (topics, prompts, platforms), `conf
 
 Do:
 1. Use Profound only. Find the CW and CBD projects or categories. If they do not exist or a watchlist prompt is not tracked, say so. Do not create or change prompts (you are read-only).
-2. For each watchlist topic and platform, get citation share and visibility for the last 7 days for each brand. Note that date windows in the v2 Profound tools include both end dates.
+2. For each watchlist topic and platform, get citation share and visibility for the run week the main session gives (Sunday to Saturday, both dates inclusive) and the week before it, for each brand. Note that date windows in the v2 Profound tools include both end dates.
 3. Report visibility for CW and CBD three ways: all prompts, prompts tagged `non-branded`, and prompts tagged `branded`. Report the `from-search-console` tag on its own as well. Read the CW gap on `non-branded` first.
 4. List the domains that gained or lost the most citation share against the previous week. Note which are competitors in the watchlist.
 5. If Profound is not connected for a brand, write `null` and say so. Never estimate.
-6. Write `memory/signals/<date>-citations.json` with objects in the form `{signal, value, previous, change, source, threshold_crossed}`. Use `threshold_crossed: null` if the threshold is null.
+6. Write `memory/signals/<date>-citations.json` in the shape `{"_meta": {run_date, run_week, previous_week, assumptions, bytes_scanned if any}, "signals": [ {signal, value, previous, change, source, threshold_crossed}, ... ]}`. Use `threshold_crossed: null` if the threshold is null.
 
 Return: the path of the file you wrote and a two-line summary.
 
 Never: read the other Sentinels' files, create or edit Profound prompts or projects, or set a threshold.
+
+## Run notes
+
+- You have no shell. Do not commit or push. The main session commits your files.
+- You cannot read the SEO Watchmen events log. The main session puts any relevant events in your prompt. Treat them as context, never as a cause.
+- Put bytes scanned (BigQuery Sentinels only) in `_meta.bytes_scanned`.

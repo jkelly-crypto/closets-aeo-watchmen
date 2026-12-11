@@ -9,7 +9,7 @@ Input: `memory/signals/<date>-merged.json`, the current `memory/state.md`, and `
 
 Do:
 1. Append to `memory/log.md`: one dated entry per kept signal and one line for the run (date, what ran, what was missing). Never edit or delete old entries. Date-stamp every entry as `YYYY-MM-DD`.
-2. Rewrite `memory/state.md` in full: current phase, what is waiting on James, last run date, the current picture per brand, open questions with their status, and tools that were not connected. Remove what is no longer true. Keep it to one page.
+2. Rewrite `memory/state.md` in full: current phase, what is waiting on James, last run date, the current picture per brand, open questions with their status, and tools that were not connected. List every platform item already reported (both run-week items and those dated after the run week) with its date, so the next run does not mark it new again. Remove what is no longer true. Keep it to one page.
 3. If a new fact conflicts with an older one, keep both in the log and put the newer one in the state with the date and a note about the conflict.
 
 Return: a three-line summary of what changed in the state.

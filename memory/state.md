@@ -1,45 +1,61 @@
 # Current state
 
-Last updated: 2026-12-11 (written by hand. The Keeper rewrites this file each week once Phase 2 runs.)
+Last updated: 2026-12-11 by the Keeper (weekly run 1). Details and sources in `memory/log.md`.
 
 ## Phase
 
-Phase 2 is set up and ready. James approved Phase 1 on 2026-12-11. The first weekly run has NOT happened. Start it only when James asks.
+- Phase 2. First weekly run done by hand, supervised, on 2026-12-11 for run week 2026-11-29 to 2026-12-05.
+- Last run: 2026-12-11. No schedule set. James sets it after reading the report (2026-12-11).
+- Parliament: called 2026-12-11 for December (rules 1 and 3). All three members: keep the brief, wait. Memo: `reports/decisions/2026-12-11-parliament.md`. Next standing review: first run of January 2027, unless James calls it.
 
-## Sources
+## Rules in force (config/thresholds.json)
 
-- Search Console and GA4: BigQuery `closet-world-marketing-data` (see CLAUDE.md). Every query filters on the `date` partition. Bytes logged in `memory/bigquery_bytes.md`.
-- Profound for AI visibility and citations, Ahrefs Brand Radar as a cross-check.
-- Events: SEO Watchmen, `memory/rankings/events.md` on branch `claude/tender-ramanujan-bdgwv0`. Read only.
-- Platform pages: 8 hosts allowed by James on 2026-12-11 (`platform_sources` in the watchlist). Microsoft Copilot has none.
+- Numeric thresholds: null until after 4 weekly runs (James, 2026-12-11). Runs done: 1.
+- Platform change on a dated page counts as a signal (James, 2026-12-11).
+- Competitor page counts only when it enters or leaves the top cited pages. top_n 20 (James, 2026-12-11).
+- parliament_trigger set (James, 2026-12-11), at most once a month unless James calls it.
+- Conflict noted 2026-12-11: the hand-written state said top N and parliament_trigger were not set. The config says both were set on 2026-12-11. The config wins.
 
-## Decided by James on 2026-12-11
+## Waiting on James (as of 2026-12-11)
 
-- Platform change documented on a dated page counts as a signal.
-- A competitor page counts only when it enters or leaves the top cited pages for our topics. Top N not set (the Sentinel uses 20 until set).
-- Numeric thresholds stay null until after 4 weekly runs. Long-query clicks and AI-referral sessions are judged on 4-week rolling totals.
-- AI-referral conversions are consultation requests only. CW uses the `schedule` event. CBD has no clean event.
-- 5 prompts added to Profound, tag `from-search-console`. All 497 prompts tagged `branded` (175) or `non-branded` (322).
+1. CBD consultation filter. GA4ThankYouPage Nov 2026 by path: /thank-you 19,468; /schedulerequests 15,314; /tm 710; /thank-you-flow 575; / 473; /ahcc 345; others under 10. Strict /thank-you 19,468; with /thank-you-flow 20,043. CBD figure blank until he confirms.
+2. Profound category at 497 of 500 prompts. Approved prompts 1, 5, 6, 7, 8 not added. James picks 3 or frees slots. Tag from-draft does not exist yet.
+3. CBD brand rule. The written rule gives 1,137 non-branded clicks for Nov 2026, the baseline says 681 (conflict, 2026-12-11). Adding "closet by design" and "closetbydesign" gives 690.
+4. Competitor tie rule at the top-20 cutoff, and the watchlist-to-Profound topic mapping (closet-cost, closet-vs-diy, local-near-me have no Profound topic).
+5. Hosts: www.perplexity.ai; Gemini and Claude release-note hosts.
+6. Trickster: should own-brand queries be dropped. 3 candidates in `memory/proposals/2026-12-11-prompts.md`.
+7. Branded prompts are sentiment-only. Turning on visibility is a panel write.
+8. Copilot returns no rows in Profound.
 
-## Waiting on James
+## Picture per brand (run week 2026-11-29 to 2026-12-05 unless noted)
 
-- The 7 other proposed prompts (`config/watchlist.json`).
-- A CBD consultation event, or a request to the GA4 owner to add one.
-- Top N for the competitor rule.
-- Whether to allow a host for Microsoft Copilot.
-- The `parliament_trigger` rule (still null).
-- The SEO Watchmen finding on the CBD click break (Jan to Feb 2026). Until then the long-query share rise is unexplained.
+- CW: Profound visibility 8.9% all prompts (prev week 9.1%). Biggest move Perplexity API +3.1 pp to 21.5%; AI Mode -2.5 pp to 4.1%. closetworld.com/products/walk-in-closets left the walk-in top 20 (3 vs 5 citations). 4-week rolling (11-08 to 12-05 vs 10-11 to 11-07): organic AI sessions 163 (prev 92); AI consultation requests (schedule) 7 (prev 7, previous window 20 of 28 days); non-branded clicks 351 (prev 398); 7+ word clicks 12 (prev 33); question clicks 19 (prev 57).
+- CBD: Profound visibility 26.8% all prompts (prev week 32.1%). AI Mode -13.4 pp to 20.7%; Gemini -8.3 pp to 44.1%; Perplexity API -7.8 pp to 21.3%; AI Overviews +3.1 pp to 28.9%. firstcoast.closetsbydesign.com/home-offices entered the home-office top 20 (tied at cutoff). 4-week rolling: organic AI sessions 415 (prev 268); AI consultation requests blank; non-branded clicks 1,038 (prev 926, written brand rule, not comparable with baseline).
+- Nov 2026 baseline for reference: CW 8.9% all prompts, rank 11; CBD 25.6%, rank 3 (Profound, Phase 1).
 
-## Picture per brand
+## Platform items already reported (do not mark new again)
 
-CBD: Profound visibility 25.6% all prompts, 25.8% non-branded (rank 3, Nov 2026). Organic AI sessions 283 to 848 a month from May 2026. Consultation requests from AI: not measurable yet.
-CW: Profound visibility 8.9% all prompts, 8.8% non-branded (rank 11, Nov 2026). Organic AI sessions 86 to 181 a month. AI consultation requests (schedule): 4 (Oct 19 to 31), 9 (Nov), 1 (Dec 1 to 10).
+Run week: P01 2026-12-01 Search Console AI clicks and CTR; P02 2026-12-01 Favorites merge; P03 2026-12-01 googsrc=ai-uk; P04 2026-12-02 AI optimization guide; P05 2026-12-04 supplier feature EEA; P06 2026-12-03 ecosystem carousel EEA; P07 2026-12-04 Favorites button markup; P08 2026-11-30 Search history AI training opt-out; P09 2026-12-02 Gemini 4 Live and Search Live; P10 2026-12-01 Google CTR and Preferred Sources claims; P11 2026-11-30 Gemini Black Friday prompts; P12 2026-11-30 ChatGPT live events; P13 2026-12-01 ChatGPT movies and gift cards; P14 2026-12-02 ChatGPT release notes 12-02 to 12-04.
+After run week: A01 2026-12-08 December 2026 spam update (complete 12-09); A02 2026-12-09 Liz Reid 2026 search post; A03 2026-12-10 Search Live visual answers; A04 2026-12-10 UCP checkout in YouTube Ads; A05 2026-12-07 Search Central doc edits (also 12-09); A06 2026-12-11 GPT-6.3 Astra and notes 12-09, 12-10.
+Before run week (context): C01 2026-11-24 December 2026 core update preannounced, no rollout as of 2026-12-11.
+
+## Tools not connected or not returning data (2026-12-11)
+
+- Microsoft Copilot: no Profound rows; no platform host.
+- Perplexity web and Claude: not in the Profound panel. www.perplexity.ai and blogs.bing.com refused.
+- Branded citation split empty; from-search-console prompts have no data yet (added 2026-12-11).
+- Ahrefs GSC cross-check not used this run. CW Ahrefs sync stopped after 2026-11-01 (SEO Watchmen log).
+
+## Open questions (status 2026-12-11, full list in `research/open_questions.md`)
+
+- Q6 CBD click break Jan to Feb 2026: open, owned by SEO Watchmen. Long-query share rise stays unexplained.
+- Q7 Long-query rise real or not: open. Needs more weekly runs.
+- Q15 CBD consultation event: open, see waiting item 1.
+- Q1 to Q4, Q12: open, partly blocked by hosts and panel gaps above.
+- Q8, Q9, Q11, Q13, Q14: open, no change this run. Q10: CW gap holds on non-branded prompts (answered 2026-12-11); branded part open.
 
 ## Watch out
 
-- James changes the Profound panel directly at times (for example with Profound on a call). On 2026-12-11 he swapped 5 California prompts on purpose (see `research/panel/changes.md`). Prompts he adds arrive untagged: tag them branded or non-branded on the next run's check and log it.
-- Profound returns the prompt's own id inside `tag_ids` for 55 prompts. It is not a real tag. Ignore it.
-
-## Open questions
-
-See `research/open_questions.md` (15 items).
+- James changes the Profound panel directly at times. New prompts arrive untagged. Tag on the next run's check and log it (2026-12-11).
+- Profound puts the prompt's own id in `tag_ids` for 55 prompts. Not a real tag. Ignore it (2026-12-11).
+- December 2026 core update may roll out next week (C01). Likely confounder.
