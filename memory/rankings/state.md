@@ -6,7 +6,7 @@ Updated 2026-12-11. Phase: Stop 2b (BigQuery source, CBD investigation) waiting 
 - Baseline cap 20,000 units across Ahrefs and Semrush. About 2,900 used.
 - Report: `reports/setup/2026-12-11-stop2.md`. Dry run digest: `reports/weekly/2026-11-29-rankings.md`.
 - Rules proposed and backtested, all values null.
-- Waiting on James: tracked-keyword limit (6 keywords not added yet), approve rules, reconnect CW Search Console.
+- Waiting on James: approve rules (the 6 Rank Tracker keywords were added 2026-12-11: CW 104, CBD 146; first data arrives with the next Ahrefs update), reconnect CW Search Console.
 - Commit prefix: `seo:`. Do not run `ops/weekly_rankings.md` until this file says Phase 2.
 - Search Console source is now BigQuery for both brands (Ahrefs GSC is the fallback). Log bytes in `memory/rankings/baseline/bigquery_log.csv`.
 - Impressions leave out queries over 30 words.
