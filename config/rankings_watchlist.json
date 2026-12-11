@@ -822,7 +822,7 @@
     "wall beds"
    ]
   },
-  "semrush_status": "Checked 2026-12-11, exact match on the 20 tier 1 keywords. CBD US project: 18 tracked, not tracked are walk in closets and reach in closets. CW California campaign: 12 tracked, 8 not tracked. See memory/rankings/baseline/tier1_semrush_tracking_2026-12-11.csv. CW Las Vegas campaign not checked.",
+  "semrush_status": "Rechecked 2026-12-11 after James added keywords. All 20 tier 1 keywords are now in the CBD US project and the CW California campaign. Newly added ones have no data yet (volume 0 until the first update). CW Las Vegas not checked. See memory/rankings/baseline/tier1_semrush_tracking_2026-12-11.csv.",
   "near_me_terms": [
    "garage storage near me",
    "closet systems near me"
