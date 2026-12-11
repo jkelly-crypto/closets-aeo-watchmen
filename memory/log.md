@@ -21,3 +21,7 @@ Dated entries. Append only. Never edit or delete an entry.
 - Read the full prompt panel: Profound 492 active prompts (earlier note said 100 or more, wrong), Brand Radar 7. Snapshot in `research/panel/`.
 - Added the Trickster Sentinel. Updated Messenger, Caller, `ops/weekly_run.md` and `CLAUDE.md`.
 - Brief edited: ranking finding removed, tagging recommendation corrected (topics exist, branded tag does not).
+
+## 2026-12-11 (BigQuery)
+
+- Found project closet-world-marketing-data via Timur's data map in Drive. Confirmed read access and date ranges for GA4 and Search Console exports. No baseline numbers pulled yet. Details in research/connector_check.md.

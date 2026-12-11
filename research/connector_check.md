@@ -35,3 +35,25 @@ Result: 0 of 4 opened. Specialists cannot open outside pages. Rule in force: rep
 ## Addendum, later on 2026-12-11
 
 The technical specialist opened one outside page, support.claude.com, through the fetch tool (summary only). So a few hosts are reachable. The four test hosts and the following all failed with DNS or proxy errors: developers.google.com, help.openai.com, platform.openai.com, docs.perplexity.ai, docs.anthropic.com, ai.google.dev, llmstxt.org, semrush.com, ahrefs.com, searchengineland.com, tryprofound.com, backlinko.com. WebSearch works for finding URLs only.
+
+## BigQuery check (2026-12-11)
+
+Found through James's Drive and Slack, then confirmed with read-only BigQuery queries. Type: `measured`.
+
+- Source of the map: "BigQuery Data Map: GSC, GA4, Google Ads" by Timur Rakhmatullin, verified 2026-11-06 (Google Doc 1xsEyIRquoG0Cr29VkWYXTO_jfL4n-QizIGXdZQ4A7BA, opened 2026-12-11).
+- Project: `closet-world-marketing-data`, location US. The BigQuery connector can list its 53 datasets and run read-only queries.
+
+| Table | Brand | Grain | Dates confirmed by query | Rows |
+|---|---|---|---|---|
+| `api_exports.ga4_cw_data_export` | CW | date, source, medium, campaign, channel, landing page, device, city, region | 2024-10-07 to 2026-12-10 | 6,530,993 |
+| `api_exports.ga4_cbd_data_export` | CBD | same | 2024-10-07 to 2026-12-10 | 7,005,893 |
+| `api_exports.gsc_data_export` | CW | date, query, page, device, country | 2025-06-10 to 2026-12-09 | 1,474,644 |
+| `api_exports.gsc_cbd_data_export` | CBD | same | 2025-06-10 to 2026-12-09 | 7,944,013 |
+| `analytics_255110623` | CW | GA4 raw events | from 2026-10-19 (per the map, not queried) | |
+| `analytics_267420842` | CBD | GA4 raw events | from 2026-10-19 (per the map, not queried) | |
+
+What this changes:
+- GA4 AI referrals can be measured for the whole baseline window (2025-08-01 to 2026-11-30) for both brands. AI sources seen in `sessionSource` include chatgpt.com, gemini.google.com, perplexity.ai, claude.ai, copilot.com and copilot.microsoft.com, plus untidy variants (chatgpt, perplexity, gemini, openai). Two values look like false matches and should be excluded: `yahoogemini` and a `*.chatgpt.site` subdomain. Session counts were not pulled yet.
+- Search Console query data in BigQuery covers both brands with no 500-row cap, from 2025-06-10. That would fix the two biggest gaps: no CW query data and the capped CBD data. It is aggregated through the Search Console API, so anonymized queries are still missing.
+- CLAUDE.md names Ahrefs, Semrush or Supermetrics as the Search Console sources. Using BigQuery for Search Console needs James's OK. GA4 "only if connected" is now met.
+- Cost so far: four small queries, about 0.4 GB scanned in total.

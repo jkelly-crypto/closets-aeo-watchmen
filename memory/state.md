@@ -21,7 +21,7 @@ Phase 1 research is complete in draft. Waiting on James to approve the brief, th
 - Decide how to get CW query data and uncapped CBD query data. Supermetrics trial has expired.
 - Decide whether to allow more network hosts for outside research.
 - Approve or drop the 8 proposed prompt additions (`config/watchlist.json`, `prompts.proposed_additions_waiting_for_james`).
-- Give the Google Cloud project ID so GA4 can be read through BigQuery.
+- BigQuery found: project closet-world-marketing-data. GA4 (CW 255110623, CBD 267420842) and uncapped Search Console exports confirmed readable. Decide whether BigQuery becomes the Search Console source for both brands.
 
 ## Picture per brand
 

@@ -22,7 +22,9 @@
         "ahrefs_project_id": 9886515,
         "ahrefs_project_url": "www.closetworld.com/",
         "profound_domain": "www.closetworld.com",
-        "note": "Ahrefs Search Console query-level data failed for this project. History endpoint returns 2026-01 to 2026-11 only."
+        "note": "Ahrefs Search Console query-level data failed for this project. History endpoint returns 2026-01 to 2026-11 only.",
+        "ga4_property_from_bigquery": "255110623 (dataset analytics_255110623)",
+        "bigquery_tables": "api_exports.ga4_cw_data_export, api_exports.gsc_data_export"
       }
     },
     "CBD": {
@@ -37,7 +39,9 @@
         "ahrefs_project_id": 8553153,
         "ahrefs_project_url": "www.closetsbydesign.com/",
         "profound_domain": null,
-        "note": "Profound does not track the CBD domain for referrals or bots (403). Ahrefs Search Console query-level data works."
+        "note": "Profound does not track the CBD domain for referrals or bots (403). Ahrefs Search Console query-level data works.",
+        "ga4_property_from_bigquery": "267420842 (dataset analytics_267420842)",
+        "bigquery_tables": "api_exports.ga4_cbd_data_export, api_exports.gsc_cbd_data_export"
       },
       "location_slugs_seen_in_search_console": [
         "/our-locations/southern-california (263 impressions, 0 clicks, Nov 2026). Only one location path appeared in the capped data. Not a full list."
@@ -1547,5 +1551,10 @@
       "country": "us",
       "words_per_prompt": "4 to 7"
     }
+  },
+  "bigquery_found_unconfirmed": {
+    "project": "closet-world-marketing-data",
+    "source": "Timur Rakhmatullin's BigQuery Data Map, verified 2026-11-06; confirmed by read-only queries 2026-12-11",
+    "note": "See research/connector_check.md. James confirms before it becomes a source."
   }
 }
