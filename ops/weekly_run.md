@@ -7,7 +7,8 @@ Written so a fresh session can follow it cold. Runs once a week from a scheduled
 1. Read `CLAUDE.md` and follow its rules.
 2. Read `memory/state.md` and the newest file in `reports/weekly/`.
 3. Read `config/watchlist.json` and `config/thresholds.json`. If a threshold is null, signals for it carry `threshold_crossed: null`. Do not set it.
-4. Today's date is the run date. Use `YYYY-MM-DD` in every file name.
+4. If `closets-seo-watchmen` is attached to the session, read its `memory/events.md` for site and Google events in the last 7 days. If it is not attached, say so in the summary. Do not keep an events log here.
+5. Today's date is the run date. Use `YYYY-MM-DD` in every file name.
 
 ## Branch
 
@@ -18,13 +19,14 @@ Because each run starts fresh, everything the next run needs must be in the repo
 ## Steps
 
 1. Confirm you are on the session's own branch and the working tree is clean.
-2. Start the four Sentinels in parallel, each with a fresh context and none told what the others will write:
+2. Start the five Sentinels in parallel, each with a fresh context and none told what the others will write:
    - `conspiracy-cross-ai-search-watch-platform`
    - `conspiracy-cross-ai-search-watch-query-shape`
    - `conspiracy-cross-ai-search-watch-citations`
    - `conspiracy-cross-ai-search-watch-competitors`
+   - `conspiracy-cross-ai-search-watch-trickster` (writes `memory/proposals/<date>-prompts.md` as well as its signal file)
    Each writes `memory/signals/<date>-<name>.json` with `{signal, value, previous, change, source, threshold_crossed}`.
-3. Check that all four files exist. If a Sentinel failed, retry it once. If it fails twice, stop that Sentinel, note it as missing and carry on.
+3. Check that all five files exist. If a Sentinel failed, retry it once. If it fails twice, stop that Sentinel, note it as missing and carry on.
 4. Start `conspiracy-cross-ai-search-watch-messenger`. It writes `memory/signals/<date>-merged.json` with only the signals that crossed a threshold or are new.
 5. Start `pod-cross-seo-memory-keeper`. It appends to `memory/log.md` and rewrites `memory/state.md`.
 6. Start `pod-cross-seo-memory-caller`. It writes `reports/weekly/<date>.md`, one page at most.
@@ -37,6 +39,7 @@ Because each run starts fresh, everything the next run needs must be in the repo
 - Read-only outside this repo. No website, CMS, ticket or setting changes.
 - A Sentinel never reads another Sentinel's file.
 - First-party numbers only from connected tools. If a tool is missing, leave the cell null and say so.
+- Prompts are proposed, never added. Only James adds a prompt to Profound or Brand Radar, or tells a session to.
 - Do not create Jira tickets or send messages. The report is a draft for James.
 - Every claim has a source URL, the date opened, and a type: measured, vendor claim or opinion.
 

@@ -13,3 +13,11 @@ Dated entries. Append only. Never edit or delete an entry.
 - Phase 1: found that every CBD pull is hard-capped at 500 rows and that the Oct and Nov 2026 question-share jump came from one 0-click query. Baseline recomputed without it.
 - Phase 1: critic reviewed the first brief. 12 objections. Brief, evidence, thresholds and open questions revised. Numeric thresholds withdrawn.
 - Phase 1: brief put in a doc for James. Watchlist draft 2 written.
+
+## 2026-12-11 (scope change)
+
+- James set scope: AEO and the infinite tail only. Rankings, location pages and the events log go to `closets-seo-watchmen`.
+- Competitors rebuilt from Profound mentions and citations (Nov 2026) with the Google top 10 as a cross-check.
+- Read the full prompt panel: Profound 492 active prompts (earlier note said 100 or more, wrong), Brand Radar 7. Snapshot in `research/panel/`.
+- Added the Trickster Sentinel. Updated Messenger, Caller, `ops/weekly_run.md` and `CLAUDE.md`.
+- Brief edited: ranking finding removed, tagging recommendation corrected (topics exist, branded tag does not).

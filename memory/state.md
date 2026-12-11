@@ -6,6 +6,13 @@ Last updated: 2026-12-11 (Phase 1, written by hand. The Keeper rewrites this fil
 
 Phase 1 research is complete in draft. Waiting on James to approve the brief, the watchlist and the thresholds. Phase 2 has not started.
 
+## Changes on 2026-12-11 (James)
+
+- Scope: this repo owns AEO and the infinite tail. Rankings and location pages moved to `closets-seo-watchmen`. Events live there too (`memory/events.md`).
+- Competitors rebuilt from AI mentions and citations. Google top 10 kept as a cross-check column.
+- Prompt panel listed: Profound 492 active prompts, Brand Radar 7. Eight additions proposed, not added.
+- New Sentinel `conspiracy-cross-ai-search-watch-trickster`: up to 5 prompt proposals a week, added only with James's OK.
+
 ## Waiting on James
 
 - Approve or change `research/brief.md`.
@@ -13,6 +20,8 @@ Phase 1 research is complete in draft. Waiting on James to approve the brief, th
 - Decide on thresholds. All values in `config/thresholds.json` are still null. `research/proposed_thresholds.json` holds observed ranges only.
 - Decide how to get CW query data and uncapped CBD query data. Supermetrics trial has expired.
 - Decide whether to allow more network hosts for outside research.
+- Approve or drop the 8 proposed prompt additions (`config/watchlist.json`, `prompts.proposed_additions_waiting_for_james`).
+- Give the Google Cloud project ID so GA4 can be read through BigQuery.
 
 ## Picture per brand
 
