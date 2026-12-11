@@ -1,44 +1,44 @@
 {
-  "_status": "Every value is null until James approves it. The 'proposed' field holds the starting point from the handoff. 'evidence' says what data backs it. At Stop 1 no noise has been measured, so no proposal has evidence yet.",
-  "_updated": "2026-12-11",
-  "money_keyword_drop": {
-    "value": null,
-    "proposed": "Down 3 or more positions, two weeks running",
-    "evidence": "None yet. Stop 2 measures normal week to week movement per keyword from Rank Tracker history. Threshold must sit above that noise."
-  },
-  "new_domain_top3": {
-    "value": null,
-    "proposed": "A domain not in the previous 4 weeks enters the top 3 for a money keyword",
-    "evidence": "None yet. Stop 2 checks how often the top 3 changes with no real event."
-  },
-  "location_page_clicks_drop": {
-    "value": null,
-    "proposed": "Clicks down more than 25% against the page's own 8-week average",
-    "evidence": "None yet. Stop 2 measures weekly click variation per location page. CBD location pages show 1 to 3 clicks in two months, so most will be pure noise."
-  },
-  "location_page_impressions_floor": {
-    "value": null,
-    "proposed": "To be proposed at Stop 2 from the impressions spread",
-    "evidence": "None yet. Seen so far: most CBD /schedulerequests?m_code pages have under 700 impressions in two months."
-  },
-  "long_query_share_drop": {
-    "value": null,
-    "proposed": "Share of impressions from queries of 8 or more words falls beyond normal noise, two weeks running",
-    "evidence": "None yet. CBD only. CW Search Console query data is blocked."
-  },
-  "prompt_panel_mention_rate_drop": {
-    "value": null,
-    "proposed": "Mention rate on the fixed prompts falls beyond normal noise, two weeks running",
-    "evidence": "None yet. Profound history for CW only. CBD is not tracked in Profound."
-  },
-  "index_or_canonical_change": {
-    "value": null,
-    "proposed": "Any money or location page leaves the index or changes canonical",
-    "evidence": "None yet. Needs a first crawl snapshot from Ahrefs or Semrush Site Audit. Both Ahrefs crawls were In_progress on 2026-12-11."
-  },
-  "sleuth_auto_start_limit": {
-    "value": null,
-    "proposed": "At most 2 investigations start on their own each week. The rest wait for James.",
-    "evidence": "Set by the handoff. James to confirm."
-  }
+ "_status": "Every value is null until James approves it. 'proposed' is a Stop 2 proposal. 'evidence' is the measured noise behind it. Noise files are in memory/rankings/baseline/.",
+ "_updated": "2026-12-11",
+ "money_keyword_drop": {
+  "value": null,
+  "proposed": "CBD: down 12 or more positions in one week for two weeks running, or out of the top 10 two weeks running. CW: same with 14. The handoff start of 3 positions is below normal noise.",
+  "evidence": "Ahrefs Rank Tracker, 8 weekly points 2026-10-17 to 12-05. CBD: 19 keywords, 114 week to week changes, mean 4.9 positions, 90th percentile 12. CW: 30 changes, mean 6.1, 90th percentile 14 (outlier 'custom walk in closets' 2026-12-03 and 12-10 left out). Replay of the handoff rule (down 3 or more, two weeks running): CBD fired 3 times in 85 windows, about once a week across 25 keywords. Keywords outside the top 100 are skipped, so exits are not counted. Files: cbd_rank_noise.json, cw_rank_noise.json."
+ },
+ "new_domain_top3": {
+  "value": null,
+  "proposed": "A domain not in the previous 4 weeks enters the top 3 for a money keyword",
+  "evidence": "Cannot measure yet. One SERP snapshot only (memory/rankings/baseline/serp_top10_2026-12-11.json). Needs 4 weekly SERP pulls to see how often the top 3 changes. Keep the proposal and review after week 4."
+ },
+ "location_page_clicks_drop": {
+  "value": null,
+  "proposed": "Clicks down more than 35% against the page's own 8-week average, two weeks running, and only above the impressions floor. Based on one page. Review when /our-locations/ and CW data exist.",
+  "evidence": "CBD /locations only (the one page in scope). Weekly clicks 81 to 134, mean week to week change 14.9, 90th percentile 28 (about 12% and 23% of a typical week of 120). Only 9 weeks measured, so the 8-week average has one usable test. Week of 2026-11-22 was 34% under the prior 7 week average and the next week recovered, so 25% fires on normal noise. No CW data. CBD per-page weekly series for /schedulerequests pages not built (out of scope)."
+ },
+ "location_page_impressions_floor": {
+  "value": null,
+  "proposed": "Do not alert on a page under 500 impressions a week. This is a placeholder: no per-page spread exists yet.",
+  "evidence": "Only /locations measured: 6,764 to 8,861 impressions a week (mean change 889, 90th percentile 1,554). Other CBD pages in the earlier pull had under 700 impressions in two months. A real floor needs the per-page spread for the CW 117 pages, which needs Search Console back."
+ },
+ "long_query_share_drop": {
+  "value": null,
+  "proposed": "Share of impressions from queries of 7 or more words falls beyond normal noise, two weeks running",
+  "evidence": "Not measured. Ahrefs MCP cannot return the full query list, so the 7-plus word share cannot be computed exactly. Needs a Search Console query export for CBD dropped into memory/rankings/raw/, then scripts/long_query_share.py. CW is blocked."
+ },
+ "prompt_panel_mention_rate_drop": {
+  "value": null,
+  "proposed": "Visibility score falls by more than the 90th percentile weekly change, two weeks running: CBD 5.3 points, CW 1.4 points.",
+  "evidence": "Profound category 'Custom closets', all models, all prompts in the category, weekly, 2026-10-04 to 11-29. This is the whole category, not the 10 fixed prompts. Both brands are owned assets in it, so CBD is tracked (earlier note said it was not). CBD 19.6% to 32.1%, mean weekly change 2.6 points. CW 5.2% to 9.4%, mean 0.6, 90th percentile 1.4. Trend is up for both. Files: profound_visibility_noise.json."
+ },
+ "index_or_canonical_change": {
+  "value": null,
+  "proposed": "Any money or location page leaves the index or changes canonical",
+  "evidence": "Not measured. Both Ahrefs crawls were In_progress on 2026-12-11. No first snapshot. Semrush Site Audit not read."
+ },
+ "sleuth_auto_start_limit": {
+  "value": null,
+  "proposed": "At most 2 investigations start on their own each week. The rest wait for James.",
+  "evidence": "Set by the handoff. James to confirm."
+ }
 }

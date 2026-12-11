@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Share of impressions from queries of N or more words (default 8), per brand file.
+"""Share of impressions from queries of N or more words (house cut-off: 7) (default 7), per brand file.
 
 Input CSV columns: query, impressions, clicks, page   (page is optional)
 Usage: long_query_share.py queries.csv [--min-words 8]
@@ -11,7 +11,7 @@ from collections import defaultdict
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv_path")
-    ap.add_argument("--min-words", type=int, default=8)
+    ap.add_argument("--min-words", type=int, default=7)
     a = ap.parse_args()
     tot = long = n = nlong = 0
     pages = defaultdict(int)

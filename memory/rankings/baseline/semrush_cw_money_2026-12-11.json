@@ -1,0 +1,50 @@
+{
+ "pulled_on": "2026-12-11",
+ "tool": "Semrush Position Tracking tracking_position_organic, url closetworld.com",
+ "units": {
+  "calls": "1 call, 12 rows (filter 'custom closet' contains, CA) = 1200; 'custom closets' CA = 100; 'custom closets' LV = 200 (see note)",
+  "total": 1500
+ },
+ "finding": "Semrush tracks 'custom closets' for CW in both campaigns. Ahrefs Rank Tracker does not. So the CW money keyword #1 can be read weekly from Semrush.",
+ "custom closets": {
+  "california_phone_campaign_30442265_5140384": {
+   "volume": 1600,
+   "daily_position": {
+    "2026-12-05": 26,
+    "12-06": 26,
+    "12-07": 27,
+    "12-08": 27,
+    "12-09": 19,
+    "12-10": 19,
+    "12-11": 18
+   },
+   "landing_page_latest": "https://www.closetworld.com/rooms/closets"
+  },
+  "las_vegas_desktop_campaign_26834172_5163927": {
+   "volume": 110,
+   "daily_position": {
+    "2026-12-05": 21,
+    "12-06": 13,
+    "12-07": 13,
+    "12-08": 21,
+    "12-09": 21,
+    "12-10": 9,
+    "12-11": 9
+   },
+   "landing_page_latest": "https://www.closetworld.com/locations/las-vegas"
+  }
+ },
+ "custom closet (California)": {
+  "volume": 720,
+  "daily_position": {
+   "12-05": 20,
+   "12-06": 20,
+   "12-07": 20,
+   "12-08": 28,
+   "12-09": 28,
+   "12-10": 29,
+   "12-11": 29
+  },
+  "note": "Semrush rows for 'custom closet' matched 26 keywords in the CA campaign; only 12 read."
+ }
+}

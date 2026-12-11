@@ -1,0 +1,19 @@
+{
+  "overall": {
+    "changes": 16,
+    "mean_abs_change": 451.75,
+    "p90_abs_change": 1554.0
+  },
+  "per_key": {
+    "locations_clicks": {
+      "weeks": 9,
+      "mean_abs_change": 14.875,
+      "p90_abs_change": 28.0
+    },
+    "locations_impr": {
+      "weeks": 9,
+      "mean_abs_change": 888.625,
+      "p90_abs_change": 1554.0
+    }
+  }
+}

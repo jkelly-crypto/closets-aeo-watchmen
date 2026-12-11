@@ -1,0 +1,447 @@
+{
+ "pulled_on": "2026-12-11",
+ "tool": "Ahrefs serp-overview, country us, type organic, top 10",
+ "note": "Only rows labelled organic are returned, so some positions are missing (shown as gaps). 'custom closets' was pulled earlier in Stop 1 (see config/rankings_watchlist.json). 'closet designers' result shows Wichita KS local results, so it is location-influenced. Cost 50 units per keyword.",
+ "serps": {
+  "closet design": [
+   {
+    "position": 2,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/us/en/cat/walk-in-wardrobes-43633/"
+   },
+   {
+    "position": 3,
+    "domain": "serenityclosets.com",
+    "url": "https://www.serenityclosets.com/landing"
+   },
+   {
+    "position": 4,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/design-center/closet-design-online"
+   },
+   {
+    "position": 5,
+    "domain": "lowes.com",
+    "url": "https://www.lowes.com/n/ideas-inspiration/design-closet-organizer"
+   },
+   {
+    "position": 10,
+    "domain": "pinterest.com",
+    "url": "https://www.pinterest.com/remodelaholic/closets/"
+   }
+  ],
+  "custom closet systems": [
+   {
+    "position": 2,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 4,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   },
+   {
+    "position": 8,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   },
+   {
+    "position": 10,
+    "domain": "easyclosets.com",
+    "url": "https://www.easyclosets.com/"
+   }
+  ],
+  "custom closet design": [
+   {
+    "position": 1,
+    "domain": "modularclosets.com",
+    "url": "https://www.modularclosets.com/"
+   },
+   {
+    "position": 3,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 4,
+    "domain": "serenityclosets.com",
+    "url": "https://www.serenityclosets.com/"
+   },
+   {
+    "position": 5,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   },
+   {
+    "position": 9,
+    "domain": "easytrack.com",
+    "url": "https://www.easytrack.com/"
+   },
+   {
+    "position": 10,
+    "domain": "lowes.com",
+    "url": "https://www.lowes.com/"
+   }
+  ],
+  "custom closet": [
+   {
+    "position": 2,
+    "domain": "modularclosets.com",
+    "url": "https://www.modularclosets.com/"
+   },
+   {
+    "position": 3,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 4,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   },
+   {
+    "position": 5,
+    "domain": "easyclosets.com",
+    "url": "https://www.easyclosets.com/"
+   },
+   {
+    "position": 7,
+    "domain": "californiaclosets.com",
+    "url": "https://www.californiaclosets.com/"
+   },
+   {
+    "position": 9,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   }
+  ],
+  "walk in closet design": [
+   {
+    "position": 2,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 4,
+    "domain": "closetsbydesign.com",
+    "url": "https://www.closetsbydesign.com/product/walk-in-closets"
+   },
+   {
+    "position": 6,
+    "domain": "pinterest.com",
+    "url": "https://www.pinterest.com/"
+   },
+   {
+    "position": 7,
+    "domain": "californiaclosets.com",
+    "url": "https://www.californiaclosets.com/"
+   },
+   {
+    "position": 9,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   }
+  ],
+  "custom walk in closet": [
+   {
+    "position": 1,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 7,
+    "domain": "contempospace.com",
+    "url": "https://www.contempospace.com/"
+   },
+   {
+    "position": 8,
+    "domain": "closetsbydesign.com",
+    "url": "https://www.closetsbydesign.com/product/walk-in-closets"
+   },
+   {
+    "position": 10,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   }
+  ],
+  "custom walk in closets": [
+   {
+    "position": 1,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 3,
+    "domain": "californiaclosets.com",
+    "url": "https://www.californiaclosets.com/"
+   },
+   {
+    "position": 6,
+    "domain": "closetsbydesign.com",
+    "url": "https://www.closetsbydesign.com/product/walk-in-closets"
+   },
+   {
+    "position": 9,
+    "domain": "closetfactory.com",
+    "url": "https://www.closetfactory.com/"
+   },
+   {
+    "position": 10,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   }
+  ],
+  "closet systems": [
+   {
+    "position": 2,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   },
+   {
+    "position": 4,
+    "domain": "lowes.com",
+    "url": "https://www.lowes.com/"
+   },
+   {
+    "position": 5,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 9,
+    "domain": "amazon.com",
+    "url": "https://www.amazon.com/"
+   },
+   {
+    "position": 10,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   }
+  ],
+  "custom closets near me": [
+   {
+    "position": 4,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   },
+   {
+    "position": 5,
+    "domain": "costco.com",
+    "url": "https://www.costco.com/"
+   },
+   {
+    "position": 6,
+    "domain": "yelp.com",
+    "url": "https://www.yelp.com/"
+   },
+   {
+    "position": 7,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   },
+   {
+    "position": 8,
+    "domain": "houzz.com",
+    "url": "https://www.houzz.com/"
+   },
+   {
+    "position": 9,
+    "domain": "inspiredclosets.com",
+    "url": "https://www.inspiredclosets.com/"
+   },
+   {
+    "position": 10,
+    "domain": "lowes.com",
+    "url": "https://www.lowes.com/"
+   }
+  ],
+  "custom garage cabinets": [
+   {
+    "position": 1,
+    "domain": "garagecabinets.com",
+    "url": "https://www.garagecabinets.com/"
+   },
+   {
+    "position": 2,
+    "domain": "garageliving.com",
+    "url": "https://www.garageliving.com/"
+   },
+   {
+    "position": 6,
+    "domain": "garagestoragecabinets.com",
+    "url": "https://www.garagestoragecabinets.com/"
+   },
+   {
+    "position": 8,
+    "domain": "ctechmanufacturing.com",
+    "url": "https://ctechmanufacturing.com/"
+   },
+   {
+    "position": 10,
+    "domain": "pinterest.com",
+    "url": "https://www.pinterest.com/"
+   }
+  ],
+  "garage cabinets": [
+   {
+    "position": 3,
+    "domain": "gladiatorgarageworks.com",
+    "url": "https://www.gladiatorgarageworks.com/"
+   },
+   {
+    "position": 4,
+    "domain": "garagegiantusa.com",
+    "url": "https://garagegiantusa.com/"
+   },
+   {
+    "position": 5,
+    "domain": "sevilleclassics.com",
+    "url": "https://www.sevilleclassics.com/"
+   },
+   {
+    "position": 6,
+    "domain": "newageproducts.com",
+    "url": "https://newageproducts.com/"
+   },
+   {
+    "position": 8,
+    "domain": "costco.com",
+    "url": "https://www.costco.com/"
+   },
+   {
+    "position": 9,
+    "domain": "lowes.com",
+    "url": "https://www.lowes.com/"
+   }
+  ],
+  "closet installation": [
+   {
+    "position": 4,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   },
+   {
+    "position": 6,
+    "domain": "lowes.com",
+    "url": "https://www.lowes.com/"
+   },
+   {
+    "position": 7,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 9,
+    "domain": "youtube.com",
+    "url": "https://www.youtube.com/"
+   },
+   {
+    "position": 10,
+    "domain": "homebyames.com",
+    "url": "https://www.homebyames.com/"
+   }
+  ],
+  "closet company": [
+   {
+    "position": 4,
+    "domain": "harmonyhomeconcepts.com",
+    "url": "https://harmonyhomeconcepts.com/"
+   },
+   {
+    "position": 6,
+    "domain": "tailoredcloset.com",
+    "url": "https://www.tailoredcloset.com/"
+   },
+   {
+    "position": 7,
+    "domain": "yelp.com",
+    "url": "https://www.yelp.com/"
+   },
+   {
+    "position": 8,
+    "domain": "reaperstailoredclosets.com",
+    "url": "https://reaperstailoredclosets.com/"
+   },
+   {
+    "position": 9,
+    "domain": "californiaclosets.com",
+    "url": "https://www.californiaclosets.com/"
+   },
+   {
+    "position": 10,
+    "domain": "slideoutshelfsolutions.com",
+    "url": "https://slideoutshelfsolutions.com/"
+   }
+  ],
+  "closet designers": [
+   {
+    "position": 3,
+    "domain": "closetsbydesign.com",
+    "url": "https://www.closetsbydesign.com/"
+   },
+   {
+    "position": 4,
+    "domain": "houzz.com",
+    "url": "https://www.houzz.com/"
+   },
+   {
+    "position": 5,
+    "domain": "harmonyhomeconcepts.com",
+    "url": "https://harmonyhomeconcepts.com/"
+   },
+   {
+    "position": 6,
+    "domain": "californiaclosets.com",
+    "url": "https://www.californiaclosets.com/"
+   },
+   {
+    "position": 7,
+    "domain": "tailoredcloset.com",
+    "url": "https://www.tailoredcloset.com/"
+   },
+   {
+    "position": 8,
+    "domain": "closetfactory.com",
+    "url": "https://www.closetfactory.com/"
+   },
+   {
+    "position": 9,
+    "domain": "lowes.com",
+    "url": "https://www.lowes.com/"
+   },
+   {
+    "position": 10,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   }
+  ],
+  "pantry closet organizer": [
+   {
+    "position": 4,
+    "domain": "homedepot.com",
+    "url": "https://www.homedepot.com/"
+   },
+   {
+    "position": 5,
+    "domain": "shopsmartdesign.com",
+    "url": "https://www.shopsmartdesign.com/"
+   },
+   {
+    "position": 6,
+    "domain": "ikea.com",
+    "url": "https://www.ikea.com/"
+   },
+   {
+    "position": 8,
+    "domain": "containerstore.com",
+    "url": "https://www.containerstore.com/"
+   },
+   {
+    "position": 10,
+    "domain": "costco.com",
+    "url": "https://www.costco.com/"
+   }
+  ]
+ }
+}

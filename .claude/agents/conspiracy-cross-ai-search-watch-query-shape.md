@@ -18,10 +18,10 @@ Return: the path of the file you wrote and a two-line summary.
 
 Never: read the other Sentinels' files, change any tool setting, fill a gap with an estimate, or set a threshold.
 
-## Task 1 (rankings watch, appended 2026-12-11)
+## Task 1 (rankings watch, appended 2026-12-11, updated 2026-12-11)
 
-Task 1 also needs the share of impressions from queries of 8 or more words per brand, its week on week growth, and the pages those queries land on. In the same run, also:
-- Compute the 8-plus word share with `scripts/long_query_share.py` on the week's query CSV (columns query, impressions, clicks, page). Report it as a second signal next to the 7-plus word share.
-- List the top 10 landing pages for 8-plus word queries.
-- Include the signal in `memory/signals/<date>-query-shape.json`. The rankings Messenger reads it from there; it does not recompute it.
-- CW query-level Search Console data is blocked in Ahrefs as of 2026-12-11. Write null for CW and say so. Do not estimate.
+Task 1 uses the same cut-off as this Sentinel: queries of 7 or more words. No second cut-off. In the same run, also:
+- Report the 7-plus word share per brand and its week on week growth. Compute it with `scripts/long_query_share.py` on the week's query CSV (columns query, impressions, clicks, page).
+- List the top 10 landing pages for 7-plus word queries.
+- Include these in `memory/signals/<date>-query-shape.json`. The rankings Messenger reads them from there and does not recompute them.
+- CW query-level Search Console data is blocked in Ahrefs (sync stopped after 2026-11-01). Write null for CW and say so. Do not estimate.

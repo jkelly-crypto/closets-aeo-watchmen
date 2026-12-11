@@ -1,0 +1,101 @@
+{
+  "outliers_left_out": [
+    [
+      "custom walk in closets",
+      "2026-12-03",
+      "2"
+    ],
+    [
+      "custom walk in closets",
+      "2026-12-10",
+      "28"
+    ]
+  ],
+  "overall": {
+    "changes": 30,
+    "mean_abs_change": 6.1333,
+    "p90_abs_change": 14.0
+  },
+  "per_key": {
+    "closet design companies": {
+      "weeks": 4,
+      "mean_abs_change": 10.3333,
+      "p90_abs_change": 17.0
+    },
+    "closet installation": {
+      "weeks": 5,
+      "mean_abs_change": 3.0,
+      "p90_abs_change": 5.0
+    },
+    "closet company": {
+      "weeks": 2,
+      "mean_abs_change": 0.0,
+      "p90_abs_change": 0.0
+    },
+    "custom closet companies": {
+      "weeks": 5,
+      "mean_abs_change": 9.0,
+      "p90_abs_change": 16.0
+    },
+    "custom closet organizers": {
+      "weeks": 3,
+      "mean_abs_change": 3.5,
+      "p90_abs_change": 5.0
+    },
+    "pantry closet organizer": {
+      "weeks": 6,
+      "mean_abs_change": 6.6,
+      "p90_abs_change": 13.0
+    },
+    "custom made closets": {
+      "weeks": 3,
+      "mean_abs_change": 1.5,
+      "p90_abs_change": 3.0
+    },
+    "customized closets": {
+      "weeks": 1,
+      "mean_abs_change": null,
+      "p90_abs_change": null
+    },
+    "custom built closets": {
+      "weeks": 3,
+      "mean_abs_change": 0.5,
+      "p90_abs_change": 1.0
+    },
+    "custom walk in closets": {
+      "weeks": 3,
+      "mean_abs_change": 17.0,
+      "p90_abs_change": 20.0
+    },
+    "closet designers": {
+      "weeks": 2,
+      "mean_abs_change": 6.0,
+      "p90_abs_change": 6.0
+    },
+    "custom closet systems": {
+      "weeks": 3,
+      "mean_abs_change": 3.5,
+      "p90_abs_change": 5.0
+    },
+    "closet design consultation": {
+      "weeks": 2,
+      "mean_abs_change": 12.0,
+      "p90_abs_change": 12.0
+    },
+    "walk in closet design": {
+      "weeks": 1,
+      "mean_abs_change": null,
+      "p90_abs_change": null
+    },
+    "custom garage cabinets": {
+      "weeks": 2,
+      "mean_abs_change": 2.0,
+      "p90_abs_change": 2.0
+    },
+    "custom closet design and installation": {
+      "weeks": 1,
+      "mean_abs_change": null,
+      "p90_abs_change": null
+    }
+  }
+}

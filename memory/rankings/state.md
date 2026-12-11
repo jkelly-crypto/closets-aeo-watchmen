@@ -1,20 +1,9 @@
-# Task 1 state
+# Rankings watch state
 
-Last updated: 2026-12-11.
+Updated 2026-12-11. Phase: Stop 2 baseline written, waiting for James.
 
-## Phase
-
-Stop 1 (setup review). Waiting on James. No baseline has been pulled. All thresholds are null.
-
-## Waiting on James
-
-- Approve or change the setup in `reports/setup/2026-12-11-stop1.md`.
-- Approve the API unit cost before the baseline runs.
-- Fix CW Search Console access (blocked at page and query level in Ahrefs).
-- Confirm the CBD location page pattern and the CW showroom pattern.
-
-## Known facts (2026-12-11)
-
-- Ahrefs Rank Tracker: CW project 9886515 (101 keywords, US), CBD project 8553153 (143 keywords, US).
-- Semrush Position Tracking: CW California (229 keywords), CW Las Vegas (180), CW US ChatGPT search (15), CW US Google AI (15), CBD US (252).
-- CW Search Console page and query data: blocked. CBD: works.
+- Stop 1 approved. Baseline cap 20,000 units across Ahrefs and Semrush. About 2,700 used.
+- Baseline files: `memory/rankings/baseline/`. Report: `reports/setup/2026-12-11-stop2.md`. Dry run digest: `reports/weekly/2026-11-29-rankings.md`.
+- Thresholds all null. Proposals are in `config/rankings_thresholds.json`.
+- Waiting on James: add 10 Rank Tracker keywords, reconnect CW Search Console, CBD query export, thresholds, Semrush weekly size.
+- Do not run `ops/weekly_rankings.md` until this file says Phase 2.

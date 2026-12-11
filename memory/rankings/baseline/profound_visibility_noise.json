@@ -1,0 +1,20 @@
+{
+  "outliers_left_out": [],
+  "overall": {
+    "changes": 16,
+    "mean_abs_change": 1.615,
+    "p90_abs_change": 5.289999999999999
+  },
+  "per_key": {
+    "CBD_visibility_pct": {
+      "weeks": 9,
+      "mean_abs_change": 2.625,
+      "p90_abs_change": 5.289999999999999
+    },
+    "CW_visibility_pct": {
+      "weeks": 9,
+      "mean_abs_change": 0.605,
+      "p90_abs_change": 1.42
+    }
+  }
+}

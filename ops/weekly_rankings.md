@@ -18,7 +18,7 @@ Task 1. Written so a fresh session can follow it cold. Runs once a week after th
    - `conspiracy-cross-rankings-competitors`
    - `conspiracy-cross-rankings-technical`
 2. Run `swarm-cross-location-tail-queen`. It sends one `swarm-cross-location-tail-worker` per market and writes `<week>-location.json` and `.csv`.
-3. Layer 3 comes from Task 2. Run `conspiracy-cross-ai-search-watch-query-shape` (8-plus word share, landing pages) and `conspiracy-cross-ai-search-watch-citations` (mention and citation rate on the fixed prompts), then `conspiracy-cross-ai-search-watch-trickster` (5 new prompt drafts, blind spots). If the Task 2 weekly run already ran this week, read its files in `memory/signals/` instead of running them again.
+3. Layer 3 comes from Task 2. Run `conspiracy-cross-ai-search-watch-query-shape` (7-plus word share, landing pages) and `conspiracy-cross-ai-search-watch-citations` (mention and citation rate on the fixed prompts), then `conspiracy-cross-ai-search-watch-trickster` (5 new prompt drafts, blind spots). If the Task 2 weekly run already ran this week, read its files in `memory/signals/` instead of running them again.
 4. Check every file exists. Retry a failed agent once. If it fails twice, note it as missing and carry on.
 5. Check thresholds. If a threshold in `config/rankings_thresholds.json` is null, do not set it and do not call it crossed.
 6. If a threshold tripped, start the Sleuth for it: `sleuth-cross-rank-drop-lead`, then investigators, then `sleuth-cross-rank-drop-skeptic`. At most 2 start on their own each week. List the others in the digest as "waiting for James".
@@ -42,3 +42,16 @@ Task 1. Written so a fresh session can follow it cold. Runs once a week after th
 - CBD location page pattern is unconfirmed.
 - Profound does not track the CBD domain.
 - Supermetrics trial expired. GA4 is not connected.
+
+## Weekly plan after Stop 1 (James, 2026-12-11)
+
+This block replaces any older plan above where they differ.
+
+- National positions: Ahrefs Rank Tracker projects. Free.
+- Semrush weekly: CW money keywords from the California and Las Vegas campaigns only. No weekly CBD Semrush pull. Semrush costs 100 units a row, so keep `display_limit` small.
+- Full SERP: weekly for the top 10 money keywords per brand (Ahrefs serp-overview, type organic, top 10, about 50 units each). Monthly for the rest.
+- Competitor pages and referring domains: monthly. Read the Ahrefs doc price first.
+- CBD Search Console weekly series: one gsc-pages call per week. The history endpoints stop at 2026-02-13.
+- CW Search Console: blocked since 2026-11-02. Layers 2 and 3 for CW stay blank. Say so in the digest.
+- Location tail: CBD /locations only until /our-locations/ is live. Flag every week that /schedulerequests?m_code= pages are the top pages for CBD near-me queries.
+- Outliers listed in `memory/rankings/baseline/outliers.csv` stay out of the noise figures.

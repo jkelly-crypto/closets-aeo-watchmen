@@ -1,0 +1,99 @@
+{
+  "overall": {
+    "changes": 114,
+    "mean_abs_change": 4.9123,
+    "p90_abs_change": 12.0
+  },
+  "per_key": {
+    "custom closets": {
+      "weeks": 7,
+      "mean_abs_change": 2.0,
+      "p90_abs_change": 2.0
+    },
+    "custom closet systems": {
+      "weeks": 8,
+      "mean_abs_change": 3.7143,
+      "p90_abs_change": 4.0
+    },
+    "custom closet design": {
+      "weeks": 8,
+      "mean_abs_change": 4.7143,
+      "p90_abs_change": 8.0
+    },
+    "custom closet": {
+      "weeks": 8,
+      "mean_abs_change": 3.7143,
+      "p90_abs_change": 7.0
+    },
+    "walk in closet design": {
+      "weeks": 8,
+      "mean_abs_change": 3.7143,
+      "p90_abs_change": 5.0
+    },
+    "custom walk in closet": {
+      "weeks": 7,
+      "mean_abs_change": 3.5,
+      "p90_abs_change": 6.0
+    },
+    "custom walk in closets": {
+      "weeks": 8,
+      "mean_abs_change": 3.0,
+      "p90_abs_change": 5.0
+    },
+    "closet design": {
+      "weeks": 8,
+      "mean_abs_change": 6.4286,
+      "p90_abs_change": 13.0
+    },
+    "closet designer": {
+      "weeks": 8,
+      "mean_abs_change": 8.2857,
+      "p90_abs_change": 13.0
+    },
+    "closet builder": {
+      "weeks": 5,
+      "mean_abs_change": 16.5,
+      "p90_abs_change": 28.0
+    },
+    "custom garage cabinets": {
+      "weeks": 6,
+      "mean_abs_change": 6.4,
+      "p90_abs_change": 13.0
+    },
+    "custom pantry": {
+      "weeks": 5,
+      "mean_abs_change": 8.75,
+      "p90_abs_change": 16.0
+    },
+    "pantry design": {
+      "weeks": 8,
+      "mean_abs_change": 7.2857,
+      "p90_abs_change": 12.0
+    },
+    "reach in closets": {
+      "weeks": 8,
+      "mean_abs_change": 3.7143,
+      "p90_abs_change": 6.0
+    },
+    "custom closet companies": {
+      "weeks": 7,
+      "mean_abs_change": 2.5,
+      "p90_abs_change": 4.0
+    },
+    "closet design companies": {
+      "weeks": 7,
+      "mean_abs_change": 3.0,
+      "p90_abs_change": 5.0
+    },
+    "custom wardrobe closet": {
+      "weeks": 8,
+      "mean_abs_change": 4.0,
+      "p90_abs_change": 8.0
+    },
+    "custom made closets": {
+      "weeks": 8,
+      "mean_abs_change": 3.0,
+      "p90_abs_change": 5.0
+    }
+  }
+}
